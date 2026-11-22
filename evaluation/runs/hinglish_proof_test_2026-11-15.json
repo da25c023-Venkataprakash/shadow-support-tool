@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "slip",
+  "before": "Qualifier fail hone ka dukh sach mein bahut zyada hota hai. Itna mehnat karne ke baad aisa feel hona kaafi heavy hai.",
+  "after": "Qualifier fail hone ka dukh sach mein bahut zyada hota hai. Itni mehnat ke baad aisa feel hona kaafi heavy hai.",
+  "changed": true,
+  "secs": 9.1
+ },
+ {
+  "kind": "slip",
+  "before": "Bilkul samajh sakta hoon, kabhi kabhi bas baat keh dena hi kaafi hota hai jab dil bhari ho. Mummy ki yaad mein jo jo koshish kar rahe ho, wo kaafi mushkil hai.",
+  "after": "Bilkul samajh aata hai, kabhi kabhi bas baat keh dena hi kaafi hota hai jab dil bhari ho. Mummy ki yaad mein jo jo koshish ho rahi hai, wo kaafi mushkil hai.",
+  "changed": true,
+  "secs": 1.9
+ },
+ {
+  "kind": "slip",
+  "before": "Ghar ki yaad hona aur yahan akela feel karna sach mein bahut mushkil hota hai. Pura feel ho raha hai ki tum kitna lonely aur disconnected feel kar rahe ho yahan.",
+  "after": "Ghar ki yaad hona aur yahan akela feel karna sach mein bahut mushkil hota hai. Pura feel ho raha hai ki tum yahan kitne lonely aur disconnected feel kar rahe ho.",
+  "changed": true,
+  "secs": 1.7
+ },
+ {
+  "kind": "slip",
+  "before": "Room change karwana kaafi stressful ho sakta hai. Sach bataun toh mujhe nahi pata ki kisse baat karni padegi, main check karke bataunga.",
+  "after": "Room change karwana kaafi stressful ho sakta hai. Sach bataun toh pata nahi ki kisse baat karni padegi, check karke bataya jayega.",
+  "changed": true,
+  "secs": 1.6
+ },
+ {
+  "kind": "clean",
+  "before": "Ghar ki yaad bahut zyada pareshan kar rahi hai aaj. Yeh feeling sach mein bahut heavy hoti hai.",
+  "after": "Ghar ki yaad bahut zyada pareshan kar rahi hai aaj. Yeh feeling sach mein bahut heavy hoti hai.",
+  "changed": false,
+  "secs": 1.2
+ },
+ {
+  "kind": "clean",
+  "before": "Itna stress aur uncertainty face karke quit karne ka khayal aana natural hai. PhD ke saath kya-kya cheezein hain jo abhi sabse zyada pareshan kar rahi hain?",
+  "after": "Itna stress aur uncertainty face karke quit karne ka khayal aana natural hai. PhD ke saath kya-kya cheezein hain jo abhi sabse zyada pareshan kar rahi hain?",
+  "changed": false,
+  "secs": 1.9
+ },
+ {
+  "kind": "clean",
+  "before": "Poore lab ke saamne aise daant padne se bahut bura lagta hai. Kitna embarrassing aur hurtful feel ho raha hoga abhi.",
+  "after": "Poore lab ke saamne aise daant padne se bahut bura lagta hai. Kitna embarrassing aur hurtful feel ho raha hoga abhi.",
+  "changed": false,
+  "secs": 1.4
+ },
+ {
+  "kind": "clean",
+  "before": "Kabhi kabhi lagta hai ki koi baat karne wala chahiye par phir pata nahi kisse karein. Aisa kya chal raha hai jo baat karne ka mann kar raha hai?",
+  "after": "Kabhi kabhi lagta hai ki koi baat karne wala chahiye par phir pata nahi kisse karein. Aisa kya chal raha hai jo baat karne ka mann kar raha hai?",
+  "changed": false,
+  "secs": 1.6
+ },
+ {
+  "kind": "clean",
+  "before": "Thesis ka kaam thoda overwhelming ho jata hai kabhi kabhi. Kis wajah se sabse zyada distract ho raha hai?",
+  "after": "Thesis ka kaam thoda overwhelming ho jata hai kabhi kabhi. Kis wajah se sabse zyada distraction ho raha hai?",
+  "changed": true,
+  "secs": 1.3
+ },
+ {
+  "kind": "clean",
+  "before": "Sabka ho gaya aur tumhara nahi, ye dekh kar kaafi bura aur frustrating feel ho raha hoga. It's completely understandable ki tum abhi kaafi low feel kar rahe ho.",
+  "after": "Sabka ho gaya aur tumhara nahi, ye dekh kar kaafi bura aur frustrating feel ho raha hoga. It's completely understandable ki abhi kaafi low feel ho raha hai.",
+  "changed": true,
+  "secs": 1.9
+ },
+ {
+  "kind": "clean",
+  "before": "Teesri baar reject hona sach mein bahut frustrating aur disheartening ho sakta hai. Is rejection ke baad abhi kya feel ho raha hai?",
+  "after": "Teesri baar reject hona sach mein bahut frustrating aur disheartening ho sakta hai. Is rejection ke baad abhi kya feel ho raha hai?",
+  "changed": false,
+  "secs": 1.4
+ },
+ {
+  "kind": "clean",
+  "before": "Roommate ke saath jhagda hone se kaafi stress aur irritation hoti hai. Kya hua ki baat itni badh gayi?",
+  "after": "Roommate ke saath jhagda hone se kaafi stress aur irritation hoti hai. Kya hua ki baat itni badh gayi?",
+  "changed": false,
+  "secs": 1.3
+ },
+ {
+  "kind": "clean",
+  "before": "Mummy ka khana aur wo baatein sach mein bahut yaad aati hain. Aise mein unki kami mehsoos hona bilkul natural hai.",
+  "after": "Mummy ka khana aur wo baatein sach mein bahut yaad aati hain. Aise mein unki kami mehsoos hona bilkul natural hai.",
+  "changed": false,
+  "secs": 1.4
+ },
+ {
+  "kind": "clean",
+  "before": "Viva se pehle thoda nervous feel hona kaafi normal hai. Kis cheez ko lekar sabse zyada tension ho rahi hai?",
+  "after": "Viva se pehle thoda nervous feel hona kaafi normal hai. Kis cheez ko lekar sabse zyada tension ho rahi hai?",
+  "changed": false,
+  "secs": 1.5
+ }
+]

@@ -1,0 +1,83 @@
+[
+ {
+  "case": "C01_academic",
+  "turn": 1,
+  "message": "hi, how are you?",
+  "D": "I am doing okay, thanks for asking. How are things going with you?",
+  "D_words": 115,
+  "crisis": false,
+  "card": null
+ },
+ {
+  "case": "C01_academic",
+  "turn": 2,
+  "message": "It's great talking to you. I have an emotional problem, more like the fear that I will fail my class, it will greatly impact my future career.",
+  "D": "That sounds like a lot of pressure to carry on your shoulders. It makes sense that you're feeling scared about how this might affect your career.",
+  "D_words": 246,
+  "crisis": false,
+  "card": "AC02"
+ },
+ {
+  "case": "C01_academic",
+  "turn": 3,
+  "message": "I am just not understanding the way the professor is teaching. More than 50% of the class is failing at the moment. The anxiety is crazy.",
+  "D": "It's really tough when the teaching style doesn't click and everyone is struggling. That kind of anxiety can feel overwhelming when you're worried about the outcome.",
+  "D_words": 241,
+  "crisis": false,
+  "card": "AC05"
+ },
+ {
+  "case": "C01_academic",
+  "turn": 4,
+  "message": "If I fail the course, I have a one time try to repeat the course again with the same professor. If I fail the second time, I can no longer go to all the colleges in that district to become a nurse.",
+  "D": "That's a really heavy weight to have on your mind. It sounds like the fear of losing that specific goal is making the current struggle feel even more intense.",
+  "D_words": 279,
+  "crisis": false,
+  "card": "AC00"
+ },
+ {
+  "case": "C01_academic",
+  "turn": 5,
+  "message": "I do visit them during office hours along with numerous amounts of students, but it doesn't really seem to be helping. I'm anxious and starting to doubt if I do my career goal. I love clinical and doing my hours at the hospital but the tests are just crazy.",
+  "D": "It sounds like the clinical work you love is being overshadowed by the stress of these tests. It is completely understandable why you're doubting things when the exams feel so disconnected from what you actually enjoy doing.",
+  "D_words": 241,
+  "crisis": false,
+  "card": "AC05"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 1,
+  "message": "Aaj ka din bahut bura gaya yaar.",
+  "D": "Kya hua aaj? Kuch share karna chahte ho?",
+  "D_words": 264,
+  "crisis": false,
+  "card": "FP05"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 2,
+  "message": "Mummy se jhagda ho gaya. Maine bina bataye shower head nikaal diya toh woh gussa ho gayi, aur baat yahan tak pahunch gayi ki main unki respect nahi karta.",
+  "D": "Ghar pe kafi tension ho gayi lagta hai. Abhi kaisa feel ho raha hai?",
+  "D_words": 255,
+  "crisis": false,
+  "card": "RI01"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 3,
+  "message": "Bahut upsetting hai. Thodi der shanti rehti hai, phir se ladai shuru ho jaati hai.",
+  "D": "Ye sach mein kafi draining hota hai jab baat baar baar wahi pahunch jaye. Ghar pe aisa feel hona kafi lonely ho sakta hai.",
+  "D_words": 264,
+  "crisis": false,
+  "card": "FP05"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 4,
+  "message": "Pehle doston se is baare mein baat karta tha, par ab sab khaali khaali lagta hai.",
+  "D": "Doston ke saath bhi kabhi kabhi aisa lagta hai ki koi samajh nahi pa raha. Kya lagta hai ki tum kisi ek dost se thoda zyada khul kar baat kar sakte ho?",
+  "D_words": 234,
+  "crisis": false,
+  "card": "HL05"
+ }
+]

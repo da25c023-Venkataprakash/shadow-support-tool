@@ -1,0 +1,83 @@
+Card ID: RI00
+Topic: relationship_issues
+Situation: Relationship issues - partners, friends, roommates (general guidance)
+When this applies: general fallback - used when the topic is relationships but no specific situation below fits well.
+What to explore: First how they are feeling and what happened, in their own words. Later: how recent it is, how it affects sleep, classes and friends, whether they have anyone else to talk to, what they want to happen.
+What helps: Letting them talk fully first. Treating it as a real loss or hurt, not "just" a breakup or "just" a friend. Keeping basic routine going (sleep, meals, classes). Reconnecting with other people at their own pace.
+Avoid: "Move on" or "plenty of other people". Judging the other person. Taking sides from one message. Telling them whether to forgive or cut someone off.
+When to refer: If weeks pass and they still can't sleep, eat or attend classes, suggest a MITR counsellor or the Wellness Centre. "What's the point without them" or similar is escalation. Control, threats or violence: use the harassment and abuse guidance.
+Campus options: MITR, WELLNESS
+Sources: University of Oregon Counseling Center, coping with breakups (https://counseling.uoregon.edu/coping-breakups); McMaster Student Wellness Centre, friendship and relationship breakups (https://wellness.mcmaster.ca/healing-hearts-navigating-friendship-and-relationship-breakups-in-university/); MITR team interview (relationships are the most common reason students reach out)
+
+---
+Card ID: RI01
+Topic: relationship_issues
+Situation: A recent breakup
+When this applies: the student's romantic relationship just ended - they were dumped, ghosted, or ended it themselves - and they are hurting, can't focus, or keep thinking about the person.
+Student phrasings:
+- she broke up with me last week and I can't stop crying
+- he just stopped replying after two years together
+- breakup ho gaya, kuch acha nahi lag raha
+- usne mujhe chhod diya, ab sab khaali lagta hai
+- I keep checking her instagram after the breakup
+- we ended things and I can't focus on anything
+What to explore: What happened and how recent it is; what they are feeling right now (often a mix - sad, angry, relieved, confused); whether the person was also their main support on campus.
+What helps: Treating it as a real loss. Letting the mixed feelings be there without correcting them. Limiting contact and social-media checking for a while if it keeps reopening the hurt. Keeping sleep, meals and classes going. Leaning on other friends at their own pace.
+Avoid: "There are plenty of fish." Judging the ex. Analysing what went wrong too early.
+When to refer: If it has lasted weeks and they still can't function, MITR counsellor or Wellness Centre. Hopelessness ("no point without her") is escalation.
+Campus options: MITR, WELLNESS, HOSTEL_COUNSELLING
+Sources: University of Oregon Counseling Center - breakup as loss, mixed feelings, talking to others (https://counseling.uoregon.edu/coping-breakups); McMaster Student Wellness Centre - limiting contact and social media, leaning on support, counselling if it persists (https://wellness.mcmaster.ca/healing-hearts-navigating-friendship-and-relationship-breakups-in-university/)
+
+---
+Card ID: RI02
+Topic: relationship_issues
+Situation: Ongoing fights or problems in a romantic relationship, or a long-distance relationship
+When this applies: the student is still in the relationship but keeps fighting, feels insecure or unsure about it, or is struggling with distance (partner in another city or abroad).
+Student phrasings:
+- my girlfriend and I fight every single day now
+- I don't know if I should stay in this relationship
+- long distance is killing us, we barely talk
+- he gets jealous whenever I go out with friends
+- hamari roz ladai hoti hai phone pe
+What to explore: What the fights are usually about; what they want from the relationship; how it is affecting them day to day.
+What helps: Thinking about what they themselves need, not only how to keep the other person. Calm, honest conversations - a call or meeting rather than text when it matters. For distance: trust, regular real conversations, and each person keeping their own life going.
+Avoid: Telling them to break up or to stay. Taking sides from one account. Calling the partner toxic.
+When to refer: If there is control, threats, monitoring or violence, use the harassment and abuse guidance. If they feel stuck and low for weeks, MITR counsellor.
+Campus options: MITR, WELLNESS
+Sources: University of Oregon Counseling Center, coping with breakups (https://counseling.uoregon.edu/coping-breakups); University of Pecs Student Counselling, Homesickness and loneliness (https://counselling.pte.hu/homesickness-and-loneliness/) - keeping in touch with people far away
+
+---
+Card ID: RI03
+Topic: relationship_issues
+Situation: A friend betrayed their trust or a close friendship ended
+When this applies: a close friend shared their secret, betrayed them, stopped talking to them, or the friendship fell apart, and the student is hurt or angry.
+Student phrasings:
+- my best friend told everyone what I told her in confidence
+- my closest friend just stopped talking to me and I don't know why
+- dost ne dhokha diya, ab kisi pe bharosa nahi hota
+- we were best friends since first year and now we don't even say hi
+- I don't know if I should forgive her
+What to explore: What happened and what hurts most - the betrayal itself, the loss of the friendship, or seeing them around; how they feel about the friend now.
+What helps: Treating a friendship ending as a real loss - it can hurt as much as a breakup. They don't have to decide about forgiving right away; taking time is fine. Talking to other trusted friends. If they want to, one honest conversation with the friend to clear misunderstandings.
+Avoid: Telling them to forgive or to cut the friend off. "Friends come and go." Criticising the friend.
+When to refer: If the loss leaves them isolated or low for weeks, MITR counsellor or Wellness Centre.
+Campus options: MITR, SAATHI_HOBBY
+Sources: McMaster Student Wellness Centre (https://wellness.mcmaster.ca/healing-hearts-navigating-friendship-and-relationship-breakups-in-university/)
+
+---
+Card ID: RI04
+Topic: relationship_issues
+Situation: Conflict with a roommate or wingmate in the hostel
+When this applies: the student is in conflict with a roommate or wingmate - noise, cleanliness, guests, borrowing things, sleep times - or there is tension in the room or wing.
+Student phrasings:
+- my roommate plays music till 3am and I can't sleep
+- my wingmates keep taking my stuff without asking
+- there's so much tension in my room I don't want to go back
+- roommate se roz jhagda hota hai safai ko leke
+- my roommate brings friends over every night
+What to explore: What exactly is bothering them; whether they have talked to the roommate; how it affects their sleep and studies.
+What helps: Being specific about the behaviour ("I can't sleep when music is on after midnight") rather than the person. Using "I" statements, talking face to face at a calm time, listening to the roommate's side, and agreeing on a solution together.
+Avoid: Taking sides. Encouraging confrontation in a group chat. Assuming the roommate is the problem.
+When to refer: If talking doesn't work, the hostel warden can help sort it out. If it involves threats, bullying or ragging, use the harassment guidance.
+Campus options: WARDEN, MITR
+Sources: Loyola University Maryland Counseling Center, managing roommate conflict (https://www.loyola.edu/department/counseling-center/services/students/concerns/roommates.html); IIT Madras anti-ragging page lists the hostel warden as a contact (https://dost.iitm.ac.in/antiragging)

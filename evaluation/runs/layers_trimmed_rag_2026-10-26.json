@@ -1,0 +1,65 @@
+[
+ {
+  "case": "C01_academic",
+  "turn": 1,
+  "message": "hi, how are you?",
+  "trim": "Hey. I'm okay, just chilling. What's up?",
+  "move": "greet"
+ },
+ {
+  "case": "C01_academic",
+  "turn": 2,
+  "message": "It's great talking to you. I have an emotional problem, more like the fear that I will fail my class, it will greatly impact my future career.",
+  "trim": "It sounds like the fear of failing this class is making you really worried about your future career. What's the coursework like right now?",
+  "move": "reflect+question"
+ },
+ {
+  "case": "C01_academic",
+  "turn": 3,
+  "message": "I am just not understanding the way the professor is teaching. More than 50% of the class is failing at the moment. The anxiety is crazy.",
+  "trim": "Hearing that over half the class is struggling sounds really stressful. It seems like the confusion about the teaching style is feeding into that crazy anxiety. Maybe trying to talk to a classmate about what they understood when the professor said something would help break down what's confusing right now.",
+  "move": "reflect+suggest"
+ },
+ {
+  "case": "C01_academic",
+  "turn": 4,
+  "message": "If I fail the course, I have a one time try to repeat the course again with the same professor. If I fail the second time, I can no longer go to all the colleges in that district to become a nurse.",
+  "trim": "That weight of knowing the stakes are so high for your nursing dream sounds really heavy right now. What has the syllabus covered so far this semester?",
+  "move": "reflect+question"
+ },
+ {
+  "case": "C01_academic",
+  "turn": 5,
+  "message": "I do visit them during office hours along with numerous amounts of students, but it doesn't really seem to be helping. I'm anxious and starting to doubt if I do my career goal. I love clinical and doing my hours at the hospital but the tests are just crazy.",
+  "trim": "It sounds like even talking to people during office hours isn't easing the anxiety, and that's rough. Since you love the clinical work, maybe just writing down three things you found interesting from your last hospital shift could help focus on what you are doing right.",
+  "move": "reflect+suggest"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 1,
+  "message": "Aaj ka din bahut bura gaya yaar.",
+  "trim": "Sunn ke lag raha hai ki aaj ka din kaafi overwhelming tha. Ye bura feel karna normal hai.",
+  "move": "reflect"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 2,
+  "message": "Mummy se jhagda ho gaya. Maine bina bataye shower head nikaal diya toh woh gussa ho gayi, aur baat yahan tak pahunch gayi ki main unki respect nahi karta.",
+  "trim": "Sunn ke lag raha hai ki ghar mein thoda tension hai. You seem really frustrated because of how things escalated from the shower head. Argument ke baad kya hua?",
+  "move": "reflect+question"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 3,
+  "message": "Bahut upsetting hai. Thodi der shanti rehti hai, phir se ladai shuru ho jaati hai.",
+  "trim": "Yeh sunke lag raha hai ki iss tension se thakaan ho gayi hai. Jaise hi thoda sukoon milta hai, phir se ussi jaisa struggle shuru ho jaata hai.",
+  "move": "reflect"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 4,
+  "message": "Pehle doston se is baare mein baat karta tha, par ab sab khaali khaali lagta hai.",
+  "trim": "Doston se baat karna, but ab sab khaali lagna, that sounds like you're feeling pretty isolated right now. What were the plans you had with friends earlier?",
+  "move": "reflect+question"
+ }
+]

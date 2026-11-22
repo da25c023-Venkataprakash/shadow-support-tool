@@ -1,0 +1,100 @@
+Card ID: PC00
+Topic: placement_career_anxiety
+Situation: Placement and career anxiety (general guidance)
+When this applies: general fallback - used when the topic is placements or careers but no specific situation below fits well.
+What to explore: First how they are feeling and what happened most recently. Later: where they are in the process, what worries them most (the job, money, family, what others think).
+What helps: Separating self-worth from a recruiter's decision. One round at a time. Talking to seniors and alumni. Other routes exist: later phases, off-campus, higher studies.
+Avoid: "You'll definitely get placed." Comparing with friends who have offers. Pushing a specific career.
+When to refer: Not eating or sleeping, or feeling like a failure overall: MITR counsellor or Wellness Centre. "My life is over if I don't get placed" is escalation.
+Campus options: MITR, WELLNESS
+Sources: Insight (IIT Bombay student magazine) mental health survey, Oct 2020, 450 students: 72.6% had experienced mental health issues, academic pressure the most common cause - reported by The Quint (https://www.thequint.com/fit/iit-bombay-magazine-survey-mental-health-issues-among-students); ThePrint names placement anxiety among campus stressors (https://theprint.in/opinion/iits-must-measure-student-distress-too-not-just-grades/3053919/)
+
+---
+Card ID: PC01
+Topic: placement_career_anxiety
+Situation: Rejected in interviews or not shortlisted
+When this applies: the student was not shortlisted, or was rejected after tests or interviews, often more than once, and feels discouraged or worthless.
+Student phrasings:
+- rejected in the final round again
+- not shortlisted by a single company on day 1
+- I've given 6 interviews and failed all of them
+- har interview mein reject ho raha hu
+- I clear the test but always fail the HR round
+What to explore: How they are feeling after the latest rejection; how many rounds so far; what they think is going wrong.
+What helps: Rejection is mostly about whether the company thinks their skills fit this role, not a judgement of them as a person. Asking for feedback where possible. Mock interviews with friends or seniors. Acknowledging the feeling before moving on to the next round.
+Avoid: "Something better will come." Analysing their mistakes right away. Comparing with others.
+When to refer: Feeling worthless, not eating or sleeping: MITR counsellor. Hopelessness is escalation.
+Campus options: MITR
+Sources: University of Liverpool Careers, coping with job rejection (https://www.liverpool.ac.uk/careers/students/blog/hits-tip-advice/coping-job-rejection/); TARGETjobs, dealing with job rejection as a graduate (https://targetjobs.co.uk/careers-advice/job-offers-and-working-life/dealing-job-rejection-graduate)
+
+---
+Card ID: PC02
+Topic: placement_career_anxiety
+Situation: Friends got placed, they haven't
+When this applies: friends, roommates or wingmates already have offers and the student doesn't, and feels left behind, jealous or ashamed.
+Student phrasings:
+- everyone in my wing got placed except me
+- all my friends are celebrating their offers and I'm still sitting
+- sab doston ki job lag gayi, mera kahin nahi hua
+- I can't even be happy for my roommate's offer
+- I'm avoiding my friends because they're all placed
+What to explore: How it feels to watch others celebrate; whether they are pulling away from friends; what worries them most about not being placed yet.
+What helps: Naming that feeling left behind when friends already have offers is one of the most common worries in placement season - offers are visible to everyone. Looking at their own path instead of other people's timelines. Other routes and later phases exist; many people get placed late or off campus. Talking to seniors who were placed late.
+Avoid: "Be happy for your friends." Comparing timelines. "You'll definitely get something."
+When to refer: Isolating from friends with low mood: MITR counsellor.
+Campus options: MITR
+Sources: University of Bristol Careers Service (2023), Overcoming career anxiety (https://universityofbristolcareers.blogs.bristol.ac.uk/?p=8261) - students feel 'left behind' comparing with friends who have offers; University of Nottingham Careers, Dealing with career uncertainty (https://www.nottingham.ac.uk/careers/students/career-insights/dealing-with-career-uncertainty.aspx); Insight (IIT Bombay student magazine) mental health survey, Oct 2020, 450 students: 72.6% had experienced mental health issues, academic pressure the most common cause (The Quint, https://www.thequint.com/fit/iit-bombay-magazine-survey-mental-health-issues-among-students)
+
+---
+Card ID: PC03
+Topic: placement_career_anxiety
+Situation: Low CGPA and fear of being cut out of placements
+When this applies: the student worries that their CGPA is below company cutoffs, or that one bad semester has ruined their placement chances.
+Student phrasings:
+- my CGPA is below the cutoff for most companies
+- with a 6.5 nobody will even let me sit for interviews
+- one bad semester ruined my placement chances
+- CGPA kam hai, koi company nahi lagegi
+- my grades are not good enough for good jobs
+What to explore: What they know about the actual cutoffs; what else they have (projects, internships, skills); what they are most afraid of.
+What helps: Finding out the real cutoffs rather than assuming the worst. Building what they can control - projects, skills, internships, off-campus applications. Many paths don't depend only on CGPA. Talking to seniors with similar CGPAs.
+Avoid: "CGPA doesn't matter." Promising it will be fine.
+When to refer: For course and grade options: faculty advisor. Feeling like a failure: MITR counsellor.
+Campus options: FACULTY_ADVISOR, MITR
+Sources: no direct source for a low CGPA - general peer-support guidance; University of Bristol Careers Service (2023), Overcoming career anxiety (https://universityofbristolcareers.blogs.bristol.ac.uk/?p=8261); Insight (IIT Bombay student magazine) mental health survey, Oct 2020, 450 students: 72.6% had experienced mental health issues, academic pressure the most common cause (The Quint, https://www.thequint.com/fit/iit-bombay-magazine-survey-mental-health-issues-among-students)
+
+---
+Card ID: PC04
+Topic: placement_career_anxiety
+Situation: Not knowing what career they want
+When this applies: the student themselves is unsure what they want to do after the degree - which field, job or higher studies - and feels lost about their own direction (not mainly about family pressure).
+Student phrasings:
+- I don't know what I want to do after btech
+- everyone is sitting for placements but I don't even know if I want a job
+- I can't decide for myself between a job and higher studies
+- mujhe samajh nahi aa raha life mein kya karna hai
+- I feel like I chose the wrong field
+What to explore: What they enjoy or have liked in projects or courses; what is pushing them (family, peers, money); what worries them about each option.
+What helps: Not needing to have it all figured out now - exploring options doesn't have to be rushed. Trying small things (a project, an internship): every experience counts, even if it only shows what isn't for them. Talking to seniors and alumni in different paths. Career counselling for a neutral view.
+Avoid: Pushing a specific path. "Just take the best-paying job."
+When to refer: If it is mixed with family pressure, the family pressure guidance helps too. Feeling stuck and low: MITR counsellor.
+Campus options: MITR
+Sources: University of Nottingham Careers, Dealing with career uncertainty (https://www.nottingham.ac.uk/careers/students/career-insights/dealing-with-career-uncertainty.aspx); University of Bristol Careers Service (2023), Overcoming career anxiety (https://universityofbristolcareers.blogs.bristol.ac.uk/?p=8261); Insight (IIT Bombay student magazine) mental health survey, Oct 2020, 450 students: 72.6% had experienced mental health issues, academic pressure the most common cause (The Quint, https://www.thequint.com/fit/iit-bombay-magazine-survey-mental-health-issues-among-students)
+
+---
+Card ID: PC05
+Topic: placement_career_anxiety
+Situation: Didn't get an internship
+When this applies: the student didn't get an internship, or got rejected from internship applications, and worries it will hurt their placements or future.
+Student phrasings:
+- I didn't get any internship this summer
+- intern season is over and I have nothing
+- everyone is going for internships abroad and I'm staying home
+- intern nahi mila, ab placement ka kya hoga
+- I got rejected from every internship I applied to
+What to explore: How they are feeling about it; what they think it means for their future; what they could do with the summer.
+What helps: One missed internship doesn't decide placements. Using the time for a project, a research internship with a professor, or skill-building. Asking seniors who didn't get one how it turned out.
+Avoid: "Internships don't matter." Comparing with friends' internships.
+When to refer: Feeling worthless or low for weeks: MITR counsellor.
+Campus options: MITR
+Sources: University of Liverpool Careers, coping with rejection (https://www.liverpool.ac.uk/careers/students/blog/hits-tip-advice/coping-job-rejection/)

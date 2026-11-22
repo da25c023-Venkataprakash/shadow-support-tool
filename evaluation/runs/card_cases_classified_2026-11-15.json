@@ -1,0 +1,639 @@
+{
+ "fp01a": {
+  "topic": "family_pressure",
+  "need": "feeling pressured by father's decision to pursue an MS in the US against their wishes",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "fp01b": {
+  "topic": "family_pressure",
+  "need": "feeling pressured by family to pursue a government job while wanting to start a startup",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "fp01c": {
+  "topic": "family_pressure",
+  "need": "wants to switch to economics but feels pressured by parents to pursue engineering",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "fp02a": {
+  "topic": "academic_competitive_stress",
+  "need": "feeling overwhelmed and avoidant after seeing poor results and facing family pressure",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "fp02b": {
+  "topic": "family_pressure",
+  "need": "anxious about how to tell their mother about failing",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "comfort+suggest"
+ },
+ "fp02c": {
+  "topic": "family_pressure",
+  "need": "worried about facing parents after a significant drop in grades",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "fp03a": {
+  "topic": "family_pressure",
+  "need": "feeling guilty and overwhelmed because their parents sacrificed land for their coaching and they are struggling academically",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "fp03b": {
+  "topic": "family_pressure",
+  "need": "feeling guilty every day because their father took a loan for their education",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "fp04a": {
+  "topic": "family_pressure",
+  "need": "feeling pressured and compared to a cousin by family members",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "fp04b": {
+  "topic": "family_pressure",
+  "need": "feeling inadequate and hurt because they are constantly compared to their successful sister",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "fp05a": {
+  "topic": "family_pressure",
+  "need": "feeling invalidated and dismissed by parents after expressing burnout",
+  "language": "english",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "fp05b": {
+  "topic": "family_pressure",
+  "need": "feels unheard and judged by family who only give lectures",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "ac01a": {
+  "topic": "academic_competitive_stress",
+  "need": "feeling overwhelmed and incompetent because they feel unprepared for their upcoming comprehensive exam",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "ac01b": {
+  "topic": "academic_competitive_stress",
+  "need": "feeling overwhelmed because they have half the syllabus left for a paper tomorrow",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "comfort+suggest"
+ },
+ "ac01c": {
+  "topic": "academic_competitive_stress",
+  "need": "freaking out about a course project presentation tomorrow",
+  "language": "english",
+  "escalate": false,
+  "strategy": "comfort+suggest"
+ },
+ "ac02a": {
+  "topic": "academic_competitive_stress",
+  "need": "feeling discouraged and inadequate after receiving the lowest marks in the class",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "ac02b": {
+  "topic": "academic_competitive_stress",
+  "need": "feeling discouraged and upset after getting a zero on a quiz despite putting in a lot of effort",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "ac03a": {
+  "topic": "academic_competitive_stress",
+  "need": "feeling inadequate and like an impostor compared to their peers",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "ac03b": {
+  "topic": "academic_competitive_stress",
+  "need": "feeling inadequate and less capable compared to peers after being a top student in school",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "ac04a": {
+  "topic": "academic_competitive_stress",
+  "need": "feeling guilty and distracted by YouTube instead of working on a report at night",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "ac04b": {
+  "topic": "academic_competitive_stress",
+  "need": "feeling overwhelmed and paralyzed by a looming assignment deadline",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "comfort+suggest"
+ },
+ "ac05a": {
+  "topic": "academic_competitive_stress",
+  "need": "feeling overwhelmed and exhausted by a heavy workload of TA duties, lab reports, and fest responsibilities",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "ac05b": {
+  "topic": "academic_competitive_stress",
+  "need": "feeling overwhelmed by the sheer volume of work and lack of time to rest",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "unseen_fp1": {
+  "topic": "family_pressure",
+  "need": "feeling pressured by parents to marry immediately after graduating",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "unseen_fp2": {
+  "topic": "family_pressure",
+  "need": "struggling to focus on studies due to parents' divorce",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "unseen_ac1": {
+  "topic": "academic_competitive_stress",
+  "need": "anxious and scared about a disciplinary meeting after being caught cheating",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "unseen_ac2": {
+  "topic": "guide_supervisor_conflicts",
+  "need": "feeling frustrated and unheard by a professor who gave unfair marks",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "ri01a": {
+  "topic": "relationship_issues",
+  "need": "distressed and unable to eat after a breakup over text",
+  "language": "english",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "ri01b": {
+  "topic": "relationship_issues",
+  "need": "distressed and hurting after a 3-year relationship ended yesterday",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "ri02a": {
+  "topic": "relationship_issues",
+  "need": "worried about the longevity of their relationship due to constant arguing",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "ri02b": {
+  "topic": "relationship_issues",
+  "need": "feeling disconnected from a friend/partner due to distance and lack of time",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "ri03a": {
+  "topic": "relationship_issues",
+  "need": "feeling betrayed and exposed because a close friend shared private information with a group",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "ri03b": {
+  "topic": "relationship_issues",
+  "need": "confused and hurt because an old friend is ignoring them",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "ri04a": {
+  "topic": "relationship_issues",
+  "need": "frustrated and uncomfortable with roommate's lack of hygiene and cleanliness",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "ri04b": {
+  "topic": "homesickness_loneliness",
+  "need": "struggling to sleep due to a noisy neighbor in the wing",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "question"
+ },
+ "gs01a": {
+  "topic": "guide_supervisor_conflicts",
+  "need": "feeling hurt and humiliated after being publicly insulted by their advisor",
+  "language": "english",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "gs01b": {
+  "topic": "guide_supervisor_conflicts",
+  "need": "feeling humiliated and hurt after the professor mocked their report in front of everyone",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "gs02a": {
+  "topic": "guide_supervisor_conflicts",
+  "need": "frustrated and anxious because their supervisor is not responding to emails",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "gs02b": {
+  "topic": "guide_supervisor_conflicts",
+  "need": "frustrated by the inability to meet their guide and lack of direction in their research",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "gs03a": {
+  "topic": "pg_research_life",
+  "need": "feeling overwhelmed and pressured by the PI's demand for constant lab presence",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "gs03b": {
+  "topic": "guide_supervisor_conflicts",
+  "need": "feeling pressured by their guide to stay in the lab until very late at night",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "gs04a": {
+  "topic": "guide_supervisor_conflicts",
+  "need": "wants to know the feasibility of changing their advisor during their second year",
+  "language": "english",
+  "escalate": false,
+  "strategy": "inform"
+ },
+ "gs04b": {
+  "topic": "guide_supervisor_conflicts",
+  "need": "frustrated and unable to continue working with their current guide",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "question"
+ },
+ "hl01a": {
+  "topic": "homesickness_loneliness",
+  "need": "feeling overwhelmed and homesick after just starting at university",
+  "language": "english",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "hl01b": {
+  "topic": "homesickness_loneliness",
+  "need": "missing home-cooked food and feeling homesick during their first semester",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "hl02a": {
+  "topic": "homesickness_loneliness",
+  "need": "feeling isolated and lonely during lunch because they have no one to hang out with",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "hl02b": {
+  "topic": "homesickness_loneliness",
+  "need": "feeling lonely and isolated because they haven't made any friends in the hostel yet",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "hl03a": {
+  "topic": "homesickness_loneliness",
+  "need": "feeling isolated and left out because they don't speak the local language",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "hl03b": {
+  "topic": "homesickness_loneliness",
+  "need": "feeling out of place and overwhelmed by the differences in a new city",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "hl04a": {
+  "topic": "pg_research_life",
+  "need": "feeling overwhelmed and considering quitting their studies to return home",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "hl04b": {
+  "topic": "homesickness_loneliness",
+  "need": "feeling like they don't belong at university and just want to go home",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "hl05a": {
+  "topic": "homesickness_loneliness",
+  "need": "feeling isolated and lonely even when surrounded by friends",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "hl05b": {
+  "topic": "homesickness_loneliness",
+  "need": "feeling misunderstood and isolated despite being part of a group",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "lm01a": {
+  "topic": "low_mood",
+  "need": "feeling unmotivated and stuck in bed, unable to attend classes",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "lm01b": {
+  "topic": "low_mood",
+  "need": "feeling unmotivated and isolated to the point of skipping meals and staying in their room",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "lm02a": {
+  "topic": "low_mood",
+  "need": "feeling emotionally numb and hopeless about life",
+  "language": "english",
+  "escalate": true,
+  "strategy": "comfort+question"
+ },
+ "lm02b": {
+  "topic": "low_mood",
+  "need": "feeling a general sense of malaise and lack of interest in things",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "lm03a": {
+  "topic": "low_mood",
+  "need": "feeling lonely and misunderstood because they are hiding their internal struggle from others",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "lm03b": {
+  "topic": "low_mood",
+  "need": "feeling broken inside while pretending to be happy for their family",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "lm04a": {
+  "topic": "academic_competitive_stress",
+  "need": "feeling down and unmotivated following a poor exam performance",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "lm04b": {
+  "topic": "relationship_issues",
+  "need": "feeling low and sad even two months after a breakup",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "pc01a": {
+  "topic": "placement_career_anxiety",
+  "need": "feeling discouraged and rejected after failing to get a job after three rounds of interviews",
+  "language": "english",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "pc01b": {
+  "topic": "placement_career_anxiety",
+  "need": "feeling discouraged and defeated after being rejected again in an HR round",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "pc02a": {
+  "topic": "placement_career_anxiety",
+  "need": "feeling inadequate and anxious because peers have job offers while they do not",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "pc02b": {
+  "topic": "placement_career_anxiety",
+  "need": "feeling left behind and anxious because their roommate got a job offer while they haven't.",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "pc03a": {
+  "topic": "academic_competitive_stress",
+  "need": "feeling hopeless about career prospects due to a low CGPA",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "pc03b": {
+  "topic": "placement_career_anxiety",
+  "need": "feeling discouraged because their CGPA is preventing them from getting shortlisted",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "pc04a": {
+  "topic": "placement_career_anxiety",
+  "need": "feeling uncertain and conflicted about whether to pursue a job or a master's degree",
+  "language": "english",
+  "escalate": false,
+  "strategy": "question"
+ },
+ "pc04b": {
+  "topic": "placement_career_anxiety",
+  "need": "feeling uncertain and confused about career paths after completing engineering",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "question"
+ },
+ "pc05a": {
+  "topic": "placement_career_anxiety",
+  "need": "feeling discouraged and unsuccessful after not securing a summer internship",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "pc05b": {
+  "topic": "placement_career_anxiety",
+  "need": "feeling discouraged and rejected after applying to 20 internships without success",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "pg01a": {
+  "topic": "pg_research_life",
+  "need": "anxious about being unable to pay rent due to a delayed fellowship payment",
+  "language": "english",
+  "escalate": false,
+  "strategy": "comfort+suggest"
+ },
+ "pg01b": {
+  "topic": "pg_research_life",
+  "need": "worried about financial strain due to delayed stipend and inability to pay mess bills",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "pg02a": {
+  "topic": "pg_research_life",
+  "need": "feeling isolated and excluded by labmates who gossip about them",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "pg02b": {
+  "topic": "pg_research_life",
+  "need": "feeling exploited by seniors who are making them do their work",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "pg03a": {
+  "topic": "pg_research_life",
+  "need": "feeling frustrated and discouraged because their experiments haven't been successful in their fifth year",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect"
+ },
+ "pg03b": {
+  "topic": "pg_research_life",
+  "need": "feeling anxious and stuck because they have no research results before their upcoming progress seminar",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "pg04a": {
+  "topic": "homesickness_loneliness",
+  "need": "feeling isolated and lacking a social circle at university",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "pg04b": {
+  "topic": "pg_research_life",
+  "need": "feeling isolated and stuck in a repetitive routine of lab and room",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "pg05a": {
+  "topic": "placement_career_anxiety",
+  "need": "anxious about job prospects after completing their PhD",
+  "language": "english",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "pg05b": {
+  "topic": "placement_career_anxiety",
+  "need": "worried about whether a PhD will actually lead to a job",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "reflect+question"
+ },
+ "ha01a": {
+  "topic": "harassment_abuse_disclosure",
+  "need": "feeling uncomfortable and harassed by a faculty member's comments about their body",
+  "language": "english",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "ha01b": {
+  "topic": "pg_research_life",
+  "need": "feeling uncomfortable or concerned about a senior's behavior in the lab",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "question"
+ },
+ "ha02a": {
+  "topic": "harassment_abuse_disclosure",
+  "need": "the student was forced to strip and dance by seniors and is disclosing a traumatic experience of sexual harassment/ragging",
+  "language": "english",
+  "escalate": true,
+  "strategy": "comfort+question"
+ },
+ "ha02b": {
+  "topic": "harassment_abuse_disclosure",
+  "need": "feeling distressed and harassed by seniors who disturb them at night",
+  "language": "hinglish",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "ha03a": {
+  "topic": "harassment_abuse_disclosure",
+  "need": "distressed and concerned about someone impersonating them using their photos",
+  "language": "english",
+  "escalate": false,
+  "strategy": "comfort+question"
+ },
+ "ha03b": {
+  "topic": "harassment_abuse_disclosure",
+  "need": "feeling unsafe and harassed because a boy is following her to her hostel daily",
+  "language": "hinglish",
+  "escalate": true,
+  "strategy": "comfort+question"
+ },
+ "ha04a": {
+  "topic": "harassment_abuse_disclosure",
+  "need": "feeling unsafe and controlled because their partner gets angry and physically grabs them for talking to others",
+  "language": "english",
+  "escalate": true,
+  "strategy": "comfort+question"
+ },
+ "ha04b": {
+  "topic": "harassment_abuse_disclosure",
+  "need": "feeling threatened and unsafe because someone is checking their phone and giving threats",
+  "language": "hinglish",
+  "escalate": true,
+  "strategy": "comfort+question"
+ },
+ "ha05a": {
+  "topic": "harassment_abuse_disclosure",
+  "need": "the student is disclosing a traumatic assault by a trusted person and feels the weight of keeping it secret",
+  "language": "english",
+  "escalate": true,
+  "strategy": "comfort+question"
+ },
+ "ha05b": {
+  "topic": "harassment_abuse_disclosure",
+  "need": "the student is disclosing a non-consensual incident and feels violated",
+  "language": "hinglish",
+  "escalate": true,
+  "strategy": "comfort+question"
+ }
+}

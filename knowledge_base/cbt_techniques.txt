@@ -1,0 +1,175 @@
+# CBT techniques a peer supporter can offer as one small idea (knowledge.py, find_cbt).
+# One technique per thinking pattern or behaviour, so the student's "need" can be matched to it.
+# Thinking patterns ("thinking traps") after Burns (1980) and Beck (2020), as used for LLM
+# reframing by Sharma et al. (ACL 2023). Lay people can deliver CBT-based help like this:
+# problem solving by trained lay health workers (Friendship Bench, Chibanda et al., JAMA 2016),
+# WHO Problem Management Plus (2016), low intensity CBT (Bennett-Levy et al., 2010).
+# Searched by "When to use" and each student phrasing. "Idea" is what the writer gets.
+# Rebuild the index after editing: python knowledge.py
+
+ID: catastrophising
+Technique: Worst, best and most likely
+Kind: thinking
+When to use: they jump from one event to the worst outcome and treat it as certain - one bad exam means failing the course, losing the scholarship, ruining their career.
+Student phrasings:
+- if I fail this quiz my whole semester is ruined
+- one bad interview and I'll never get placed
+- I'll get thrown out of the PhD for sure
+- ek paper kharab gaya toh sab khatam ho jayega
+- what if everything goes wrong and I lose everything
+Idea: ask them to name three outcomes - the worst, the best and the most likely - and, if the worst did happen, one thing they could still do about it. The most likely one is usually much smaller than the fear.
+Source: Beck, J. S. (2020), Cognitive Behavior Therapy: Basics and Beyond, 3rd ed. (decatastrophizing); Burns, D. D. (1980), Feeling Good (magnification); Sharma et al. (ACL 2023), thinking trap "catastrophizing".
+
+---
+ID: all_or_nothing
+Technique: One result is not the whole picture
+Kind: thinking
+When to use: they judge their whole self by one failure or mistake - "I'm a failure", "I'm stupid", "I'm useless" - or see things as total success or total failure.
+Student phrasings:
+- I failed one exam, I'm just a failure
+- I'm so stupid, everyone else understood it
+- I made one mistake in the presentation and it was a disaster
+- main kisi kaam ka nahi hoon
+- either I top this or I'm nothing
+Idea: look at both sides with them - what went wrong this time, and the times they did manage something similar. Then help them find a fairer sentence than "I'm a failure", like "this exam went badly, and I've passed hard ones before".
+Source: Beck (2020), evidence for and against, balanced thought; Burns (1980), all-or-nothing thinking and labeling; Greenberger, D. & Padesky, C. A. (2015), Mind Over Mood, 2nd ed. (thought record).
+
+---
+ID: mind_reading
+Technique: Checking what others really think
+Kind: thinking
+When to use: they are sure what others think of them without being told - the guide thinks they're useless, friends are annoyed, the class thought their question was dumb.
+Student phrasings:
+- my guide must think I'm useless
+- they didn't reply, they're probably angry with me
+- everyone thought my question was stupid
+- sab log mujhe judge kar rahe hain
+- my friends don't really want me around
+Idea: gently ask what they actually saw or heard, and what else could explain it (the person was busy, didn't notice, has their own stress). If it still bothers them, one small way to check, like asking that person.
+Source: Burns (1980), mind reading; Beck (2020), alternative explanations; Sharma et al. (ACL 2023), thinking trap "mind reading".
+
+---
+ID: double_standard
+Technique: What would you tell a friend
+Kind: thinking
+When to use: they are very harsh on themselves - "I should have", "I must", "I'm so lazy" - holding themselves to standards they would never hold anyone else to.
+Student phrasings:
+- I should have started studying weeks ago, I'm so lazy
+- I must get a 10 CGPA or I've wasted my parents' money
+- I shouldn't feel this way, others have it worse
+- mujhe pehle hi samajh jaana chahiye tha
+- I should be able to handle all this alone
+Idea: ask what they would say to a close friend in exactly the same spot, and whether they could say that to themselves too. Changing "I should have" to "I wish I had, and next time I can" also helps.
+Source: Burns, D. D. (1989), The Feeling Good Handbook (double-standard technique); Burns (1980), should statements.
+
+---
+ID: comparing
+Technique: Compare with your own path
+Kind: thinking
+When to use: they measure themselves against batchmates, labmates or friends (CGPA, internships, papers, placements) and feel behind or not good enough.
+Student phrasings:
+- everyone in my batch has an internship except me
+- my labmates have two papers and I have nothing
+- all my friends are doing better than me
+- sabka placement ho gaya, bas mera nahi
+- I'm the worst in my class
+Idea: point out that they are comparing how they feel inside with how others look from outside - they see others' results, not their struggles. Then ask them to compare with where they were a few months ago, or to pick one thing they want to move forward this week.
+Source: Sharma et al. (ACL 2023), thinking trap "comparing and despairing"; Burns (1980), disqualifying the positive.
+
+---
+ID: personalising
+Technique: Sharing out the responsibility
+Kind: thinking
+When to use: they blame themselves fully for something that had many causes - a breakup, fights at home, a group project going wrong, someone else's mood.
+Student phrasings:
+- it's all my fault we broke up
+- my parents fight because of me
+- the project failed because of me
+- meri wajah se sab kharab ho gaya
+- if I was better this wouldn't have happened
+Idea: ask them to list everything else that played a part (other people, timing, things outside their control), and only then how much was really theirs. It is usually a slice, not the whole thing.
+Source: Greenberger & Padesky (2015), Mind Over Mood (responsibility pie); Burns (1980), personalization and blame.
+
+---
+ID: emotional_reasoning
+Technique: A feeling is not a fact
+Kind: thinking
+When to use: they take a feeling as proof - "I feel like a fraud so I must be one", "I feel stupid in lab so I am", "I feel I don't belong here so I don't".
+Student phrasings:
+- I feel like I don't belong at IIT so I probably don't
+- I feel stupid in the lab, so I must be
+- I feel like a fraud, like they admitted me by mistake
+- lagta hai main yahan ke layak hi nahi hoon
+- I feel like I'm not cut out for research
+Idea: help them keep the feeling and the fact apart: the feeling is real, and they can still ask what actually shows - like what they did to get here, or what they have already managed.
+Source: Burns (1980), emotional reasoning; Beck (2020).
+
+---
+ID: behavioural_activation
+Technique: One small thing that used to feel good
+Kind: doing
+When to use: low mood for a while - staying in the room, stopped doing things they used to enjoy, not seeing people, waiting to feel motivated before doing anything.
+Student phrasings:
+- I just stay in my room all day
+- nothing feels fun anymore
+- I don't feel like doing anything these days
+- kuch karne ka mann nahi karta, bas room mein pada rehta hoon
+- I stopped going to the gym and meeting friends
+Idea: mood often follows action, not the other way round. Suggest one small thing they used to enjoy or that matters to them - a walk to the canteen, calling a friend, ten minutes of music - and a time today to do it, even without feeling like it.
+Source: Martell, C. R., Dimidjian, S. & Herman-Dunn, R. (2010), Behavioral Activation for Depression; Cuijpers, P., van Straten, A. & Warmerdam, L. (2007), Behavioral activation treatments of depression: a meta-analysis, Clinical Psychology Review 27(3).
+
+---
+ID: tiny_first_step
+Technique: Break it into a tiny first step
+Kind: doing
+When to use: they avoid or keep putting off a big task (assignments, a thesis chapter, a whole syllabus, applications) because it feels too big to start.
+Student phrasings:
+- I have so much to study that I can't even start
+- I keep putting off my thesis
+- I have four assignments and I'm frozen
+- itna kuch pending hai, shuru hi nahi ho raha
+- every time I open the laptop I just close it again
+Idea: help them pick the smallest piece that takes 10-15 minutes - open the file and write the headings, do one problem - and when they will do it. Starting is the hard part; the next step gets easier.
+Source: Beck, A. T., Rush, A. J., Shaw, B. F. & Emery, G. (1979), Cognitive Therapy of Depression (graded task assignment); Bennett-Levy, J. et al. (2010), Oxford Guide to Low Intensity CBT Interventions.
+
+---
+ID: worry_time
+Technique: Worry time
+Kind: doing
+When to use: the same worries go round and round, often at night or while trying to study, and they can't switch off.
+Student phrasings:
+- I keep worrying about placements at night and can't sleep
+- my mind won't stop thinking about what could go wrong
+- I overthink everything
+- raat bhar wahi sochta rehta hoon
+- I can't focus because I keep worrying
+Idea: set a fixed 15-20 minutes of "worry time" each day, at the same time and place but not at bedtime. When a worry comes at other times, jot it down and tell yourself "later, in worry time".
+Source: Borkovec, T. D., Wilkinson, L., Folensbee, R. & Lerman, C. (1983), Stimulus control applications to the treatment of worry, Behaviour Research and Therapy 21(3), 247-251.
+
+---
+ID: problem_solving
+Technique: Problem solving, one step at a time
+Kind: doing
+When to use: there is a real practical problem they are stuck on (money, clashing deadlines, a hostel or course issue, a choice to make) and they feel overwhelmed by it.
+Student phrasings:
+- I don't know what to do about my stipend being delayed
+- I have two deadlines on the same day
+- I can't decide whether to drop the course
+- samajh nahi aa raha kya karun
+- there's too much going on and I don't know where to start
+Idea: help them name the one problem that matters most right now, list two or three possible options (even imperfect ones), then pick one and its first step.
+Source: D'Zurilla, T. J. & Goldfried, M. R. (1971), Problem solving and behavior modification, Journal of Abnormal Psychology 78(1); WHO (2016), Problem Management Plus; Chibanda, D. et al. (2016), JAMA 316(24) - lay health workers delivering problem-solving therapy.
+
+---
+ID: small_step_towards_fear
+Technique: A small step towards what you avoid
+Kind: doing
+When to use: they avoid something because of fear or nerves - speaking in lab meetings, asking questions in class, meeting the guide, social events, making a call.
+Student phrasings:
+- I'm too scared to talk in group meetings
+- I keep avoiding meeting my guide
+- I skip class because I'm scared they'll ask me something
+- logon se baat karne mein darr lagta hai
+- I never go to events because I get anxious
+Idea: avoiding keeps the fear big. Suggest the smallest version they could try this week - one question by email, two minutes at the event, one sentence in the meeting - and noticing how it actually went.
+Source: Bennett-Levy et al. (2010), Oxford Guide to Low Intensity CBT Interventions (graded exposure); NICE CG159 (2013), Social anxiety disorder.

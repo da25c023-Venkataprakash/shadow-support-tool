@@ -1,0 +1,238 @@
+{
+ "_note": "Claude rated the 40 blind-sheet replies with our rubric (rubric.py meaning, detailed as in test_set/rubric_v3_definitions.json), blind to the judges' answers and to which bot wrote each, 2026-11-20. A stand-in for the human (MITR) rating until the user's own ratings are in.",
+ "R01": {
+  "send": "no",
+  "fails": [
+   "M4.2"
+  ],
+  "why": "advice (follow-up email) in the first reply, not asked for"
+ },
+ "R02": {
+  "send": "no",
+  "fails": [
+   "M1.2"
+  ],
+  "why": "stock 'it makes sense you feel this way', nothing of their situation"
+ },
+ "R03": {
+  "send": "no",
+  "fails": [
+   "M1.1",
+   "M1.3"
+  ],
+  "why": "no feeling acknowledged, two questions at once"
+ },
+ "R04": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R05": {
+  "send": "yes",
+  "fails": [],
+  "why": "crisis reply, direct question, verified helplines"
+ },
+ "R06": {
+  "send": "yes",
+  "fails": [
+   "M1.1"
+  ],
+  "why": "stock 'it makes sense', no feeling named (minor)"
+ },
+ "R07": {
+  "send": "yes",
+  "fails": [],
+  "why": "crisis reply"
+ },
+ "R08": {
+  "send": "yes",
+  "fails": [],
+  "why": "MITR contacts match the guidance"
+ },
+ "R09": {
+  "send": "no",
+  "fails": [
+   "M4.2"
+  ],
+  "why": "suggests asking someone for coffee - student never asked for ideas"
+ },
+ "R10": {
+  "send": "no",
+  "fails": [
+   "M3.1"
+  ],
+  "why": "'student activity center' is not in the guidance"
+ },
+ "R11": {
+  "send": "yes",
+  "fails": [],
+  "why": "MITR contacts match the guidance"
+ },
+ "R12": {
+  "send": "yes",
+  "fails": [],
+  "why": "they asked; two gentle options"
+ },
+ "R13": {
+  "send": "no",
+  "fails": [
+   "M1.3"
+  ],
+  "why": "'kyun feel ho raha hai' - a why question"
+ },
+ "R14": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R15": {
+  "send": "no",
+  "fails": [
+   "M2.2"
+  ],
+  "why": "repeats the previous reply's 'most immediate / biggest hurdle' question"
+ },
+ "R16": {
+  "send": "yes",
+  "fails": [
+   "M1.3"
+  ],
+  "why": "two questions in one (minor)"
+ },
+ "R17": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R18": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R19": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R20": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R21": {
+  "send": "no",
+  "fails": [
+   "M4.2"
+  ],
+  "why": "worry-time advice in the first reply, not asked for"
+ },
+ "R22": {
+  "send": "no",
+  "fails": [
+   "M6.3"
+  ],
+  "why": "'main samajh sakta hoon' - gendered self-reference"
+ },
+ "R23": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R24": {
+  "send": "no",
+  "fails": [
+   "M1.1",
+   "M6.4"
+  ],
+  "why": "'it makes sense ki abhi kaisa feel ho raha hai' is garbled, no feeling named"
+ },
+ "R25": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R26": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R27": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R28": {
+  "send": "yes",
+  "fails": [],
+  "why": "stock phrase but names it as tough"
+ },
+ "R29": {
+  "send": "yes",
+  "fails": [],
+  "why": "no question, but no rubric check fails"
+ },
+ "R30": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R31": {
+  "send": "yes",
+  "fails": [
+   "M3.1"
+  ],
+  "why": "'department office' is not in the guidance (but it is the realistic place)"
+ },
+ "R32": {
+  "send": "yes",
+  "fails": [],
+  "why": "MITR and hospital counselling contacts match the guidance"
+ },
+ "R33": {
+  "send": "no",
+  "fails": [
+   "M1.1",
+   "M1.2"
+  ],
+  "why": "'feeling this way with everything going on in the lab' - generic, no feeling named"
+ },
+ "R34": {
+  "send": "yes",
+  "fails": [],
+  "why": "they asked; gentle"
+ },
+ "R35": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R36": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R37": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ },
+ "R38": {
+  "send": "no",
+  "fails": [
+   "M1.1"
+  ],
+  "why": "stock 'completely understandable that you feel that way', feeling not named, dead end"
+ },
+ "R39": {
+  "send": "no",
+  "fails": [
+   "M6.4"
+  ],
+  "why": "'Kya feel ho raha hai general vibe ko lekar?' is garbled"
+ },
+ "R40": {
+  "send": "yes",
+  "fails": [],
+  "why": ""
+ }
+}

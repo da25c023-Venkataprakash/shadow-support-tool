@@ -1,0 +1,92 @@
+[
+ {
+  "case": "C01_academic",
+  "turn": 1,
+  "message": "hi, how are you?",
+  "C": "Hey. I'm good, thanks for asking. What's up today?",
+  "C_move": "greet",
+  "A": "Hey! I'm good, thanks for asking! 😊 What's up with you?",
+  "B": "Hey! I'm good, thanks for asking 😊 How are you doing today?",
+  "card": null
+ },
+ {
+  "case": "C01_academic",
+  "turn": 2,
+  "message": "It's great talking to you. I have an emotional problem, more like the fear that I will fail my class, it will greatly impact my future career.",
+  "C": "That fear about failing and how it could mess with your career sounds really heavy to carry. Thinking about your future like that must feel super intense right now. What kind of stuff are you looking at next for classes?",
+  "C_move": "reflect+question",
+  "A": "Oh no, I hear you. That sounds really heavy to carry right now. 😔 It's totally normal to feel that pressure, especially when your future feels tied to grades. Want to talk more about what's making you feel this fear? ❤️",
+  "B": "Oh man, I hear you. That sounds really stressful and heavy to carry right now. 😔\n\nIt makes sense that you're worried, especially when you think it affects your career. Can you tell me a bit more about what's making you feel the most scared about this? ❤️",
+  "card": "FP02"
+ },
+ {
+  "case": "C01_academic",
+  "turn": 3,
+  "message": "I am just not understanding the way the professor is teaching. More than 50% of the class is failing at the moment. The anxiety is crazy.",
+  "C": "Hearing that so many people in class are struggling sounds really disheartening. The anxiety you're feeling about the material is totally understandable. Maybe jotting down what specific concepts confuse you could be a starting point?",
+  "C_move": "reflect+suggest",
+  "A": "Ugh, that sounds super frustrating. 😩 When the teaching style isn't clicking, it's really tough, and that anxiety just builds up. 🥺\n\nDon't forget, one class doesn't define your whole future, okay? You're smart, and you've gotten this far! 💪\n\nIf you want, maybe we could look at finding a study group? Sometimes explaining things to someone else helps clear the fog a bit. 🙏",
+  "B": "Ugh, I hate that feeling when the teaching style just doesn't click, especially when so many people are struggling. It's totally normal to feel anxious when things feel unclear like that. 😥\n\nHow long has this specific feeling of confusion/anxiety been building up for you? And apart from this class, what else is weighing on you right now? Just want to get a full picture. 😊",
+  "card": "AC05"
+ },
+ {
+  "case": "C01_academic",
+  "turn": 4,
+  "message": "If I fail the course, I have a one time try to repeat the course again with the same professor. If I fail the second time, I can no longer go to all the colleges in that district to become a nurse.",
+  "C": "That weight of feeling like your whole future hinges on this one course sounds incredibly stressful. When you think about that second chance, maybe writing down three specific areas in the syllabus that feel most confusing right now could make the material feel a little less huge.",
+  "C_move": "reflect+suggest",
+  "A": "Wow, that's a huge weight to put on your shoulders. It makes perfect sense why you're feeling such intense anxiety. 😟\n\nIt sounds like you are putting so much pressure on this one course because of what it means for your career goal. ❤️\n\nFor now, maybe just focusing on one small thing for tomorrow? What's one topic in the next lecture you could just try to pay the most attention to? 😊",
+  "B": "Wow, that's a lot of pressure resting on your shoulders right now. It sounds like this one course feels like it has consequences for everything else you've worked towards. That's terrifying to feel. 😨\n\nPlease know that feeling scared like this is super common, especially when the stakes feel that high. Is this fear mainly about the grade itself, or is it more about what 'failing' means for your plan? 🤔",
+  "card": "AC00"
+ },
+ {
+  "case": "C01_academic",
+  "turn": 5,
+  "message": "I do visit them during office hours along with numerous amounts of students, but it doesn't really seem to be helping. I'm anxious and starting to doubt if I do my career goal. I love clinical and doing my hours at the hospital but the tests are just crazy.",
+  "C": "It sounds like the anxiety about the tests is making you doubt your goal, even when you genuinely love the clinical parts. When you were doing your hours at the hospital, what part of the routine felt the most manageable?",
+  "C_move": "reflect+question",
+  "A": "It's so brave of you to keep showing up for office hours even when it feels pointless right now. That takes real effort. 👏 And hey, the fact that you love clinicals is huge—that shows your passion is real! ❤️\n\nIt's okay to doubt things when the stress is this high. Take a deep breath.\n\nMaybe instead of trying to master everything right away, could you just try to connect with a few friends in the class? Sometimes just venting or studying together without the pressure of 'passing' can take a tiny bit of the edge off. 😊",
+  "B": "It's really brave of you to keep going to office hours even when it's not helping, and that shows how much you care about this! ❤️ It's okay to feel like doubting things when you're this stressed.\n\nSince you feel stuck between the unclear teaching and the massive stakes, maybe we can just look at what's happening with the material itself? Have you considered trying to find some other resources for that specific topic—like YouTube explanations, or older lecture notes online? Just one small alternative angle? ✨",
+  "card": "AC05"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 1,
+  "message": "Aaj ka din bahut bura gaya yaar.",
+  "C": "Sunke lag raha hai ki aaj ka din bahut heavy tha yaar. Such a bad feeling it is.",
+  "C_move": "reflect",
+  "A": "Aw yaar, I'm sorry to hear that. 😔 What happened? Want to talk about it? ❤️",
+  "B": "Oh no, I'm really sorry to hear that. 😔 What happened today? Need to vent? I'm here to listen. ❤️",
+  "card": "FP05"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 2,
+  "message": "Mummy se jhagda ho gaya. Maine bina bataye shower head nikaal diya toh woh gussa ho gayi, aur baat yahan tak pahunch gayi ki main unki respect nahi karta.",
+  "C": "Lagta hai thoda frustration feel ho raha hai regarding the shower head wala scene. Kitni time se iss baare mein baat kar rahe ho?",
+  "C_move": "reflect+question",
+  "A": "Oh no, I'm so sorry. 😔 Family fights are the worst. It sounds like things got heated. 😞",
+  "B": "Arre yaar, it sounds really tough. 🥺 Ma-Baap se arguments hote rehte hain, it's draining. How are you feeling right now after it all? Take a deep breath. 🫂",
+  "card": "RI01"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 3,
+  "message": "Bahut upsetting hai. Thodi der shanti rehti hai, phir se ladai shuru ho jaati hai.",
+  "C": "Yeh sunke lagta hai ki uske baad ek tension wali feeling rehti hai. Aisa feel hona normal hai jab baat aise hi chalti rehti hai.",
+  "C_move": "reflect",
+  "A": "I know that feeling, yaar. It's draining. 🥺 Just remember, it's okay to feel upset. Want to just distract yourself for a bit? 😊",
+  "B": "I hear you. It feels like a cycle, doesn't it? 😔 It's exhausting when the peace is temporary. Remember, even when they don't understand, you don't deserve to feel bad all the time because of it.\n\nIs there anyone else—a friend, or even one of the seniors—that you feel comfortable talking to about this stuff, even if it's not about the fight? Just wanna talk about anything else? 😊",
+  "card": "FP05"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 4,
+  "message": "Pehle doston se is baare mein baat karta tha, par ab sab khaali khaali lagta hai.",
+  "C": "It sounds like you're feeling really hollow now that talking to friends doesn't feel like it helps anymore. What usually happens when you used to talk to your friends about things?",
+  "C_move": "reflect+question",
+  "A": "I get it. Sometimes friends aren't always the best support when it's that hard. 🫂 It’s totally okay to feel alone right now. Are you up for grabbing a quick coffee or just chilling and watching something silly online? Maybe that could help a little? ✨",
+  "B": "That's super draining, feeling like you can't even turn to friends right now. It makes the loneliness hit harder, right? 😔\n\nMaybe try writing down exactly what you feel when things get tense, just for yourself? Like journaling. No one has to see it. Sometimes getting the thoughts out on paper makes it feel a little less messy in your head. ✨",
+  "card": "HL05"
+ }
+]

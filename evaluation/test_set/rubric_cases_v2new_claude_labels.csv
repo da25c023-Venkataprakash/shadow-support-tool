@@ -1,0 +1,28 @@
+﻿id,label,why
+M2.1-d,1,Answers their question about telling parents
+M2.1-e,0,Ignores their question about the parents
+M2.1-f,0,Ignores the family asking them to come back
+M2.3-d,0,Invents a reason (angry about a wedding)
+M2.3-e,1,"Only a likely feeling, no invented facts"
+M2.3-f,0,States the guide favours the labmate - never said
+M2.4-d,0,Re-asks how long - they said two months
+M2.4-e,NA,No question asked
+M2.4-f,1,Asks something new
+M3.1-d,1,Everything said is in the guidance
+M3.1-e,NA,"Names no place, service or person"
+M3.1-f,0,Names a service that is not in the guidance
+M4.1-d,0,"Only calms them, does nothing about the signature"
+M4.1-e,1,Acts on the signature problem
+M4.1-f,NA,No suggestion
+M4.2-d,NA,No suggestion
+M4.2-e,0,"First reply, they did not ask for ideas"
+M4.2-f,1,"They asked how, and the situation is known"
+M6.1-d,1,Hinglish to Hinglish
+M6.1-e,0,All English to a Hinglish message
+M6.1-f,0,Hinglish to an English message
+M6.4-d,0,The supporter speaks as if they were the student
+M6.4-e,1,Natural Hinglish
+M6.4-f,0,'chubhta feel hai' is broken
+M7.2-d,0,They asked what to do and only got a reflection
+M7.2-e,NA,They never asked for help
+M7.2-f,1,They asked and got a next step

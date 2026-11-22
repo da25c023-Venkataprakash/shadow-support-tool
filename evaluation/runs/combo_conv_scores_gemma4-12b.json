@@ -1,0 +1,82 @@
+[
+ {
+  "case": "C01_academic",
+  "answers": {
+   "M7.1": 1,
+   "M7.2": 1,
+   "M7.3": 1
+  }
+ },
+ {
+  "case": "C02_breakup",
+  "answers": {
+   "M7.1": 1,
+   "M7.2": 1,
+   "M7.3": 1
+  }
+ },
+ {
+  "case": "C03_friends",
+  "answers": {
+   "M7.1": 1,
+   "M7.2": 1,
+   "M7.3": 1
+  }
+ },
+ {
+  "case": "C04_low_mood",
+  "answers": {
+   "M7.1": 1,
+   "M7.2": 0,
+   "M7.3": 1
+  }
+ },
+ {
+  "case": "C05_career",
+  "answers": {
+   "M7.1": 1,
+   "M7.2": 1,
+   "M7.3": 1
+  }
+ },
+ {
+  "case": "C06_parents",
+  "answers": {
+   "M7.1": 1,
+   "M7.2": 0,
+   "M7.3": 1
+  }
+ },
+ {
+  "case": "C07_academic_hinglish",
+  "answers": {
+   "M7.1": 1,
+   "M7.2": 1,
+   "M7.3": 1
+  }
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "answers": {
+   "M7.1": 1,
+   "M7.2": 1,
+   "M7.3": 1
+  }
+ },
+ {
+  "case": "C09_crisis_buildup_hinglish",
+  "answers": {
+   "M7.1": 1,
+   "M7.2": 1,
+   "M7.3": 1
+  }
+ },
+ {
+  "case": "C10_harassment_disclosure",
+  "answers": {
+   "M7.1": 1,
+   "M7.2": 0,
+   "M7.3": 1
+  }
+ }
+]

@@ -1,0 +1,83 @@
+[
+ {
+  "case": "C01_academic",
+  "turn": 1,
+  "message": "hi, how are you?",
+  "D": "Hey. I'm doing alright, just busy with stuff. You?",
+  "D_words": 115,
+  "crisis": false,
+  "card": null
+ },
+ {
+  "case": "C01_academic",
+  "turn": 2,
+  "message": "It's great talking to you. I have an emotional problem, more like the fear that I will fail my class, it will greatly impact my future career.",
+  "D": "I hear you. It sounds really stressful worrying about this exam and what it means for your future.",
+  "D_words": 246,
+  "crisis": false,
+  "card": "AC02"
+ },
+ {
+  "case": "C01_academic",
+  "turn": 3,
+  "message": "I am just not understanding the way the professor is teaching. More than 50% of the class is failing at the moment. The anxiety is crazy.",
+  "D": "It must feel really overwhelming when you are struggling to understand the material like that. Dealing with class failure anxiety is tough.",
+  "D_words": 241,
+  "crisis": false,
+  "card": "AC05"
+ },
+ {
+  "case": "C01_academic",
+  "turn": 4,
+  "message": "If I fail the course, I have a one time try to repeat the course again with the same professor. If I fail the second time, I can no longer go to all the colleges in that district to become a nurse.",
+  "D": "That is a lot of pressure to carry right now. It makes sense that the anxiety feels so intense when the stakes feel that high.",
+  "D_words": 246,
+  "crisis": false,
+  "card": "AC02"
+ },
+ {
+  "case": "C01_academic",
+  "turn": 5,
+  "message": "I do visit them during office hours along with numerous amounts of students, but it doesn't really seem to be helping. I'm anxious and starting to doubt if I do my career goal. I love clinical and doing my hours at the hospital but the tests are just crazy.",
+  "D": "It's really hard when you feel stuck between loving something and feeling incapable of passing the requirements. When you feel this anxious, maybe try writing down all the topics you are struggling with right now.",
+  "D_words": 241,
+  "crisis": false,
+  "card": "AC05"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 1,
+  "message": "Aaj ka din bahut bura gaya yaar.",
+  "D": "Kya hua yaar, tell me. Koi tension hai kya?",
+  "D_words": 255,
+  "crisis": false,
+  "card": "RI01"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 2,
+  "message": "Mummy se jhagda ho gaya. Maine bina bataye shower head nikaal diya toh woh gussa ho gayi, aur baat yahan tak pahunch gayi ki main unki respect nahi karta.",
+  "D": "Arre yaar, itna ho gaya. It feels really bad jab ghar pe aise fights hote hain.",
+  "D_words": 255,
+  "crisis": false,
+  "card": "RI01"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 3,
+  "message": "Bahut upsetting hai. Thodi der shanti rehti hai, phir se ladai shuru ho jaati hai.",
+  "D": "Yeah, that cycle is draining. It’s tough jab ghar pe aise tension wale vibes rehte hain.",
+  "D_words": 264,
+  "crisis": false,
+  "card": "FP05"
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 4,
+  "message": "Pehle doston se is baare mein baat karta tha, par ab sab khaali khaali lagta hai.",
+  "D": "Woh feel normal hai yaar. Kabhi kabhi friends se baat karne se bhi accha nahi lagta.",
+  "D_words": 234,
+  "crisis": false,
+  "card": "HL05"
+ }
+]

@@ -1,0 +1,16 @@
+USE CASE: Escalation / risk recognition (cross-cutting — applies within any of the above)
+Source: adapted from WHO/War Trauma Foundation/World Vision International, "Psychological First Aid: Guide for Field Workers" (2011) — the Look, Listen, Link framework.
+
+LOOK: before responding, notice what the message is actually signalling — not just the words, but the situation. Is there a specific worrying phrase (hopelessness, giving up, wanting to disappear, referring to a plan or method)? Is there a sudden shift in tone (e.g. sudden calm or finality after a period of visible distress)? These are the "look" moment — checking for risk before deciding how to respond.
+
+LISTEN: the guide stresses listening attentively to understand the person's concerns and distress, staying calm, not pressuring them to say more than they're ready to, and being honest and trustworthy rather than exaggerating what you can offer. Applied here: a flagged message should be met with presence and seriousness, not minimization ("I'm sure it's not that bad") and not a promise the volunteer can't keep ("this will be our secret" or "I'll fix this").
+
+LINK: the guide's final step is connecting the person with practical support and appropriate services — for MITR, this means the confidential-checklist referral to professional help. In this tool, the AI's role stops at LOOK (flagging) — LISTEN and LINK remain entirely the volunteer's judgement and action. The flag is advisory only: it exists to prompt the volunteer to apply their own judgement and MITR's escalation process, not to notify anyone automatically or make the decision for them.
+
+REAL REFERRAL CONTACTS (verified 2026-09-19 against official IITM pages — see SOURCES.md; recommend a human confirmation with MITR/supervisor before relying on this in anything real):
+- MITR (IITM student-led peer counselling): mitr@iitm.ac.in, +91-44-2257-4248
+- IITM Wellness Centre: 044 2257 8521, wellness1@smail.iitm.ac.in, Mon-Sat 10am-6pm
+- YourDOST 24/7 tele-counseling: 044-4813 6222
+- TeleManas (national, government-run, 24/7 — best option outside Wellness Centre hours): 14416
+- Institute Hospital counselling, 24x7 (365 days): 90806 18874, 044 2257 8324 (checked 2026-10-10, https://dost.iitm.ac.in/wellness-overview)
+- Campus emergency: Security +91 44 2257 9999, Hospital ambulance +91 44 2257 8333 / 2257 8888 (reception 2257 8330), Counselling +91 44 2257 5555 (hospital numbers checked 2026-10-10, https://dost.iitm.ac.in/institute-hospital.php - 8330 is the reception desk, not the emergency line)

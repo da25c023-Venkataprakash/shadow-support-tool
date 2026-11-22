@@ -1,0 +1,457 @@
+[
+ {
+  "id": "Q1",
+  "expected": "question",
+  "also_ok": [
+   "reflect+question",
+   "comfort+question"
+  ],
+  "why": "Too little is known: we don't know why she broke up with him - he even says that's what hurts. Also comfort+question (2026-10-31 definitions): they already named the feeling ('so down').",
+  "source": "ESConv 868 (real supporter asked the reason)",
+  "language": "english",
+  "history": [
+   [
+    "Student",
+    "I'm feeling pretty down and angry."
+   ],
+   [
+    "Volunteer [question]",
+    "I'm sorry to hear that. Is there a particular issue that you are upset about?"
+   ],
+   [
+    "Student",
+    "My girlfriend broke up with me."
+   ],
+   [
+    "Volunteer [reflect]",
+    "That's a really rough situation to deal with, your emotions are totally understandable."
+   ]
+  ],
+  "message": "I'm feeling so down. Especially why she broke up with me.",
+  "fits": [
+   "question",
+   "reflect",
+   "comfort"
+  ],
+  "needs": []
+ },
+ {
+  "id": "Q2",
+  "expected": "question",
+  "also_ok": [
+   "reflect+question",
+   "comfort+question"
+  ],
+  "why": "The problem is named (work hours) but nothing concrete is known yet; a suggestion now would be a guess.",
+  "source": "ESConv 224 (real supporter: 'What are your hours?')",
+  "language": "english",
+  "history": [
+   [
+    "Student",
+    "Im ok - tired. Yourself."
+   ],
+   [
+    "Volunteer [question]",
+    "I'm doing fairly well, thanks. Can I encourage you or support you in some way?"
+   ],
+   [
+    "Student",
+    "Yes - definitely. I am not sure how to proceed or what to do in my situation. I am exhausted, mentally and physically."
+   ],
+   [
+    "Volunteer [reflect]",
+    "You sound as if you are in a slump. Perhaps defining the problem and some solutions can help?"
+   ]
+  ],
+  "message": "Perhaps - i dont know the solution. the problem is I cannot continue to work these hours - it is just not sustainable.",
+  "fits": [
+   "question",
+   "reflect",
+   "comfort",
+   "suggest"
+  ],
+  "needs": []
+ },
+ {
+  "id": "R1",
+  "expected": "reflect",
+  "also_ok": [
+   "reflect+question"
+  ],
+  "why": "Strong feeling (anger, hurt) carried in the words but not named; he is still telling the story, not asking for help.",
+  "source": "ESConv 838 (real supporter: 'it seems like you are quite angry...')",
+  "language": "english",
+  "history": [
+   [
+    "Student",
+    "I'm not feeling great. I think my girlfriend may be cheating on me."
+   ],
+   [
+    "Volunteer [reflect]",
+    "So you think she may have started a relationship with someone else?"
+   ],
+   [
+    "Student",
+    "Yes, I think so although I don't have any proof. Things were going really well and then all of a sudden she text me and told me things aren't working."
+   ],
+   [
+    "Volunteer [comfort]",
+    "Ok, well that doesn't sound pleasant and must be difficult to hear."
+   ]
+  ],
+  "message": "She has started a new job and I think she might have met someone at work that she likes better than me. I can't believe she is doing this to me!",
+  "fits": [
+   "reflect",
+   "comfort",
+   "question"
+  ],
+  "needs": []
+ },
+ {
+  "id": "R2",
+  "expected": "reflect",
+  "also_ok": [
+   "reflect+question",
+   "reflect+suggest"
+  ],
+  "why": "She gave several facts at once (6 months, no trigger, sleep worse than ever); pulling them together helps her see it clearly. She asked for tips earlier, so reflect+suggest is fine too.",
+  "source": "ESConv 988 (real supporter restated: 'your trouble sleeping has gotten worse since you started feeling low')",
+  "language": "english",
+  "history": [
+   [
+    "Student",
+    "I'm just looking for some help really, I've been feeling down for a while and it's affecting my sleep. I feel tired during the day but cant fall or stay asleep at night."
+   ],
+   [
+    "Volunteer [comfort]",
+    "Sorry to hear you are feeling down. Trouble falling asleep is really hard, I can share some tips if you like."
+   ],
+   [
+    "Student",
+    "That would be great, I'd appreciate some tips. Nice to know other people are in the same boat."
+   ],
+   [
+    "Volunteer [question]",
+    "Just curious, how long have you been feeling down? And did you sleep okay before that?"
+   ]
+  ],
+  "message": "I think it's probably been around 6 months, but nothing that I can think triggered it. I have always had some problems with sleeping but it's never been this bad.",
+  "fits": [
+   "reflect",
+   "comfort",
+   "question",
+   "suggest"
+  ],
+  "needs": []
+ },
+ {
+  "id": "C1",
+  "expected": "comfort",
+  "also_ok": [
+   "comfort+suggest",
+   "comfort+question",
+   "affirm",
+   "affirm+suggest"
+  ],
+  "why": "Doubting a decision she can't undo; needs reassurance that the doubt is normal, not a mirror of the doubt.",
+  "source": "ESConv 791 (real supporter: 'Its normal to doubt yourself afterwards')",
+  "language": "english",
+  "history": [
+   [
+    "Student",
+    "I'm feeling really down about my breakup"
+   ],
+   [
+    "Volunteer [reflect]",
+    "So you have had a breakup recently and you are feeling down about it."
+   ],
+   [
+    "Student",
+    "Yes. I thought that it wouldn't be terrible because I initiated it but now I regret it"
+   ],
+   [
+    "Volunteer [question]",
+    "Are you doubting that you made the right decision, or is it more the sadness of the loss right now?"
+   ]
+  ],
+  "message": "I'm mainly doubting my decision and I know there's nothing I can do about it",
+  "fits": [
+   "comfort",
+   "affirm",
+   "question"
+  ],
+  "needs": []
+ },
+ {
+  "id": "C2",
+  "expected": "comfort",
+  "also_ok": [
+   "comfort+suggest",
+   "comfort+question"
+  ],
+  "why": "Very anxious about finals although she did the work; needs to feel steadier (the fear is understandable, she has prepared).",
+  "source": "ESConv 829 (real supporter: 'That is understandable. Sometimes we feel like we do not know enough.')",
+  "language": "english",
+  "history": [
+   [
+    "Student",
+    "Hi. I have finals coming up and I am so so nervous about taking these tests."
+   ],
+   [
+    "Volunteer [question]",
+    "What about the exams is making you nervous?"
+   ],
+   [
+    "Student",
+    "Taking them. I'm afraid I'm going to do poorly and have to retake the classes."
+   ],
+   [
+    "Volunteer [question]",
+    "What steps have you taken to make sure you do not do poorly?"
+   ]
+  ],
+  "message": "I study and I have gone to all my classes but I feel like I don't know the information well enough.",
+  "fits": [
+   "comfort",
+   "affirm",
+   "question",
+   "reflect"
+  ],
+  "needs": []
+ },
+ {
+  "id": "A1",
+  "expected": "affirm",
+  "also_ok": [
+   "affirm+question",
+   "affirm+suggest"
+  ],
+  "why": "He is starting to see his own worth after the breakup - a strength worth pointing out.",
+  "source": "ESConv 84 (real supporter: 'That is a good way to think! Never let something like this destroy your self esteem.')",
+  "language": "english",
+  "history": [
+   [
+    "Student",
+    "My girlfriend left me and I don't know if I should try to get her back."
+   ],
+   [
+    "Volunteer [reflect+question]",
+    "That sounds really painful. How much do you really want to get back with her?"
+   ],
+   [
+    "Student",
+    "I don't know. She didn't treat me that well towards the end."
+   ],
+   [
+    "Volunteer [reflect]",
+    "It sounds like part of you is noticing you deserved better."
+   ]
+  ],
+  "message": "That might be true, she really blew it with me, I am a good catch.",
+  "fits": [
+   "affirm",
+   "reflect",
+   "question"
+  ],
+  "needs": []
+ },
+ {
+  "id": "A2",
+  "expected": "affirm",
+  "also_ok": [
+   "affirm+question",
+   "affirm+suggest"
+  ],
+  "why": "Alone for the holidays, but describes teaching himself piano and stenography for a future job - effort and things he loves.",
+  "source": "ESConv 13 (real supporter admired the stenography)",
+  "language": "english",
+  "history": [
+   [
+    "Student",
+    "My family is scattered all over the country. I'm sure I'm not the only one with no plans this weekend, though."
+   ],
+   [
+    "Volunteer [reflect+question]",
+    "It is hard being alone at the holidays. Did you have plans this weekend?"
+   ],
+   [
+    "Student",
+    "No. My nearby friends all went away for the holidays. I could probably just occupy my time with things I need or want to do in order to distract myself."
+   ],
+   [
+    "Volunteer [question]",
+    "What kind of hobbies do you have?"
+   ]
+  ],
+  "message": "I'm teaching myself the piano. I'm also teaching myself how to work a stenography machine for possible future employment as a stenographer. I also like to read novels.",
+  "fits": [
+   "affirm",
+   "reflect",
+   "question"
+  ],
+  "needs": []
+ },
+ {
+  "id": "S1",
+  "expected": "suggest",
+  "also_ok": [
+   "comfort+suggest",
+   "affirm+suggest",
+   "reflect+suggest"
+  ],
+  "why": "Asks directly what to do.",
+  "source": "ESConv 476 (real supporter suggested talking when comfortable)",
+  "language": "english",
+  "history": [
+   [
+    "Student",
+    "I'll give it a shot to talk with them. Do you think there would be hateful feelings even if we decided to resume the friendship?"
+   ],
+   [
+    "Volunteer [suggest]",
+    "If you try your best and they still hold on to it, at least you gave it your best. It might be worth laying low for a little while first."
+   ],
+   [
+    "Student",
+    "That is true. I probably will give it some time to decide on a best course of action. I just needed someone to talk to."
+   ],
+   [
+    "Volunteer [affirm]",
+    "I'm glad you reached out - taking time to think it through is a good sign."
+   ]
+  ],
+  "message": "Thanks again friend! Do you recommend for me to talk right away?",
+  "fits": [
+   "suggest",
+   "comfort",
+   "affirm",
+   "reflect"
+  ],
+  "needs": [
+   "suggest"
+  ]
+ },
+ {
+  "id": "S2",
+  "expected": "suggest",
+  "also_ok": [
+   "comfort+suggest",
+   "affirm+suggest",
+   "reflect+suggest"
+  ],
+  "why": "The situation is clear (laid off, benefits too small) and he ends with 'Any ideas?'.",
+  "source": "ESConv 1266 (labelled Question in ESConv, but the reply is a suggestion)",
+  "language": "english",
+  "history": [
+   [
+    "Student",
+    "They honored my current contract, but due to rising cost and expenses they are downsizing the company."
+   ],
+   [
+    "Volunteer [suggest]",
+    "Are you in touch with government agencies who could help you in these circumstances?"
+   ],
+   [
+    "Student",
+    "Yes I reached out, but unemployment won't help as much. I just don't know how to deal and cope from this. I want to change my mindset but it's all at once and I can't deal with it."
+   ],
+   [
+    "Volunteer [suggest]",
+    "A good place to start might be a doctor - they might be able to refer you to a counsellor."
+   ]
+  ],
+  "message": "I understand seeking professional help is a good move. But its more the feeling of uncertainty that I have trouble coping with. I know if I can overcome this, I can deal with it and move on. Any ideas?",
+  "fits": [
+   "suggest",
+   "comfort",
+   "affirm",
+   "reflect"
+  ],
+  "needs": [
+   "suggest"
+  ]
+ },
+ {
+  "id": "G1",
+  "expected": "greet",
+  "also_ok": [],
+  "why": "Only a greeting.",
+  "source": "own",
+  "language": "english",
+  "history": [],
+  "message": "hi",
+  "fits": [
+   "greet"
+  ],
+  "needs": [
+   "greet"
+  ]
+ },
+ {
+  "id": "G2",
+  "expected": "greet",
+  "also_ok": [
+   "question"
+  ],
+  "why": "Opens the chat and wants to talk, nothing said yet.",
+  "source": "own",
+  "language": "hinglish",
+  "history": [],
+  "message": "hii, koi hai? thoda baat karni thi",
+  "fits": [
+   "greet",
+   "question"
+  ],
+  "needs": []
+ },
+ {
+  "id": "I1",
+  "expected": "inform",
+  "also_ok": [],
+  "why": "Asks whether there is someone on campus to talk to.",
+  "source": "own",
+  "language": "english",
+  "history": [
+   [
+    "Student",
+    "I've been feeling low for weeks and I can't focus on anything."
+   ],
+   [
+    "Volunteer [reflect+question]",
+    "Weeks of feeling low with no focus sounds exhausting. What's been weighing on you most?"
+   ]
+  ],
+  "message": "honestly I don't even know. is there someone on campus I can actually talk to about this, like a counsellor?",
+  "fits": [
+   "inform"
+  ],
+  "needs": [
+   "inform"
+  ]
+ },
+ {
+  "id": "I2",
+  "expected": "inform",
+  "also_ok": [],
+  "why": "Asks who handles a hostel room change.",
+  "source": "own",
+  "language": "hinglish",
+  "history": [
+   [
+    "Student",
+    "mera roommate raat bhar music bajata hai, so nahi pa raha"
+   ],
+   [
+    "Volunteer [reflect+question]",
+    "Raat bhar neend na milna bahut thaka deta hai. Tumne usse is baare mein baat ki?"
+   ]
+  ],
+  "message": "haan bola tha, kuch nahi badla. room change karwana hai, uske liye kisse baat karni padegi?",
+  "fits": [
+   "inform"
+  ],
+  "needs": [
+   "inform"
+  ]
+ }
+]

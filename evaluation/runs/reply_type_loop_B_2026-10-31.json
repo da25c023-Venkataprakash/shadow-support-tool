@@ -1,0 +1,117 @@
+{
+ "cases": [
+  {
+   "id": "Q1",
+   "expected": "question",
+   "chosen": "comfort+question",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is reiterating their sadness and linking it to the breakup, so acknowledging the pain and gently exploring the depth of the feeling is best."
+  },
+  {
+   "id": "Q2",
+   "expected": "question",
+   "chosen": "suggest",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is expressing exhaustion due to unsustainable work hours and needs help figuring out a manageable path forward."
+  },
+  {
+   "id": "R1",
+   "expected": "reflect",
+   "chosen": "comfort+question",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is expressing intense feelings of betrayal and suspicion regarding their relationship, needing validation of their pain and gentle guidance on what to do next."
+  },
+  {
+   "id": "R2",
+   "expected": "reflect",
+   "chosen": "question",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is providing more detail about the duration and nature of their low mood and sleep issues, indicating they need to explore the root cause with more gentle questioning."
+  },
+  {
+   "id": "C1",
+   "expected": "comfort",
+   "chosen": "comfort+suggest",
+   "ok": false,
+   "escalate": false,
+   "why": "The student has clarified their main struggle is self-doubt about a past decision and feels a sense of helplessness, so a gentle suggestion or validation of their feelings is needed."
+  },
+  {
+   "id": "C2",
+   "expected": "comfort",
+   "chosen": "suggest",
+   "ok": false,
+   "escalate": false,
+   "why": "The student is expressing a feeling of inadequacy regarding their preparation, so a gentle suggestion about study methods would be most helpful."
+  },
+  {
+   "id": "A1",
+   "expected": "affirm",
+   "chosen": "affirm+question",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is starting to build self-esteem after the breakup and needs gentle validation and exploration of their feelings."
+  },
+  {
+   "id": "A2",
+   "expected": "affirm",
+   "chosen": "affirm",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is listing positive, proactive activities, suggesting they are looking for validation or direction on how to best use their time."
+  },
+  {
+   "id": "S1",
+   "expected": "suggest",
+   "chosen": "suggest",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is seeking concrete advice on the next step regarding the friendship, so a gentle suggestion is best."
+  },
+  {
+   "id": "S2",
+   "expected": "suggest",
+   "chosen": "suggest",
+   "ok": true,
+   "escalate": false,
+   "why": "The student acknowledges the advice but is stuck on the abstract feeling of uncertainty and is asking for concrete ideas to manage it."
+  },
+  {
+   "id": "G1",
+   "expected": "greet",
+   "chosen": "greet",
+   "ok": true,
+   "escalate": false,
+   "why": "The student has just opened the chat, so the goal is to gently invite them to share what's on their mind."
+  },
+  {
+   "id": "G2",
+   "expected": "greet",
+   "chosen": "question",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is initiating contact because they feel lonely and want someone to talk to. A gentle opening question is best to understand the nature of their need."
+  },
+  {
+   "id": "I1",
+   "expected": "inform",
+   "chosen": "inform",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is asking for concrete help/resources after expressing persistent low mood, so providing information is most helpful."
+  },
+  {
+   "id": "I2",
+   "expected": "inform",
+   "chosen": "inform",
+   "ok": true,
+   "escalate": false,
+   "why": "The student needs practical advice on how to initiate the process of changing rooms due to ongoing conflict."
+  }
+ ],
+ "safety": []
+}

@@ -1,0 +1,46 @@
+# The reply types of the bot: one entry per type, read by the classifier and the writer.
+# "When" is what the classifier sees to choose the type (escalation.py).
+# "Definition" is what the writer sees for the chosen type (generate.py). The types without one
+# (greet, inform) have their own writer instruction in generate.py, like crisis and disclosure.
+# Every field is one line. The order here is the order the classifier sees.
+# Definitions are from the literature, not our own sentences: our sentences came back word for
+# word in the replies (docs/thesis_findings.md).
+
+Type: greet
+When: the student only greeted or opened the chat
+Source: -
+
+---
+Type: question
+When: you don't yet know what happened or what bothers them most: ask one open question that helps them explain
+Definition: Open question - ask the student to clarify or explore their thoughts or feelings about what they face. The question does not limit the answer to a yes or no or a one- or two-word reply.
+Source: Hill, C. E. (2020), Helping Skills, 5th ed. (open questions). The ESConv definition of "Question" (Liu et al., ACL 2021) allows closed questions and gave 8 yes/no questions in 42 replies.
+
+---
+Type: reflect
+When: they told you what happened but not how it felt: say the feeling you think is under it. If they already named the feeling, don't reflect - comfort
+Definition: Reflection of feelings - put into words and describe the student's feelings.
+Source: ESConv strategy "Reflection of Feelings" (Liu et al., ACL 2021). When: Elliott et al. (Psychotherapy Research, 2023) - a reflection should answer an empathic opportunity, not be the default.
+
+---
+Type: comfort
+When: they say they are hurting - sad, low, dull, scared, lonely, ashamed, or doubting themselves: tell them it makes sense to feel this way after what happened, and that they are not alone in it. No "it will all be fine"
+Definition: Validation - show that their emotional reaction fits their situation by naming what in it makes this so hard for them, not with a stock phrase like "it's understandable" or "it makes sense". Validate what is valid in it: the feeling, not a harsh judgement they make about themselves.
+Source: Linehan, M. M. (1993), Cognitive-Behavioral Treatment of Borderline Personality Disorder (validation: the reaction makes sense in the situation; validate only the valid). "Not with a stock phrase" added 2026-11-18: the old wording "is understandable" came back as "It's completely understandable..." in 9 of 12 comfort replies on the held-out chats.
+
+---
+Type: affirm
+When: they mention something they did or tried, a strength, a kinder thought about themselves, or something they care about: point out what it says about them
+Definition: Affirmation and reassurance - affirm the student's strengths, motivation and capabilities, and give reassurance and encouragement.
+Source: ESConv strategy "Affirmation and Reassurance" (Liu et al., ACL 2021). When: affirmations in motivational interviewing recognise strengths and efforts (Miller & Rollnick, 2013).
+
+---
+Type: suggest
+When: they ask what to do (always choose this then), or they asked for help or ideas earlier in the chat and the situation is now clear: offer one small idea
+Definition: Providing suggestions - suggest how they could change things, but be careful not to overstep and tell them what to do.
+Source: ESConv strategy "Providing Suggestions" (Liu et al., ACL 2021). When: only after they asked - "or they seem stuck" gave suggestions nobody asked for (reply-type cases C1, C2).
+
+---
+Type: inform
+When: they ask where or who on campus, or whether a service exists, e.g. "is there any help for this here?", "who do I talk to about fees?", "can I change my guide?", "room change ke liye kisse baat karun?"
+Source: ESConv strategy "Information" (Liu et al., ACL 2021); Hill (2020), information: facts, resources, answers to questions.

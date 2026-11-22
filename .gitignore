@@ -1,0 +1,25 @@
+# secrets - tokens stay on this laptop only
+.env
+
+# real conversations - student data never leaves this laptop
+*.db
+data/conversations.db
+
+# vector indexes - rebuilt from the text files (cards / techniques / resources)
+data/chroma_*/
+
+# downloaded datasets (ESConv is public - linked in the README instead)
+data/raw/
+data/processed/
+
+# answer key of the blind rating sheet - raters must not see it
+evaluation/human_scoring/blind_key_*.csv
+
+# Python / editor leftovers
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+*.pt
+*.ckpt
+mlruns/

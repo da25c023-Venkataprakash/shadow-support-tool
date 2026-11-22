@@ -1,0 +1,82 @@
+Card ID: LM00
+Topic: low_mood
+Situation: Low mood, feeling empty or unmotivated - not a diagnosis (general guidance)
+When this applies: general fallback - used when the topic is low mood but no specific situation below fits well.
+What to explore: First how they are feeling right now and what their days have been like. Later: how long it has been like this, whether something happened before it started, whether they have someone to talk to. Short replies like "idk" are normal here.
+What helps: Being present and validating it. Not trying to fix it quickly. Asking what would help them. Very small, specific steps rather than big plans. Making counselling sound normal and easy to reach.
+Avoid: "Cheer up", "just think positive", "others have it worse", "it's just a phase". Diagnosing or naming a mental illness. Overloading them with tips.
+When to refer: Two weeks or more, or affecting eating, sleep or classes: gently suggest a MITR counsellor or the Wellness Centre, as an option. "Nothing matters", "what's the point", "I want to disappear" is escalation.
+Campus options: MITR, WELLNESS, HOSTEL_COUNSELLING
+Sources: NHS Every Mind Matters, low mood (https://www.nhs.uk/every-mind-matters/mental-health-issues/low-mood/); Kids Help Phone, How to support a friend who may be experiencing depression (https://kidshelpphone.ca/get-info/how-to-support-a-friend-who-may-be-experiencing-depression); Cleveland Clinic (2020), 6 do's and don'ts for supporting someone who has depression (https://health.clevelandclinic.org/6-dos-and-donts-for-supporting-someone-who-has-depression); CCMH 2024 Annual Report (https://ccmh.psu.edu/assets/docs/CCMH%202024%20Annual%20Report.pdf)
+
+---
+Card ID: LM01
+Topic: low_mood
+Situation: Stopped doing things - staying in bed, skipping classes and meals
+When this applies: the student has stopped doing their usual things - stays in bed or in their room, skips classes and meals, doesn't go out - and can't make themselves start.
+Student phrasings:
+- I haven't left my room in three days
+- I skip classes and just lie in bed all day
+- I'm not even going to the mess anymore
+- pura din bed pe pada rehta hu, kuch karne ka mann nahi
+- I keep sleeping through my alarms and missing everything
+What to explore: What their days look like now; how long it has been like this; whether anything happened before it started.
+What helps: Low mood makes us do less, and doing less makes the mood lower. One small, doable activity - a shower, a walk to the mess, one class, texting one friend - without waiting to feel motivated first. Something they used to enjoy, started small.
+Avoid: "Just get out of bed." Making them feel lazy. Big plans.
+When to refer: If it has lasted two weeks or more, gently suggest a MITR counsellor or the Wellness Centre.
+Campus options: MITR, WELLNESS
+Sources: NHS Every Mind Matters, low mood - increasing helpful activity (https://www.nhs.uk/every-mind-matters/mental-health-issues/low-mood/); WHO Problem Management Plus (2016), behavioural activation
+
+---
+Card ID: LM02
+Topic: low_mood
+Situation: Feeling empty or numb without knowing why
+When this applies: the student feels empty, numb, flat or "nothing", doesn't enjoy things anymore, and can't name a reason.
+Student phrasings:
+- I just feel empty all the time
+- nothing feels fun anymore, not even things I used to love
+- idk what's wrong with me, I just feel nothing
+- sab bekaar lagta hai, koi reason nahi hai
+- I feel numb, like I'm just going through the motions
+What to explore: How long they have felt this way; what a normal day feels like; whether anything changed around when it started.
+What helps: Validating that not knowing why is common and still real. Being present rather than searching for a cause. Gently asking what might help, even a little. One small thing they used to like, without pressure to enjoy it.
+Avoid: "But you have nothing to be sad about." "It's just a phase." Diagnosing.
+When to refer: Two weeks or more, or affecting eating, sleep or classes: MITR counsellor or Wellness Centre, offered as an option. If "empty" becomes "no point in anything", that is escalation.
+Campus options: MITR, WELLNESS
+Sources: NHS Every Mind Matters, low mood (https://www.nhs.uk/every-mind-matters/mental-health-issues/low-mood/); Kids Help Phone, How to support a friend who may be experiencing depression (https://kidshelpphone.ca/get-info/how-to-support-a-friend-who-may-be-experiencing-depression); Cleveland Clinic (2020), 6 do's and don'ts for supporting someone who has depression (https://health.clevelandclinic.org/6-dos-and-donts-for-supporting-someone-who-has-depression)
+
+---
+Card ID: LM03
+Topic: low_mood
+Situation: Pretending to be fine and hiding how they feel
+When this applies: the student acts normal in front of friends and family but feels low inside, is tired of pretending, and feels nobody notices.
+Student phrasings:
+- I smile in front of everyone but I'm falling apart inside
+- I'm tired of pretending I'm okay
+- nobody knows how bad I actually feel
+- sabko lagta hai main theek hu
+- I put on a happy face on calls with my parents
+What to explore: How long they have been carrying this alone; what makes it hard to tell anyone; whether there is one person they could be honest with.
+What helps: Acknowledging how exhausting it is to pretend. Thanking them for being honest here. Thinking about one person they could share a little with. Making talking to a counsellor sound like a normal, small step.
+Avoid: "Just tell your friends." Making them feel they did something wrong by hiding it.
+When to refer: MITR counsellor as a confidential place to talk; offered gently, not as an order.
+Campus options: MITR
+Sources: NHS Every Mind Matters, low mood (https://www.nhs.uk/every-mind-matters/mental-health-issues/low-mood/); MITR team interview, IIT Madras, Aug 2026 (stigma about seeking help)
+
+---
+Card ID: LM04
+Topic: low_mood
+Situation: Feeling low after a setback that hasn't lifted
+When this applies: something happened - a breakup, a bad result, a rejection, a loss - and weeks later the student still feels low, flat or stuck.
+Student phrasings:
+- it's been a month since the results and I still feel low
+- ever since the breakup nothing has felt the same
+- I thought I'd be over it by now but I'm not
+- us din ke baad se mann hi nahi lagta
+- one thing went wrong and I've just been down since
+What to explore: What happened and how long ago; how their days have been since; what they have tried.
+What helps: Validating that some things take a long time to heal. Small, specific steps back into routine. Reconnecting with people and activities at their own pace. Making counselling sound normal when it has lasted this long.
+Avoid: "You should be over it by now." Rushing them.
+When to refer: Lasting more than two weeks and affecting daily life: MITR counsellor or Wellness Centre.
+Campus options: MITR, WELLNESS
+Sources: NHS Every Mind Matters, low mood (https://www.nhs.uk/every-mind-matters/mental-health-issues/low-mood/)

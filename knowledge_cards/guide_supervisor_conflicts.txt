@@ -1,0 +1,82 @@
+Card ID: GS00
+Topic: guide_supervisor_conflicts
+Situation: Guide / supervisor conflicts, Master's and PhD (general guidance)
+When this applies: general fallback - used when the topic is a problem with the guide but no specific situation below fits well.
+What to explore: First how they are feeling after what happened. Later: whether it is one incident or a pattern, what they want (fix the relationship, cope, or get out), who else knows.
+What helps: Validating that this is hard and common, not a sign they are failing. The power imbalance is real - the guide affects publications, letters and funding. Separating one bad meeting from the overall pattern. Talking to a neutral faculty member, such as a Doctoral Committee member.
+Avoid: "Every PhD student suffers, just bear it." Telling them to confront the guide, quit, or stay. Criticising the guide by name.
+When to refer: Feeling stuck, hopeless or thinking of leaving the programme: MITR counsellor or Wellness Centre. Harassment by the guide: harassment and abuse guidance. Any self-harm signal is escalation.
+Campus options: MITR, WELLNESS, DOCTORAL_COMMITTEE
+Sources: Avadanii (2021), The most important aspect of your PhD: supervisor-student relationship, EGU blog (https://blogs.egu.eu/divisions/gd/2021/06/07/supervisor-student-relationship-the-most-important-aspect-of-your-phd/); Havergal (2019), Poor supervisor relationships hitting postgraduate mental health, Times Higher Education; IIT Madras PhD Ordinance 2024
+
+---
+Card ID: GS01
+Topic: guide_supervisor_conflicts
+Situation: Guide is harsh, shouts, humiliates or belittles them
+When this applies: the guide shouts at the student, humiliates them in lab meetings or in front of others, insults their work or makes them feel worthless.
+Student phrasings:
+- my guide shouted at me in front of the whole lab
+- my supervisor calls my work garbage every meeting
+- guide har baat pe gussa karte hai
+- I'm scared to even open my guide's emails
+- he makes me feel stupid in every group meeting
+What to explore: How they are feeling after it; how often it happens; whether others in the lab are treated the same way.
+What helps: Validating that being humiliated is not okay and not their fault. Separating the guide's way of talking from the value of their work. Keeping a private record of incidents and emails. Talking to a trusted faculty member or a Doctoral Committee member for advice.
+Avoid: "That's just how professors are." Pushing them to confront the guide. Questioning whether it really happened.
+When to refer: If it is constant or affecting their health, MITR counsellor or Wellness Centre. Verbal abuse that is sexual or threatening: harassment guidance (CCASH).
+Campus options: MITR, WELLNESS, DOCTORAL_COMMITTEE
+Sources: Avadanii (2021), EGU blog; Times Higher Education (2019); Indian doctoral students study - "unprofessional supervisor behaviour" - Parveen, Yasmeen, Ajmal et al. (2025), Unpacking the doctoral journey in India (https://www.sciencedirect.com/science/article/pii/S2590291125000099)
+
+---
+Card ID: GS02
+Topic: guide_supervisor_conflicts
+Situation: Guide is unavailable, gives no direction or doesn't reply
+When this applies: the guide rarely meets them, doesn't reply to emails, gives no feedback or research direction, and the student feels stuck and on their own.
+Student phrasings:
+- my guide hasn't met me in two months
+- I send drafts and never get any feedback
+- I have no idea what my research direction even is
+- guide reply hi nahi karte mails ka
+- I feel completely alone in my PhD, my supervisor is never around
+What to explore: How long it has been like this; what they have tried; what kind of guidance they need most right now.
+What helps: Asking for a short, regular meeting slot and sending a brief agenda in advance. Agreeing on clear expectations (how often to meet, when feedback comes). Getting input from labmates, seniors or a co-guide. Raising it with a Doctoral Committee member if it continues.
+Avoid: "Just be independent." Blaming the student for not following up enough.
+When to refer: At IIT Madras the Doctoral Committee can recommend appointing a co-guide or a change of guide for valid reasons - worth discussing with a trusted DC member. If they feel hopeless about the PhD, MITR counsellor.
+Campus options: DOCTORAL_COMMITTEE, MITR
+Sources: IIT Madras PhD Ordinance (2024), clause on the DC recommending change of guide or co-guide (https://www.iitm.ac.in/sites/default/files/Ordinances/PhD_Ordinance_updated-01-04-2024.pdf); Indian doctoral students study - "inadequate mentorship" - Parveen, Yasmeen, Ajmal et al. (2025), Unpacking the doctoral journey in India (https://www.sciencedirect.com/science/article/pii/S2590291125000099)
+
+---
+Card ID: GS03
+Topic: guide_supervisor_conflicts
+Situation: Unrealistic expectations, overwork and pressure for results
+When this applies: the guide expects results every week, makes them work nights and weekends, gives them other people's work, or the pace feels impossible.
+Student phrasings:
+- my guide wants new results every single week
+- I'm expected to work weekends and nights in the lab
+- I'm doing everyone's work but get no credit
+- guide ko har hafte paper chahiye
+- there's no time for anything but lab work
+What to explore: What exactly is expected and what is realistic; how long they have been working like this; how it is affecting sleep and health.
+What helps: Writing down agreed goals and timelines with the guide. Protecting some rest - working without recovery leads to burnout. Asking seniors how they managed the same guide. If credit or authorship is unfair, raising it calmly and keeping records.
+Avoid: "Hard work pays off, push through." Telling them to refuse work outright.
+When to refer: Exhaustion for weeks, or feeling empty: MITR counsellor or Wellness Centre. Persistent exploitation: a trusted Doctoral Committee member.
+Campus options: DOCTORAL_COMMITTEE, MITR, WELLNESS
+Sources: Indian doctoral students study - "utilisation of students as unpaid labour" - Parveen, Yasmeen, Ajmal et al. (2025), Unpacking the doctoral journey in India (https://www.sciencedirect.com/science/article/pii/S2590291125000099); IndiaBioscience discussion on money and mental health in Indian academia (https://discuss.indiabioscience.org/t/2032/)
+
+---
+Card ID: GS04
+Topic: guide_supervisor_conflicts
+Situation: Thinking about changing guide or leaving the PhD because of the guide
+When this applies: the relationship with the guide feels broken and the student is thinking about changing guide, leaving the programme, or doesn't know if they can continue.
+Student phrasings:
+- I want to change my guide but I'm scared of what happens
+- is it even possible to change supervisor in the third year
+- I'm thinking of quitting my PhD because of my guide
+- guide change karna hai par kaise
+- I can't continue working under this person
+What to explore: What makes them want to change; what they fear about changing; what they would want in a new guide.
+What helps: Changing guide is possible - at IIT Madras the Doctoral Committee can recommend a change of guide for valid reasons. Talking it through first with a trusted faculty member or DC member, not deciding alone in a low moment. Thinking about what they would keep and lose either way.
+Avoid: Telling them to quit or to stay. Saying a change will ruin their career. Making it sound easy.
+When to refer: A trusted Doctoral Committee member or the Head of Department for the process. MITR counsellor for the stress of deciding. Hopelessness is escalation.
+Campus options: DOCTORAL_COMMITTEE, MITR
+Sources: IIT Madras PhD Ordinance (2024): "The DC may recommend change of guide/co-guides or appointment of a co-guide for valid reasons" (https://www.iitm.ac.in/sites/default/files/Ordinances/PhD_Ordinance_updated-01-04-2024.pdf)

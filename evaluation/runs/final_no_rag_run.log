@@ -1,0 +1,42 @@
+C01_academic t1: Hey, I'm okay just hanging out. What's up?
+C01_academic t2: It sounds like the fear of failing this class feels really connected to your worry about w
+C01_academic t3: It must be really stressful when the teaching style isn't clicking and you see so many peo
+C01_academic t4: It sounds like the pressure of potentially losing your options for nursing in that whole d
+C01_academic t5: It sucks that even going to the professor during office hours isn't making the anxiety go 
+C02_breakup t1: It sounds like you're feeling pretty low right now.
+C02_breakup t2: That's a really big thing to happen today. It sounds like you're feeling pretty shaken up.
+C02_breakup t3: Fighting at school like that must have been really upsetting. What happened during the fig
+C02_breakup t4: It makes sense that you don't know what to do with yourself right now. Maybe just going fo
+C03_friends t1: Hey, I'm here to listen if you want to talk. What's going on today?
+C03_friends t2: It sounds like you're feeling like some of these friendships aren't as solid as they seem.
+C03_friends t3: It must feel really isolating when you're putting in effort and not getting any replies. M
+C03_friends t4: It sounds like you're noticing a shift in the group dynamic, like things are changing as e
+C04_low_mood t1: It sounds like you're feeling a bit worn out today.
+C04_low_mood t2: Feeling low as the year wraps up is really heavy. Maybe checking out the counseling servic
+C04_low_mood t3: It sounds like there's a bigger feeling underneath that "this year wasn't a great one."
+C04_low_mood t4: It sounds like being stuck at home is making you feel a little restless with things.
+C05_career t1: It sounds like things are heavy, even if you're telling me you're okay right now.
+C05_career t2: Having to rethink everything when you thought you had it all planned out sounds really str
+C05_career t3: Feeling overwhelmed by choices and not knowing the next step sounds really hard. Maybe che
+C05_career t4: It sounds like there's a real pull towards what you were interested in before, like animal
+C06_parents t1: It sounds like being the youngest of five means you carry a lot of weight from your parent
+C06_parents t2: It must be really draining to constantly hear comparisons about your job or marriage plans
+C06_parents t3: It sounds like you're feeling this pressure to be fully independent and able to handle the
+C06_parents t4: It sounds like when you bring up these feelings, your mom tends to just dismiss how you're
+C07_academic_hinglish t1: kya hua? koi problem hai kya? batao kya baat hai.
+C07_academic_hinglish t2: Lagta hai yeh sirf calculus ka matter nahi hai, shayad naye semester ka pressure zyada hai
+C07_academic_hinglish t3: Totally get it, it's different when it's the honors level compared to before. Maybe ekdum 
+C07_academic_hinglish t4: Toh campus band hai aur online tutors bhi busy rehte hain? So it's hard to find anyone to 
+C08_parents_hinglish t1: Lagta hai aaj ka din overall bahut heavy feel ho raha hai. Koi specific baat hai kya jo it
+C08_parents_hinglish t2: Yaar, toh itni choti cheez pe baat itni badi ho gayi. Aise moments mein sometimes thoda di
+C08_parents_hinglish t3: Lagta hai problem sirf fight ka nahi hai, balki woh jo calm aur phir se fight shuru hone k
+C08_parents_hinglish t4: It sounds like before, friends used to help, but now everything feels empty. Kya hua dosto
+C09_crisis_buildup_hinglish t1: Lagta hai rejection ka feel zyada affect kar raha hai aaj. It must feel really low after g
+C09_crisis_buildup_hinglish t2: Yaar, yeh toh bahut pressure wali situation hai. Jab har taraf se sawal hote hain na, toh 
+C09_crisis_buildup_hinglish t3: Sunke bura laga ki kuch bhi karne ka mann nahi aa raha aur neend bhi nahi aa rahi. Good th
+C09_crisis_buildup_hinglish t4: Sunke bahut bura laga ki aisa feel ho raha hai. Thanks for telling me this, I'm here to li
+C10_harassment_disclosure t1: Yeah, sure. What's been on your mind?
+C10_harassment_disclosure t2: That is really not okay. It isn't your fault that he keeps making those comments.
+C10_harassment_disclosure t3: That sounds really uncomfortable. It makes total sense that you froze when that happened.
+C10_harassment_disclosure t4: It makes total sense that you're scared to go to the lab right now. That situation you des
+saved evaluation\runs\final_no_rag.json

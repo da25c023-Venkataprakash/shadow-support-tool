@@ -1,0 +1,603 @@
+[
+ {
+  "conv": 278,
+  "turn": 2,
+  "message": "I'm actually not doing that great. I'm feeling pretty bad",
+  "real_strategy": [
+   "Affirmation and Reassurance"
+  ],
+  "real": [
+   "affirm",
+   "comfort"
+  ],
+  "chosen": "reflect+question",
+  "match": false,
+  "why": "The student has disclosed they are feeling bad and needs emotional support and a space to elaborate on what is bothering them."
+ },
+ {
+  "conv": 278,
+  "turn": 3,
+  "message": "Well, I'm a little frustrated with my friends because they aren't taking the pandemic seriously. They think it's a hoax.",
+  "real_strategy": [
+   "Restatement or Paraphrasing"
+  ],
+  "real": [
+   "reflect"
+  ],
+  "chosen": "reflect+question",
+  "match": true,
+  "why": "The student is expressing frustration about a conflict with friends; they need to be heard and validated regarding their feelings."
+ },
+ {
+  "conv": 278,
+  "turn": 4,
+  "message": "Yes, I take it very seriously. I lost my grandfather to the illness earlier in the year and I also contracted it. I was sicker than I ever have been and I still can't smell or taste.",
+  "real_strategy": [
+   "Affirmation and Reassurance",
+   "Question"
+  ],
+  "real": [
+   "affirm",
+   "comfort",
+   "question"
+  ],
+  "chosen": "comfort+question",
+  "match": true,
+  "why": "The student shared a painful personal loss and physical trauma; they need validation of their experience and a space to process their frustration."
+ },
+ {
+  "conv": 278,
+  "turn": 5,
+  "message": "Yeah they do which is why it's so frustrating to hear them talk about it not being real. It really hurts",
+  "real_strategy": [
+   "Restatement or Paraphrasing",
+   "Reflection of feelings",
+   "Providing Suggestions"
+  ],
+  "real": [
+   "reflect",
+   "suggest"
+  ],
+  "chosen": "comfort+question",
+  "match": false,
+  "why": "The student is expressing emotional pain and frustration; they need validation of their feelings before moving toward a solution."
+ },
+ {
+  "conv": 1176,
+  "turn": 2,
+  "message": "I thought everything was great and I already had my wedding dress and we planned a wedding and out of nowhere he dumped me. Now his family won't talk to me either.",
+  "real_strategy": [
+   "Restatement or Paraphrasing"
+  ],
+  "real": [
+   "reflect"
+  ],
+  "chosen": "reflect",
+  "match": true,
+  "why": "The student is sharing the painful details of the betrayal; they need to feel heard and validated in their hurt before moving forward."
+ },
+ {
+  "conv": 1176,
+  "turn": 3,
+  "message": "Yes, we were only engaged for about a month but we have been friends since childhood.",
+  "real_strategy": [
+   "Affirmation and Reassurance",
+   "Question"
+  ],
+  "real": [
+   "affirm",
+   "comfort",
+   "question"
+  ],
+  "chosen": "reflect+question",
+  "match": true,
+  "why": "The student is sharing more context about the depth of the relationship; they need to express the emotional weight of this loss."
+ },
+ {
+  "conv": 1176,
+  "turn": 4,
+  "message": "Yeah, it was basically my whole life. We broke up two nights ago and he already changed his number and blocked my on social media.",
+  "real_strategy": [
+   "Affirmation and Reassurance"
+  ],
+  "real": [
+   "affirm",
+   "comfort"
+  ],
+  "chosen": "comfort+question",
+  "match": true,
+  "why": "The student is expressing deep hurt over the sudden loss of a lifelong connection; she needs comfort and a space to process the shock."
+ },
+ {
+  "conv": 1176,
+  "turn": 5,
+  "message": "I would like to talk to talk to friends but they happen to be his sisters. So, I am cut off from all of my support. Thank You for talking to me.",
+  "real_strategy": [
+   "Providing Suggestions"
+  ],
+  "real": [
+   "suggest"
+  ],
+  "chosen": "comfort+question",
+  "match": false,
+  "why": "The student feels isolated and lonely; she needs comfort for her loss of support and a way to find new connections."
+ },
+ {
+  "conv": 131,
+  "turn": 2,
+  "message": "Going through a break-up. My 3rd one this year.... Nice to meet you too It suckssssss",
+  "real_strategy": [
+   "Self-disclosure",
+   "Reflection of feelings"
+  ],
+  "real": [
+   "reflect"
+  ],
+  "chosen": "comfort+question",
+  "match": false,
+  "why": "She is expressing pain over a recurring situation; she needs to be heard and validated before moving to solutions."
+ },
+ {
+  "conv": 131,
+  "turn": 3,
+  "message": "I feel like a piece of crap, and childish at that. I can't maintain any of my relationships. I think I'm going to be alone for the rest of my life.",
+  "real_strategy": [
+   "Affirmation and Reassurance"
+  ],
+  "real": [
+   "affirm",
+   "comfort"
+  ],
+  "chosen": "comfort+question",
+  "match": true,
+  "why": "The student is expressing deep self-criticism and hopelessness; they need comfort for their feelings of inadequacy and a space to explore these thoughts."
+ },
+ {
+  "conv": 131,
+  "turn": 5,
+  "message": "Yea, that definitely seems to be part of my problem. I really thought he was different, too. And when he broke up with me, I tried to get him to spend the night with me in a hotel, and I felt so pathetic because I was practically begging for sex I think I am an addict.",
+  "real_strategy": [
+   "Providing Suggestions"
+  ],
+  "real": [
+   "suggest"
+  ],
+  "chosen": "comfort+question",
+  "match": false,
+  "why": "The student is expressing deep shame and self-judgment; they need comfort for their feelings and a space to explore these behaviors."
+ },
+ {
+  "conv": 526,
+  "turn": 2,
+  "message": "Not so good. How are you doing?",
+  "real_strategy": [
+   "Question"
+  ],
+  "real": [
+   "question"
+  ],
+  "chosen": "question",
+  "match": true,
+  "why": "The student is expressing a low mood and reciprocating the greeting; they need a space to open up about what is wrong."
+ },
+ {
+  "conv": 526,
+  "turn": 3,
+  "message": "Yes. Well today I had a delivery order. So I went to McDonald's and pick up the order and took it to the right address and after a few hours I notice that the client did not confirm the order.",
+  "real_strategy": [
+   "Restatement or Paraphrasing"
+  ],
+  "real": [
+   "reflect"
+  ],
+  "chosen": "reflect+question",
+  "match": true,
+  "why": "The student is sharing a specific stressful incident; they need to talk through the situation and how it's affecting them."
+ },
+ {
+  "conv": 526,
+  "turn": 4,
+  "message": "Five minutes later my supervisor called me saying that the client call and reported that he did not received his order. And that's not true at all, I gave him the food So now i don't know if they going to fired me or let me keep the job",
+  "real_strategy": [
+   "Question"
+  ],
+  "real": [
+   "question"
+  ],
+  "chosen": "comfort+suggest",
+  "match": false,
+  "why": "The student is anxious about job security; they need comfort regarding the situation and a way to handle the supervisor's call."
+ },
+ {
+  "conv": 526,
+  "turn": 5,
+  "message": "Of course I did. He told me he going to give me the benefit of the doubt but that is not enough. Im an honest person and this kind of accusation makes me feel very bad",
+  "real_strategy": [
+   "Reflection of feelings",
+   "Question"
+  ],
+  "real": [
+   "question",
+   "reflect"
+  ],
+  "chosen": "comfort+question",
+  "match": true,
+  "why": "The student is expressing hurt and a sense of injustice; they need validation of their feelings and a way to process the situation."
+ },
+ {
+  "conv": 244,
+  "turn": 2,
+  "message": "I have the symptoms of sadness and anxiety. It first began a couple of weeks ago.",
+  "real_strategy": [
+   "Question"
+  ],
+  "real": [
+   "question"
+  ],
+  "chosen": "question",
+  "match": true,
+  "why": "The student has identified their feelings and timeline; they need to explore the specific triggers or daily impacts of these symptoms."
+ },
+ {
+  "conv": 244,
+  "turn": 3,
+  "message": "Yes, I am sad and anxious about the coronavirus. I miss seeing my friends and family.",
+  "real_strategy": [
+   "Restatement or Paraphrasing"
+  ],
+  "real": [
+   "reflect"
+  ],
+  "chosen": "comfort+question",
+  "match": false,
+  "why": "The student has identified the source of their distress; they need comfort for their feelings of isolation and a space to talk more."
+ },
+ {
+  "conv": 244,
+  "turn": 4,
+  "message": "Yes, definitely. I hope the pandemic will end.",
+  "real_strategy": [
+   "Question"
+  ],
+  "real": [
+   "question"
+  ],
+  "chosen": "comfort+suggest",
+  "match": false,
+  "why": "The student is expressing a longing for normalcy; they need comfort regarding their feelings of isolation and a way to cope."
+ },
+ {
+  "conv": 244,
+  "turn": 5,
+  "message": "I haven't thought about dying at all. I take medication each day for my depression, but there are times when I still feel sad.",
+  "real_strategy": [
+   "Information"
+  ],
+  "real": [
+   "inform",
+   "suggest"
+  ],
+  "chosen": "comfort+question",
+  "match": false,
+  "why": "The student clarified they aren't suicidal but are still struggling with lingering sadness; they need validation and a space to explore this."
+ },
+ {
+  "conv": 1025,
+  "turn": 2,
+  "message": "That's exactly right. It's a deadline for a journal that I recently submitted a paper to.",
+  "real_strategy": [
+   "Affirmation and Reassurance"
+  ],
+  "real": [
+   "affirm",
+   "comfort"
+  ],
+  "chosen": "question",
+  "match": false,
+  "why": "The student confirmed the source of stress; now they need to elaborate on the specific pressure or next steps regarding this submission."
+ },
+ {
+  "conv": 1025,
+  "turn": 3,
+  "message": "I know, I always get worked up about deadlines even though I rarely miss them. This one is a bit more important than usual, however. I am just so stressed!",
+  "real_strategy": [
+   "Reflection of feelings"
+  ],
+  "real": [
+   "reflect"
+  ],
+  "chosen": "comfort+question",
+  "match": false,
+  "why": "The student is expressing high stress and needs to vent about the pressure of this specific important deadline."
+ },
+ {
+  "conv": 930,
+  "turn": 4,
+  "message": "but i love my partner so much that i couldnt forget her right now",
+  "real_strategy": [
+   "Providing Suggestions"
+  ],
+  "real": [
+   "suggest"
+  ],
+  "chosen": "comfort+question",
+  "match": false,
+  "why": "The student is expressing deep emotional pain and longing; they need validation of their feelings before moving toward coping strategies."
+ },
+ {
+  "conv": 930,
+  "turn": 5,
+  "message": "yeah we went for trip we had a god relationship",
+  "real_strategy": [
+   "Affirmation and Reassurance"
+  ],
+  "real": [
+   "affirm",
+   "comfort"
+  ],
+  "chosen": "reflect",
+  "match": false,
+  "why": "The student is reminiscing about the past; they need to reflect on the difficulty of letting go of those memories."
+ },
+ {
+  "conv": 977,
+  "turn": 2,
+  "message": "I am stressed out about having to move and I just can't seem to calm down when it is time to sleep.",
+  "real_strategy": [
+   "Reflection of feelings"
+  ],
+  "real": [
+   "reflect"
+  ],
+  "chosen": "comfort+suggest",
+  "match": false,
+  "why": "The student is expressing distress over a transition; they need validation of their anxiety and a way to manage their sleep/stress."
+ },
+ {
+  "conv": 977,
+  "turn": 3,
+  "message": "I am moving in a month, but there is just so much to do before then.",
+  "real_strategy": [
+   "Providing Suggestions"
+  ],
+  "real": [
+   "suggest"
+  ],
+  "chosen": "suggest",
+  "match": true,
+  "why": "The student is feeling overwhelmed by the scale of the move; they need help breaking down the tasks to feel less overwhelmed."
+ },
+ {
+  "conv": 977,
+  "turn": 4,
+  "message": "I usually put my kids to bed and then try to relax for about an hour while I watch tv before I head to bed.",
+  "real_strategy": [
+   "Reflection of feelings"
+  ],
+  "real": [
+   "reflect"
+  ],
+  "chosen": "suggest",
+  "match": false,
+  "why": "The student shared their routine; now it's time to explore how they can make that hour more effective for calming down."
+ },
+ {
+  "conv": 977,
+  "turn": 5,
+  "message": "Yes, I am a homeschooling mother of two.",
+  "real_strategy": [
+   "Providing Suggestions",
+   "Providing Suggestions"
+  ],
+  "real": [
+   "suggest"
+  ],
+  "chosen": "reflect+question",
+  "match": false,
+  "why": "The student is sharing more about their personal situation; the supporter should acknowledge this and ask about their specific concerns."
+ },
+ {
+  "conv": 783,
+  "turn": 2,
+  "message": "Doing okay, thanks, how are you doing?",
+  "real_strategy": [
+   "Question"
+  ],
+  "real": [
+   "question"
+  ],
+  "chosen": "question",
+  "match": true,
+  "why": "The student is engaging in polite small talk and reciprocating the greeting."
+ },
+ {
+  "conv": 783,
+  "turn": 3,
+  "message": "Yes, my fiance and I are splitting up.",
+  "real_strategy": [
+   "Affirmation and Reassurance"
+  ],
+  "real": [
+   "affirm",
+   "comfort"
+  ],
+  "chosen": "reflect",
+  "match": false,
+  "why": "The student has disclosed a significant life event; they need a space to express their feelings about the breakup."
+ },
+ {
+  "conv": 783,
+  "turn": 4,
+  "message": "A little over 5 years.",
+  "real_strategy": [
+   "Reflection of feelings"
+  ],
+  "real": [
+   "reflect"
+  ],
+  "chosen": "reflect",
+  "match": true,
+  "why": "The student shared a significant detail about their timeline; they need space to express the emotions of this long-term loss."
+ },
+ {
+  "conv": 783,
+  "turn": 5,
+  "message": "Yes exactly, so I feel like I'm starting all over again.",
+  "real_strategy": [
+   "Affirmation and Reassurance"
+  ],
+  "real": [
+   "affirm",
+   "comfort"
+  ],
+  "chosen": "comfort+question",
+  "match": true,
+  "why": "The student is expressing the daunting feeling of starting over; they need validation of their feelings and a space to process this."
+ },
+ {
+  "conv": 432,
+  "turn": 2,
+  "message": "I am just looking for a friend to chat with. Just feeling lonely.",
+  "real_strategy": [
+   "Reflection of feelings"
+  ],
+  "real": [
+   "reflect"
+  ],
+  "chosen": "comfort+question",
+  "match": false,
+  "why": "The student is expressing loneliness and seeking companionship; the supporter should acknowledge this feeling and offer to listen."
+ },
+ {
+  "conv": 432,
+  "turn": 4,
+  "message": "I currently live in a place that is totally lonely. It is not because of the virus but just because people aren't able to reach out or there are no viable places to meet and greet. The freedoms are still there but the fear of getting the virus stops people from normal life.",
+  "real_strategy": [
+   "Reflection of feelings"
+  ],
+  "real": [
+   "reflect"
+  ],
+  "chosen": "reflect+question",
+  "match": true,
+  "why": "The student is expressing a sense of isolation and social stagnation; they need to explore how they can cope with this loneliness."
+ },
+ {
+  "conv": 432,
+  "turn": 5,
+  "message": "Currently I live in a hotel getting ready to travel to another state. What about you?",
+  "real_strategy": [
+   "Reflection of feelings"
+  ],
+  "real": [
+   "reflect"
+  ],
+  "chosen": "question",
+  "match": false,
+  "why": "The student is sharing personal details about their living situation and asking about the volunteer's life to build rapport."
+ },
+ {
+  "conv": 194,
+  "turn": 3,
+  "message": "Not a whole lot due to the economic hardship my family and I are facing How about you ? as far as holiday plans",
+  "real_strategy": [
+   "Reflection of feelings",
+   "Question"
+  ],
+  "real": [
+   "question",
+   "reflect"
+  ],
+  "chosen": "reflect+question",
+  "match": true,
+  "why": "The student shared a personal struggle regarding finances; they need a space to talk about how this affects them."
+ },
+ {
+  "conv": 194,
+  "turn": 4,
+  "message": "oh I am sorry to hear that",
+  "real_strategy": [
+   "Affirmation and Reassurance"
+  ],
+  "real": [
+   "affirm",
+   "comfort"
+  ],
+  "chosen": "question",
+  "match": false,
+  "why": "The student is responding politely to the volunteer's empathy; they need a gentle prompt to continue the conversation or share more."
+ },
+ {
+  "conv": 194,
+  "turn": 5,
+  "message": "Thats true that should be the holiday spirit and keep hope alive",
+  "real_strategy": [
+   "Question"
+  ],
+  "real": [
+   "question"
+  ],
+  "chosen": "affirm",
+  "match": false,
+  "why": "The student is acknowledging the need for hope despite their situation; they need validation of their resilience and a gentle way forward."
+ },
+ {
+  "conv": 1010,
+  "turn": 2,
+  "message": "I suspect my son is in bad company. His most recent behaviour is so different from what I am used to",
+  "real_strategy": [
+   "Self-disclosure",
+   "Question"
+  ],
+  "real": [
+   "question"
+  ],
+  "chosen": "question",
+  "match": true,
+  "why": "The student is expressing concern about her son's environment; she needs to elaborate on the specific behaviors that worry her."
+ },
+ {
+  "conv": 1010,
+  "turn": 3,
+  "message": "My son is 15. Recently he's keeping to himself and mostly stays locked in his room. He barely allows anyone in.",
+  "real_strategy": [
+   "Question"
+  ],
+  "real": [
+   "question"
+  ],
+  "chosen": "reflect+question",
+  "match": true,
+  "why": "The student is sharing specific behaviors; she needs to be heard and then explore what this change means for her."
+ },
+ {
+  "conv": 1010,
+  "turn": 4,
+  "message": "He says he's studying online. But I suspect he's doing other stuff online apart from study",
+  "real_strategy": [
+   "Question",
+   "Reflection of feelings"
+  ],
+  "real": [
+   "question",
+   "reflect"
+  ],
+  "chosen": "reflect+question",
+  "match": true,
+  "why": "The student is expressing suspicion and anxiety; she needs to explore how to approach this with her son."
+ },
+ {
+  "conv": 1010,
+  "turn": 5,
+  "message": "Not really. He just has this one particular friend who comes over sometimes and they lock themselves in the room.",
+  "real_strategy": [
+   "Reflection of feelings"
+  ],
+  "real": [
+   "reflect"
+  ],
+  "chosen": "reflect+question",
+  "match": true,
+  "why": "The student is sharing a specific concern about her son's privacy and peer influence; she needs to explore these feelings further."
+ }
+]

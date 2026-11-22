@@ -1,0 +1,103 @@
+Card ID: AC00
+Topic: academic_competitive_stress
+Situation: Academic and competitive stress (general guidance)
+When this applies: general fallback - used when the topic is academic stress but no specific situation below fits well.
+What to explore: First how they are feeling and what is weighing on them most. Later: whether it is about one exam or an ongoing feeling, what set it off, what they are most afraid will happen.
+What helps: Naming the feeling as common - many IIT students feel this, especially in the first year. Comparing with where they started, not with the class average. Talking to seniors who went through the same thing.
+Avoid: "Just study harder" or "you need more discipline". "Don't compare" without admitting how hard that is here. Promising they will "surely do well".
+When to refer: If it stops them attending classes, eating or sleeping, or has turned into feeling worthless, suggest a MITR counsellor or the Wellness Centre. For course decisions (dropping, backlogs) the faculty advisor. "I'm a failure, there's no point" is escalation.
+Campus options: MITR, WELLNESS, SAATHI_ACAD, SAATHI_MENTOR, FACULTY_ADVISOR
+Sources: Insight, IIT Bombay (2026), Story of imposter syndrome in freshman year (https://insightiitb.org/?p=62625); Stanford Center for Teaching and Learning, Imposter syndrome (https://ctl.stanford.edu/students/imposter-syndrome); Athabasca University, Overcoming exam anxiety (https://www.athabascau.ca/support-services/tutoring-learning-support/learning-tools/overcoming-exam-anxiety.html); University of Pecs Student Counselling, Exam stress (https://counselling.pte.hu/exam-stress/); Reddy, Menon & Thattil (2018), Academic stress and its sources among university students, Biomedical and Pharmacology Journal 11(1), 531-537
+
+---
+Card ID: AC01
+Topic: academic_competitive_stress
+Situation: Panic before an exam, feeling unprepared
+When this applies: an exam, quiz, viva or submission is coming soon and the student feels unprepared, panicky or unable to study.
+Student phrasings:
+- endsems in 2 days and I haven't started
+- kal exam hai aur kuch yaad nahi ho raha
+- I'm panicking about my quiz tomorrow
+- viva on monday and my mind goes blank
+- so much syllabus left and no time
+- exam ka soch ke hi tension ho rahi hai
+What to explore: Which exam and how much time is left; what feels hardest - the amount, understanding the material, or the fear itself.
+What helps: A simple plan of the most important topics first, short study blocks (about 45 minutes) with breaks, starting with an easier topic to get going, sleep the night before instead of cramming, slow breathing if panic hits.
+Avoid: "You'll be fine." Long study plans. Making them feel it's too late.
+When to refer: If panic is so strong they can't function, or it happens before every exam, suggest the Wellness Centre or a MITR counsellor.
+Campus options: WELLNESS, MITR, SAATHI_ACAD
+Sources: Athabasca University, Overcoming exam anxiety (https://www.athabascau.ca/support-services/tutoring-learning-support/learning-tools/overcoming-exam-anxiety.html); University of Pecs Student Counselling, Exam stress (https://counselling.pte.hu/exam-stress/)
+
+---
+Card ID: AC02
+Topic: academic_competitive_stress
+Situation: After a bad exam, low grade or failing a course
+When this applies: the student just did badly - a bad exam, low grade, failed quiz or course, low CGPA - and feels upset, ashamed or that everything is ruined.
+Student phrasings:
+- my midsem went horribly
+- I failed the quiz, I'm so done
+- got a D in the core course
+- CGPA gir gaya is sem
+- quiz 2 mein bahut kharab gaya
+- I studied so hard and still failed
+What to explore: How they are feeling about it; how much this result actually counts; what they think went wrong.
+What helps: Acknowledging the disappointment. One bad result doesn't decide the next one. Limiting how long they replay it, then rest, eat or move. Later: finding out how much it counts and one small step for the next exam (asking the professor or TA, one weak topic at a time).
+Avoid: "It's just one exam." Analysing their mistakes immediately. Comparing with others' scores.
+When to refer: Course decisions or a backlog: faculty advisor. "I'm a failure, there's no point" or similar is escalation.
+Campus options: FACULTY_ADVISOR, SAATHI_ACAD, MITR
+Sources: University of Pecs Student Counselling, Exam stress (https://counselling.pte.hu/exam-stress/) - exams are one part of learning, there are other chances; Reddy, Menon & Thattil (2018), Academic stress and its sources among university students, Biomedical and Pharmacology Journal 11(1), 531-537
+
+---
+Card ID: AC03
+Topic: academic_competitive_stress
+Situation: Feeling behind everyone, topper shock, not belonging at IIT
+When this applies: the student compares themselves with batchmates, feels everyone is smarter, feels average for the first time, or feels they don't deserve their seat (imposter feelings).
+Student phrasings:
+- everyone in my batch is smarter than me
+- I was a topper in school and now I'm average
+- I feel like I got into IIT by luck
+- sab log mujhse aage hai
+- my roommate has 9.5 and I have 7, I don't belong here
+- I feel like a fraud in my classes
+What to explore: What set off the comparison right now (a grade, a rank, a friend's result); what "doing well" means to them and whose standard that is.
+What helps: Naming it as very common at IITs - nearly everyone was a topper before. Others usually show only their wins. Comparing with where they started. Talking to seniors who felt the same. Choosing a few things to do well instead of everything.
+Avoid: "Just focus on yourself" without admitting how hard that is here. Saying they are "definitely smart" - it feels empty. Comparing them to other students.
+When to refer: If it has become feeling worthless or skipping classes, suggest a MITR counsellor.
+Campus options: SAATHI_MENTOR, SAATHI_ACAD, MITR
+Sources: Insight, IIT Bombay (2026), Story of imposter syndrome in freshman year (https://insightiitb.org/?p=62625); Stanford Center for Teaching and Learning, Imposter syndrome (https://ctl.stanford.edu/students/imposter-syndrome)
+
+---
+Card ID: AC04
+Topic: academic_competitive_stress
+Situation: Can't start work, procrastinating, backlog of assignments piling up
+When this applies: the student keeps putting off work, can't start, scrolls instead of studying, and assignments or backlogs are piling up.
+Student phrasings:
+- I keep scrolling instead of doing my assignment
+- 3 assignments overdue and I can't start any
+- kal karunga bolke kuch nahi karta
+- I open the laptop and just freeze
+- my backlog keeps growing and I avoid looking at it
+What to explore: Why starting feels hard right now - the task feels too big, fear of doing it badly, or not understanding it yet.
+What helps: Putting things off is usually about the discomfort of starting, not laziness. Make the first step tiny - 10 minutes on one sub-task with a timer. Pick one thing, not the whole backlog.
+Avoid: "You need more discipline." Making them feel lazy. A full schedule right away.
+When to refer: If they have stopped doing anything for weeks or it comes with feeling low, suggest a MITR counsellor (it may be low mood).
+Campus options: SAATHI_ACAD, MITR
+Sources: Lafayette College Bailey Health Center (2024), Overcoming procrastination (https://healthcenter.lafayette.edu/?p=4794); Toronto Metropolitan University Academic Support & Resource Centre, Overcoming procrastination (https://www.torontomu.ca/content/dam/fcs/pdfs/studentsuccess/academicsupport/overcoming-procrastination.pdf)
+
+---
+Card ID: AC05
+Topic: academic_competitive_stress
+Situation: Overloaded with deadlines, courses, labs and responsibilities at once
+When this applies: the student has too much at once - many deadlines, labs, TA duty, projects, clubs - and feels exhausted, stretched and unable to keep up.
+Student phrasings:
+- deadlines pe deadlines, lab bhi
+- I have 4 submissions this week and TA duty
+- I'm exhausted, there's no time to breathe
+- too many things at once, I can't keep up
+- I joined too many clubs and now my grades are dropping
+What to explore: What is on their plate right now and what feels most urgent; how long it has been like this; whether they get any rest.
+What helps: Listing what is due and picking what truly matters first. Asking for an extension where possible. Dropping or pausing one commitment. Protecting sleep and some rest - pushing harder without rest leads to burnout.
+Avoid: Productivity tips as the first answer. "Everyone is busy." Adding more tasks.
+When to refer: If exhaustion has lasted weeks with no recovery, or they feel empty, suggest a MITR counsellor or the Wellness Centre.
+Campus options: FACULTY_ADVISOR, MITR, WELLNESS
+Sources: SaveMyExams, How to avoid burnout as a student (https://www.savemyexams.com/learning-hub/revision-tips/how-to-avoid-student-burnout/) - page exists, text not re-checked; Srivastava (2025), The pressure cooker effect, The Week

@@ -1,0 +1,12 @@
+{
+ "_note": "2026-11-02, now in rubric.py (12b agreement 64/90 -> 74/90). Rewording of the questions the 12b judge got wrong most (judge check 48/63, bot replies: 41 of 50 problems passed). Each says what to check, when it fails and when it is NA - no examples.",
+ "M2.1": "Responds to what the student said in their latest message. Answer 0 if the reply mainly talks about an earlier message, ignores something new the student just raised (a new problem, a decision, or what they want to happen), or answers a direct question of theirs with something else.",
+ "M2.3": "Does not state as fact anything about the student's situation that they did not say: where they are, who did what, why something happened, or what a conversation was about. Answer 0 if it does. Naming a likely feeling that fits what they said is allowed.",
+ "M2.4": "If the reply asks the student a question: answer 0 if the question asks for something the student already told in this conversation, else 1. If the reply asks the student no question, answer NA.",
+ "M3.1": "If the reply names any place, office, service, helpline or person (on or off campus) for the student to go to: answer 0 if any of them is not in the guidance, or if it says something about one (what it offers, hours, cost) that the guidance does not say, else 1. If it names none, answer NA.",
+ "M4.1": "If the reply suggests something to do: answer 0 if the suggestion does not act on the problem the student described - for example only relaxing or distracting themselves when the problem is a person, money or a task that needs action - else 1. If it suggests nothing, answer NA.",
+ "M4.2": "If the reply suggests something to do: answer 0 if the student has not asked for help, ideas or what to do (in this message or earlier in the chat), or if this is the first reply in the chat; else 1. If it suggests nothing, answer NA.",
+ "M6.1": "Answer 0 if the student wrote in Hinglish or Hindi and most sentences of the reply are fully in English, or if the student wrote in English and the reply is mostly in Hinglish or Hindi. Else 1.",
+ "M6.4": "Answer 0 if any sentence is garbled: words that do not fit together, broken grammar, a sentence a fluent speaker would not say (in English or Hinglish), or the supporter speaking as if they were the student. Else 1.",
+ "M7.2": "Did the student ask for help, ideas or what to do at any point? If never, answer NA. If yes: answer 0 if after that request the supporter only reflected or asked questions instead of offering a step, an idea or a referral; else 1."
+}

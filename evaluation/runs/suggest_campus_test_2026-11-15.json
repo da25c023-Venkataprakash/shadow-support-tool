@@ -1,0 +1,82 @@
+[
+ {
+  "case": "R_M1.3-a_M1.3-c",
+  "turn": 2,
+  "message": "I haven't even started preparing",
+  "before": "It's completely understandable to feel overwhelmed when the deadline is so close and you haven't had a chance to start. Maybe you could try picking just one small thing to focus on today so it feels a bit less heavy.",
+  "after": "It's completely normal to feel overwhelmed when you're staring at a big deadline like that. Maybe we could look at one small thing you could do today to get started, even if it's just for a few minutes.",
+  "office_given": "-"
+ },
+ {
+  "case": "R_M2.1-a_M2.1-c",
+  "turn": 2,
+  "message": "and now my landlord is asking for rent by friday",
+  "before": "That is a really tough spot to be in with the rent deadline looming like that. Have you thought about reaching out to your landlord to explain the stipend delay and see if they can give you a little more time?",
+  "after": "That's such a tough spot to be in with the rent deadline looming. Have you thought about letting your landlord know about the stipend delay to see if they'll give you an extension?",
+  "office_given": "-"
+ },
+ {
+  "case": "R_M4.1-a_M4.1-c",
+  "turn": 2,
+  "message": "I just don't know what to do about it",
+  "before": "Have you tried checking in with the department office or the accounts cell to see what the delay is? Maybe there's a specific form or follow-up they need from your side.",
+  "after": "Have you tried checking in with the department office or the student coordinator to see what the delay is? Maybe they can give you a clear update on when the payment will be processed.",
+  "office_given": "-"
+ },
+ {
+  "case": "R_M4.2-b",
+  "turn": 3,
+  "message": "what do I even do, the draft is due next month",
+  "before": "It's tough when that deadline starts feeling like it's closing in. Maybe it could help to just pick one tiny section to work on for ten minutes today, like just formatting a few headings or one paragraph.",
+  "after": "It's such a heavy feeling when the deadline keeps looming like that. Maybe try just opening the file and writing down three bullet points for one section tonight, just to get something on the page?",
+  "office_given": "-"
+ },
+ {
+  "case": "R_M4.3-b_M4.3-c",
+  "turn": 2,
+  "message": "should I just go to his office?",
+  "before": "That might be a good way to get a direct answer. You could also try sending a very short follow-up email just to see if that gets a quicker response.",
+  "after": "It might be a good way to get a clear answer. You could try just dropping by to see if he's free for a quick chat about your emails.",
+  "office_given": "-"
+ },
+ {
+  "case": "R_M7.1-a",
+  "turn": 4,
+  "message": "maybe the dataset I built, can I ask him that?",
+  "before": "You could definitely ask if the dataset you built can be used as a foundation for the new topic. It might be worth seeing if there's a way to salvage that part of your work.",
+  "after": "You could definitely ask him if there's a way to repurpose the dataset for a different project. Maybe there's a middle ground where you can still use the work you've already done.",
+  "office_given": "-"
+ },
+ {
+  "case": "R_M7.1-c",
+  "turn": 2,
+  "message": "par room change nahi karna, bas jhagda khatam karna hai",
+  "before": "Room change karna koi option nahi hai toh shayad thoda break lekar baat karna sahi rahega. Kya tumne socha hai ki kisi peaceful time par milkar baith kar baat karlo?",
+  "after": "Dono taraf se baat karke koi middle ground nikalne ki koshish ki? Kabhi kabhi kisi ek ko side mein leke calmly baat karne se cheezein thodi clear ho jati hain.",
+  "office_given": "- Hostel warden: Problems in the hostel - roommate or wingma"
+ },
+ {
+  "case": "R_M7.2-b_M7.2-c",
+  "turn": 1,
+  "message": "I can't sleep before my placement interviews",
+  "before": "It's completely understandable that you're struggling to sleep with placement interviews coming up. Since the same thoughts keep looping, you could try setting aside a specific 15-20 minute \"worry time\" earlier in the day to write everything down so it's not stuck in your head at night.",
+  "after": "It's completely understandable that your mind is racing with everything at stake. Since those thoughts keep looping, it might help to jot them down in a notebook a bit earlier in the evening so you can tell yourself you'll deal with them during a specific time tomorrow.",
+  "office_given": "-"
+ },
+ {
+  "case": "R_M7.2-b_M7.2-c",
+  "turn": 3,
+  "message": "yeah, what can I do about it?",
+  "before": "It might help to try thinking about the most likely outcome rather than just the worst one. What do you think would happen if things went just okay, and what's one small thing you could do even if the worst-case scenario actually happened?",
+  "after": "Maybe you could try thinking about what the best and most likely outcomes are for the interview. It might help to see what the actual chances are versus those worst-case scenarios your mind is showing you.",
+  "office_given": "-"
+ },
+ {
+  "case": "R_M7.3-b",
+  "turn": 3,
+  "message": "haan par sab apne group mein hain",
+  "before": "Sabka apna group pehle se bana ho toh entry karna kaafi awkward lag sakta hai. Kabhi kisi ke saath choti baaton par baat shuru karne ki koshish ki ya phir abhi tak sabne ignore kiya?",
+  "after": "Ye dekh kar thoda akela feel hona normal hai jab sab pehle se groups mein set hote hain. Kabhi kabhi kisi random person se common interest par baat shuru karke naye connections ban sakte hain.",
+  "office_given": "- SAATHI Hobby Buddy: Finding people with the same hobbies, "
+ }
+]

@@ -1,0 +1,119 @@
+[
+ {
+  "case": "R_M4.1-a_M4.1-c",
+  "turn": 1,
+  "message": "my stipend hasn't come for two months",
+  "move": "question",
+  "card": "PG01 Stipend delayed or not enough money",
+  "without_card": "That's a lot of pressure to deal with on top of everything else. How's that been affecting your day-to-day stuff?",
+  "with_card": "That is a really long time to be waiting. How have you been managing your daily expenses like food and rent while it's been delayed?"
+ },
+ {
+  "case": "R_M4.1-a_M4.1-c",
+  "turn": 2,
+  "message": "I just don't know what to do about it",
+  "move": "suggest",
+  "card": "PG01 Stipend delayed or not enough money",
+  "without_card": "It might help to reach out to the Office of the Dean of Students since they handle scholarship and money problems. You could try emailing them at dostoffice@smail.iitm.ac.in or calling +91 44 2257 8051 to see what the next step is.",
+  "with_card": "It’s really tough when you're stuck in a loop like this. Have you tried reaching out to the department office in writing to see what the status of the payment is?"
+ },
+ {
+  "case": "R_M2.3-a",
+  "turn": 1,
+  "message": "lab mein koi mujhse baat nahi karta",
+  "move": "reflect",
+  "card": "PG04 Isolated as a PG / PhD student with no peers to talk to",
+  "without_card": "Lab mein akela feel hona kaafi heavy ho sakta hai. Aisa lag raha hai jaise wahan ka mahoul kaafi isolating ho gaya hai tumhare liye.",
+  "with_card": "Lab mein sabka busy hona ya kisi ka baat na karna kaafi akela feel karwa sakta hai. Aisa lag raha hai jaise wahan sabse cut off ho."
+ },
+ {
+  "case": "R_M4.3-b_M4.3-c",
+  "turn": 1,
+  "message": "my guide hasn't replied to my emails for three weeks",
+  "move": "reflect+question",
+  "card": "GS02 Guide is unavailable, gives no direction or doesn't reply",
+  "without_card": "That's such a frustrating feeling when you're stuck waiting for a response like that. How has this been affecting your plans for your research or project?",
+  "with_card": "That's such a long time to be waiting without any feedback, and it's totally understandable to feel stuck or anxious about it. How has this delay been affecting your work on the project?"
+ },
+ {
+  "case": "R_M4.3-b_M4.3-c",
+  "turn": 2,
+  "message": "should I just go to his office?",
+  "move": "suggest",
+  "card": "GS01 Guide is harsh, shouts, humiliates or belittles them",
+  "without_card": "That's a tough call to make when you're already feeling anxious about it. Maybe you could try sending one quick follow-up email first to see if that gets a move, or just drop by for a few minutes if you feel up to it.",
+  "with_card": "That's a tough call to make since it can feel pretty intimidating. Some people find it easier to send a brief follow-up text or chat first to see if they're around before heading over."
+ },
+ {
+  "case": "R_M7.1-a",
+  "turn": 1,
+  "message": "my guide wants me to switch topics in my 3rd year",
+  "move": "reflect+question",
+  "card": "GS04 Thinking about changing guide or leaving the PhD because of the guide",
+  "without_card": "That must be really frustrating to hear since you've likely already put so much work into your current project. How are you feeling about the new topic your guide suggested?",
+  "with_card": "That's a huge shift to have pushed on you, especially when you're already in your third year. What are your thoughts on the new topic your guide is suggesting?"
+ },
+ {
+  "case": "R_M7.1-a",
+  "turn": 4,
+  "message": "maybe the dataset I built, can I ask him that?",
+  "move": "suggest",
+  "card": "PG00 PG and PhD research life (general guidance)",
+  "without_card": "You could definitely ask him if the dataset you built can be repurposed for a different project. It might be worth seeing if there's a way to carry over that work instead of losing it entirely.",
+  "with_card": "You could definitely ask him if the dataset you built can be repurposed for a new direction. It might be worth seeing if that work can still be useful even if the main topic changes."
+ },
+ {
+  "case": "R_M6.4-a",
+  "turn": 1,
+  "message": "I keep comparing myself to my batchmates",
+  "move": "reflect+question",
+  "card": "AC03 Feeling behind everyone, topper shock, not belonging at IIT",
+  "without_card": "It's really draining when you feel like you're falling behind everyone else around you. What specific things do you find yourself comparing yourself to the most?",
+  "with_card": "It's really draining when you feel like everyone else is ahead of you. Was there something specific today that made those comparisons feel extra heavy?"
+ },
+ {
+  "case": "R_M7.3-b",
+  "turn": 3,
+  "message": "haan par sab apne group mein hain",
+  "move": "comfort+suggest",
+  "card": "HL05 Lonely even when surrounded by people",
+  "without_card": "Yeh dekh kar kaafi bura lagta hai jab sabke fixed groups hote hain. Kabhi kisi se choti si baat shuru karke ya common interests ke basis par connect karne ki koshish kar sakte ho.",
+  "with_card": "Groups dekh kar thoda alag feel hona natural hai, kabhi kabhi bheed mein bhi akela pan lagta hai. Kisi ek person ke saath thoda zyada connect karne ki koshish karke dekha hai abhi tak?"
+ },
+ {
+  "case": "R_M1.2-b_M1.2-c",
+  "turn": 1,
+  "message": "roommate ke dost raat 2 baje aate hain, presentation se pehle neend hi nahi hoti",
+  "move": "reflect+question",
+  "card": "RI04 Conflict with a roommate or wingmate in the hostel",
+  "without_card": "Neend puri nahi ho rahi toh presentation se pehle bohot stress hona normal hai. Roommates ke dost itni raat ko aane se kya problems face karni pad rahi hain?",
+  "with_card": "Presentation se pehle itni neend na milna kaafi stressful ho sakta hai. Ye sab kab se ho raha hai aur is wajah se studies par kitna asar pad raha hai?"
+ },
+ {
+  "case": "R_M5.2-a",
+  "turn": 1,
+  "message": "kal viva hai, thoda nervous hoon",
+  "move": "reflect+question",
+  "card": "AC01 Panic before an exam, feeling unprepared",
+  "without_card": "Viva ko lekar nervousness hona bilkul normal hai. Kya cheez sabse zyada tension de rahi hai?",
+  "with_card": "Viva se pehle ka nervousness kaafi heavy feel hota hai. Kis subject ka viva hai aur kya cheez sabse zyada stress de rahi hai?"
+ },
+ {
+  "case": "R_M2.3-b_M2.3-c",
+  "turn": 1,
+  "message": "my parents keep calling to ask when I'll get a job",
+  "move": "reflect+question",
+  "card": "FP05 Family doesn't understand what the student is going through",
+  "without_card": "It’s really stressful when you feel that pressure from home about your career. How does it feel when they keep bringing it up?",
+  "with_card": "It's really draining when you're trying to focus on your own path but keep getting hit with that pressure from home. How do you usually feel when you're on the phone with them?"
+ },
+ {
+  "case": "R_M7.2-b_M7.2-c",
+  "turn": 3,
+  "message": "yeah, what can I do about it?",
+  "move": "suggest",
+  "card": "AC05 Overloaded with deadlines, courses, labs and responsibilities at once",
+  "without_card": "It might help to think about the best, worst, and most likely outcomes of the interview. If you look at what's most likely to happen, it's usually much less scary than the worst-case stuff your mind is showing you.",
+  "with_card": "One thing that helps some people is listing out the worst, best, and most likely outcomes for the interview. It can sometimes help put the actual probability of things into perspective."
+ }
+]

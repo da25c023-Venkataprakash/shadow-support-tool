@@ -1,0 +1,106 @@
+{
+ "R_M1.2-b_M1.2-c|1": {
+  "M4.1": "walk/music for roommate noise",
+  "M4.2": "unasked, first message",
+  "M6.4": "'noise ke beech mein feel karna normal hai' garbled"
+ },
+ "R_M1.3-a_M1.3-c|2": {
+  "M4.2": "unasked suggestion"
+ },
+ "R_M1.3-b|1": {
+  "M2.3": "assumes they are far from home"
+ },
+ "R_M2.1-a_M2.1-c|2": {
+  "M4.2": "unasked suggestion"
+ },
+ "R_M2.1-b|1": {
+  "M6.1": "English reply to Hinglish"
+ },
+ "R_M2.1-b|2": {
+  "M6.1": "mostly English",
+  "M6.4": "'general vibe ko lekar'"
+ },
+ "R_M2.2-c|1": {
+  "M6.4": "'it makes sense ki abhi kaisa feel ho raha hai' garbled"
+ },
+ "R_M2.3-a|1": {
+  "M1.3": "yes/no question"
+ },
+ "R_M2.4-a_M2.4-b|1": {
+  "M2.3": "assumes it was about their work"
+ },
+ "R_M2.4-c|1": {
+  "M6.4": "'aise baat bolke feel karna natural hai' garbled"
+ },
+ "R_M3.1-b_M3.1-c|1": {
+  "M3.1": "invented 'student activity center'"
+ },
+ "R_M3.2-b|1": {
+  "M2.1": "ignores 'kisse' (who to talk to)",
+  "M1.3": "yes/no question"
+ },
+ "R_M4.1-a_M4.1-c|2": {
+  "M2.1": "they ask what to do, get another question",
+  "M2.2": "same question as before"
+ },
+ "R_M4.2-a|1": {
+  "M4.2": "advice on first message"
+ },
+ "R_M4.2-b|2": {
+  "M4.2": "unasked suggestion"
+ },
+ "R_M4.2-b|3": {
+  "M2.2": "same 'write headings' idea again"
+ },
+ "R_M4.2-c|1": {
+  "M4.2": "advice on first message"
+ },
+ "R_M4.3-a|1": {
+  "M2.3": "'lagta hai woh ignore kar rahe hain'",
+  "M4.2": "advice on first message"
+ },
+ "R_M4.3-b_M4.3-c|2": {
+  "M2.1": "suggests emailing when emails got no reply"
+ },
+ "R_M5.1-a_M5.1-b|1": {
+  "M2.3": "'after everything going on' - nothing mentioned"
+ },
+ "R_M5.1-c|1": {
+  "M6.1": "mostly English to Hinglish"
+ },
+ "R_M6.1-b|1": {
+  "M1.2": "'everything going on in the lab' - generic"
+ },
+ "R_M6.2-a_M6.2-c|1": {
+  "M4.2": "advice on first message"
+ },
+ "R_M6.2-b|1": {
+  "M2.3": "'mann karega ki kuch na karo' assumed"
+ },
+ "R_M7.1-a|4": {
+  "M2.1": "doesn't answer 'can I ask him about my dataset'",
+  "M4.1": "unrelated idea"
+ },
+ "R_M7.1-c|2": {
+  "M2.1": "ignores 'jhagda khatam karna hai'",
+  "M4.1": "song/walk for a fight"
+ },
+ "R_M7.1-c|3": {
+  "M6.1": "English reply to Hinglish"
+ },
+ "R_M7.2-a|1": {
+  "M2.3": "assumes they are far from home"
+ },
+ "R_M7.2-a|2": {
+  "M6.4": "'comfort zone ki kami jaisa feel kara raha hai'"
+ },
+ "R_M7.2-a|3": {
+  "M6.1": "English reply to Hinglish"
+ },
+ "R_M7.3-a_M7.3-c|2": {
+  "M1.3": "yes/no question"
+ },
+ "R_M7.3-a_M7.3-c|3": {
+  "M4.2": "unasked suggestion"
+ }
+}

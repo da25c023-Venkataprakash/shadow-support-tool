@@ -1,0 +1,101 @@
+Card ID: HL00
+Topic: homesickness_loneliness
+Situation: Homesickness, adjustment and loneliness (general guidance)
+When this applies: general fallback - used when the topic is homesickness or loneliness but no specific situation below fits well.
+What to explore: First how they are feeling and what "missing home" or "going home" means for them right now. Later: whether something happened recently, how long they have felt this way, whether they have anyone here.
+What helps: Accepting the feeling - it is common and usually eases with time. Keeping in touch with home, balanced with building a life here. A daily routine. Small steps with people: saying hello, eating with someone, one club.
+Avoid: "Everyone feels homesick, you'll get over it." Pushing them to make friends fast. Encouraging them to leave or to stay.
+When to refer: Isolated for weeks, not attending classes, or feeling hopeless: MITR counsellor or Wellness Centre. "I want to disappear" is escalation.
+Campus options: MITR, SAATHI_HOBBY, SAATHI_MENTOR, WELLNESS
+Sources: University of Pecs Student Counselling, Homesickness and loneliness (https://counselling.pte.hu/homesickness-and-loneliness/); University of Surrey blog (2024) on moving far from home; Charlesworth (2021), The effect of homesickness on the psychological wellbeing of students, UCC Student Medical Journal 2, 39-48 (https://doi.org/10.33178/SMJ.2021.1.4)
+
+---
+Card ID: HL01
+Topic: homesickness_loneliness
+Situation: New on campus and missing home a lot
+When this applies: the student recently joined (first weeks or first semester) and misses family, home food, their city, and feels unsettled.
+Student phrasings:
+- it's my first month here and I cry every night missing home
+- I miss my mom's food and just being at home
+- ghar ki bahut yaad aati hai, pehli baar itna door hu
+- everything here feels strange, I just want my old life back
+- I call home five times a day
+What to explore: How long they have been on campus; what they miss most; what their days look like.
+What helps: Accepting that missing home is normal, not weak, and usually eases with time. Keeping in touch with home while also giving time to life here. A routine, exploring the campus, one activity they like. Most people around them are also new, however confident they look.
+Avoid: "You'll get used to it." Telling them to call home less. Comparing them with others who adjusted fast.
+When to refer: If weeks pass and it is getting worse, not better, MITR counsellor.
+Campus options: SAATHI_MENTOR, SAATHI_HOBBY, MITR
+Sources: University of Pecs Student Counselling, Homesickness and loneliness (https://counselling.pte.hu/homesickness-and-loneliness/); Charlesworth (2021), The effect of homesickness on the psychological wellbeing of students, UCC Student Medical Journal 2, 39-48 (https://doi.org/10.33178/SMJ.2021.1.4)
+
+---
+Card ID: HL02
+Topic: homesickness_loneliness
+Situation: No friends here, eating alone, isolated
+When this applies: the student has no close friends on campus, spends most time alone, eats alone, and finds it hard to start conversations or fit into groups.
+Student phrasings:
+- I eat alone in the mess every day
+- everyone already has their groups and I'm left out
+- I haven't had a real conversation with anyone in weeks
+- yahan koi dost nahi bana abhi tak
+- I don't know how to make friends here
+- I have nobody to hang out with on campus
+What to explore: What a usual day looks like; whether there is anyone they get along with even a little; what they enjoy doing.
+What helps: Small steps lower the bar - a hello, sitting with someone in the mess, one club or sport. Shared activities make friendships easier than starting from nothing. Someone often has to initiate, and a no-reply usually isn't personal. There is no single right way to make friends.
+Avoid: "Just put yourself out there." Making them feel something is wrong with them.
+When to refer: Long isolation with low mood: MITR counsellor or Wellness Centre.
+Campus options: SAATHI_HOBBY, MITR
+Sources: University of Pecs Student Counselling, Homesickness and loneliness (https://counselling.pte.hu/homesickness-and-loneliness/)
+
+---
+Card ID: HL03
+Topic: homesickness_loneliness
+Situation: Language and cultural differences on campus
+When this applies: the student feels out of place because of language (Tamil, English, Hindi), food, culture or background differences, or feels others look down on them because of where they come from.
+Student phrasings:
+- I can't speak Tamil and I feel lost outside campus
+- everyone speaks such good English, I feel left out
+- the food here is so different, I'm not eating properly
+- mujhe yahan ki language samajh nahi aati
+- I come from a small town and feel like I don't fit in
+What to explore: What feels hardest - language, food, people's attitudes, or being far from what is familiar; who they feel comfortable with.
+What helps: Naming that adjusting to a new place and culture is hard and common, especially moving from a small town to a big city. Finding people with something in common (language groups, clubs) while slowly widening their circle. Being realistic - confusion early on is part of settling in, not failure.
+Avoid: "Just learn the language." Dismissing feeling looked down on.
+When to refer: If they face discrimination or bullying, the harassment guidance applies. If it turns into isolation and low mood, MITR counsellor.
+Campus options: SAATHI_HOBBY, MITR
+Sources: University of Surrey blog (2024) on moving far from home; Charlesworth (2021), The effect of homesickness on the psychological wellbeing of students, UCC Student Medical Journal 2, 39-48 (https://doi.org/10.33178/SMJ.2021.1.4)
+
+---
+Card ID: HL04
+Topic: homesickness_loneliness
+Situation: Wanting to leave IIT and go back home
+When this applies: the student says they want to go home for good, drop out, or that this place isn't for them - which may be homesickness, or escape from something else (a bad exam, a fight, feeling low).
+Student phrasings:
+- I just want to pack my bags and go back home
+- mereko wapas ghar jana hai, yahan nahi rehna
+- this place isn't for me, I'm thinking of leaving IIT
+- I'm going to drop out and go home
+- maybe I made a mistake coming here
+What to explore: Gently, what "going home" means right now - missing family, wanting to leave IIT, or getting away from something that just happened. Don't assume which.
+What helps: Giving it time before a big decision, and talking it over with someone instead of deciding alone in a low moment. If after real effort it still feels like the wrong fit, that is a valid thing to discuss with support.
+Avoid: Assuming it's only homesickness. Encouraging them to leave or to stay. Planning the trip home.
+When to refer: For academic options (break, leave, dropping): their faculty advisor. For the feelings behind it: MITR counsellor. "I want to disappear" or "no point staying anywhere" is escalation.
+Campus options: FACULTY_ADVISOR, MITR, WELLNESS
+Sources: University of Pecs Student Counselling, Homesickness and loneliness (https://counselling.pte.hu/homesickness-and-loneliness/)
+
+---
+Card ID: HL05
+Topic: homesickness_loneliness
+Situation: Lonely even when surrounded by people
+When this applies: the student DOES have friends or a group around them, but still feels alone, unseen or not really connected to them.
+Student phrasings:
+- I'm always with people but still feel completely alone
+- nobody here really knows me
+- my friends are there but I can't talk to them about real stuff
+- sab ke saath hote hue bhi akela feel hota hai
+- I feel invisible in my own friend group
+What to explore: When they feel loneliest; whether there is anyone they could be a bit more open with; what kind of connection they are missing.
+What helps: Naming that loneliness can happen in a crowd - it's about connection, not number of people. Trying one-on-one time with someone they like, since some people connect better one-on-one than in groups. Sharing a little more with one person they trust.
+Avoid: "But you have so many friends." Telling them to be more social.
+When to refer: Long-lasting loneliness with low mood: MITR counsellor or Wellness Centre.
+Campus options: MITR, WELLNESS
+Sources: University of Pecs Student Counselling, Homesickness and loneliness (https://counselling.pte.hu/homesickness-and-loneliness/) - loneliness can happen in busy university settings

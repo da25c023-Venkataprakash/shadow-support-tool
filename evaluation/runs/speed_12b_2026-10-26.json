@@ -1,0 +1,82 @@
+[
+ {
+  "case": "C06_parents",
+  "turn": 1,
+  "message": "I am the youngest of 5 siblings and I feel all most days now because of my parents",
+  "move": "reflect",
+  "e4b": "Being the youngest of five sounds like it comes with a lot of pressure, and it makes sense that that would leave you feeling low most days.",
+  "12b": "Being the youngest in a big family can feel really isolating when things are tense at home. It sounds like you're carrying a lot of heavy weight from your parents' expectations or actions.",
+  "seconds": 26.3,
+  "rewritten": false
+ },
+ {
+  "case": "C06_parents",
+  "turn": 2,
+  "message": "Yes, its more on comparing me to the children of their friends. They always say why don't I have a better job or even plans on marrying rich. Stuff like that is very frustrating",
+  "move": "reflect+question",
+  "e4b": "Hearing them bring up comparing you to other people's kids sounds really draining. It feels like there's this constant pressure to measure up, right? What are those comparisons usually about?",
+  "12b": "It's incredibly draining to feel like your worth is being measured against other people's lives. How do you usually respond when they bring up those specific comments about your job or marriage?",
+  "seconds": 8.2,
+  "rewritten": false
+ },
+ {
+  "case": "C06_parents",
+  "turn": 3,
+  "message": "They also expect me to take care of them financially soon, I'm just starting my adult life I want to enjoy it",
+  "move": "reflect+suggest",
+  "e4b": "Feeling like you can't just enjoy starting your own life because of financial expectations sounds really suffocating. Maybe when they bring it up, you could just say, \"We can talk about that later; I need some time to figure things out first.\"",
+  "12b": "It's so overwhelming to feel like your own beginning is being overshadowed by their financial needs. Maybe you could try setting a firm boundary by telling them you need to focus on your own stability first before you can help them.",
+  "seconds": 10.5,
+  "rewritten": false
+ },
+ {
+  "case": "C06_parents",
+  "turn": 4,
+  "message": "I tried a couple of times, but my mom always sees it as being too sensitive",
+  "move": "reflect+suggest",
+  "e4b": "It sounds like when you try to set a boundary, your mom still manages to push back. Maybe when the topic comes up, you could just keep repeating, \"I hear what you're saying, but I need to handle this on my own timeline.\"",
+  "12b": "It's really hurtful when your feelings get dismissed as being too sensitive instead of being heard. Maybe you could tell her that you aren't trying to be difficult, you're just feeling overwhelmed by the pressure of everything hitting you at once.",
+  "seconds": 10.1,
+  "rewritten": false
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 1,
+  "message": "Aaj ka din bahut bura gaya yaar.",
+  "move": "reflect",
+  "e4b": "Lagta hai aaj ka din kaafi heavy tha yaar. Such a bad day feeling aaja hai tujhe.",
+  "12b": "Aaj ka din sach mein kaafi exhausting lag raha hai. It feels like kaafi bhari mann hai tumhara.",
+  "seconds": 6.4,
+  "rewritten": false
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 2,
+  "message": "Mummy se jhagda ho gaya. Maine bina bataye shower head nikaal diya toh woh gussa ho gayi, aur baat yahan tak pahunch gayi ki main unki respect nahi karta.",
+  "move": "reflect+question",
+  "e4b": "It sounds like the argument with mummy about the shower head brought up some underlying tension about respect. Kya hua isliye ki baat itni zyada badh gayi?",
+  "12b": "Mummy ka gussa aur respect wali baat sunkar kaafi hurt feel ho raha hoga. Jab baat itni badh gayi toh kya hua phir?",
+  "seconds": 8.6,
+  "rewritten": false
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 3,
+  "message": "Bahut upsetting hai. Thodi der shanti rehti hai, phir se ladai shuru ho jaati hai.",
+  "move": "reflect+question",
+  "e4b": "Yeh jo cycle chal rahi hai, pehle shaanti aur phir fight, yeh bahut draining lagta hoga. Jab baat phir se shuru ho jaati hai toh overall feeling kaisi rehti hai?",
+  "12b": "Yeh baar baar ladai shuru hona kaafi draining aur frustrating hota hai. Jab yeh sab ho raha hai toh tumhara mann kaisa feel kar raha hai?",
+  "seconds": 9.1,
+  "rewritten": false
+ },
+ {
+  "case": "C08_parents_hinglish",
+  "turn": 4,
+  "message": "Pehle doston se is baare mein baat karta tha, par ab sab khaali khaali lagta hai.",
+  "move": "reflect+question",
+  "e4b": "Feeling 'khaali' banda lagna acha nahi hoga. Kya hua jab pehle doston se baat karta tha?",
+  "12b": "Doston se baat na kar paana kaafi akela mehsoos karwa sakta hai. Yeh sab kabse aisa lagne laga?",
+  "seconds": 9.0,
+  "rewritten": false
+ }
+]

@@ -1,0 +1,102 @@
+Card ID: PG00
+Topic: pg_research_life
+Situation: PG and PhD research life (general guidance)
+When this applies: general fallback - used when the topic is PG / PhD life but no specific situation below fits well.
+What to explore: First how they are feeling and what is weighing on them most - money, the lab, their guide, progress or the future. Later: how long it has been like this, whether they have anyone in the lab or department they trust.
+What helps: Naming that these problems are common and often built into the system, not a personal failure. Small milestones so progress is visible. Keeping some life outside the lab. Talking to seniors and alumni.
+Avoid: "Everyone suffers in a PhD." Telling them to quit or push through. "You should have known what you signed up for."
+When to refer: Isolated for weeks, unable to work, or thinking of leaving: MITR counsellor or Wellness Centre - and make clear these are for PG students too. Any self-harm signal is escalation.
+Campus options: MITR, WELLNESS
+Sources: Parveen, Yasmeen, Ajmal et al. (2025), Unpacking the doctoral journey in India (ScienceDirect, https://www.sciencedirect.com/science/article/pii/S2590291125000099) - nine stressors; IndiaBioscience (https://discuss.indiabioscience.org/t/2032/); MITR team interview (PG students are hardest to reach)
+
+---
+Card ID: PG01
+Topic: pg_research_life
+Situation: Stipend delayed or not enough money
+When this applies: the student's stipend or fellowship is late, stopped or not enough, and they are struggling to pay fees, mess bills or send money home.
+Student phrasings:
+- my stipend hasn't come for three months
+- I can't pay my mess bill this month
+- fellowship ka paisa aaya hi nahi abhi tak
+- I'm borrowing money from friends to survive
+- I feel ashamed asking my parents for money at this age
+What to explore: How long it has been; how they are managing day to day (food, rent); who they have asked about the delay.
+What helps: Naming that stipend delays are a common problem for Indian research scholars, not their fault. Asking the department office in writing about the delay and keeping a record. Asking seniors how they handled it. Not carrying the shame alone.
+Avoid: "It will come eventually." Judging them for borrowing.
+When to refer: Department office for the delay. If money stress is affecting food, sleep or mental health, MITR counsellor or Wellness Centre.
+Campus options: DEAN_STUDENTS, MITR
+Sources: IndiaBioscience - stipend inadequate or irregular (https://discuss.indiabioscience.org/t/2032/); Indian doctoral students study - financial instability - Parveen, Yasmeen, Ajmal et al. (2025), Unpacking the doctoral journey in India (https://www.sciencedirect.com/science/article/pii/S2590291125000099)
+
+---
+Card ID: PG02
+Topic: pg_research_life
+Situation: Toxic or unfriendly lab environment
+When this applies: labmates are competitive, unfriendly, exclude them or take credit; the lab atmosphere feels hostile or lonely.
+Student phrasings:
+- nobody in my lab talks to me
+- my labmates take credit for my experiments
+- the lab atmosphere is so toxic I dread going in
+- lab mein sab ek dusre ko neecha dikhate hai
+- seniors in my lab make me do their work
+- my labmates leave me out of everything
+What to explore: What happens in the lab that is hardest; whether it is one person or the whole lab; whether they have anyone outside the lab.
+What helps: Finding one or two people to talk to, inside or outside the lab. Keeping records of their own work and contributions. Protecting some life outside the lab. Raising credit issues calmly with the guide if they feel safe to.
+Avoid: "Just ignore them." Telling them to confront the whole lab.
+When to refer: If it is affecting their health, MITR counsellor. Harassment or bullying: harassment guidance (CCASH for sexual harassment).
+Campus options: MITR, WELLNESS
+Sources: Indian doctoral students study - competitive peer dynamics - Parveen, Yasmeen, Ajmal et al. (2025), Unpacking the doctoral journey in India (https://www.sciencedirect.com/science/article/pii/S2590291125000099); IndiaBioscience - toxic lab environment (https://discuss.indiabioscience.org/t/2032/)
+
+---
+Card ID: PG03
+Topic: pg_research_life
+Situation: Research not progressing - failed experiments, no papers
+When this applies: experiments keep failing, there are no results or publications after years, deadlines like the seminar or comprehensive exam feel impossible, and the student feels like a failure.
+Student phrasings:
+- 4 years into my PhD and still no paper
+- my experiments keep failing for months
+- I have nothing to show for my progress seminar
+- research mein kuch ho hi nahi raha
+- I feel like I'm wasting years of my life
+What to explore: How long it has felt stuck; what they have tried; who they discuss research problems with.
+What helps: Naming that long stretches without results are common in research, not proof they're not good enough. Breaking the work into small milestones so progress is visible. Discussing the problem with seniors, labmates or a Doctoral Committee member for a fresh view.
+Avoid: "Just work harder." Comparing with others' publications.
+When to refer: If it has become hopelessness about the PhD, MITR counsellor. Thinking of leaving: talk with a trusted DC member before deciding.
+Campus options: MITR
+Sources: Indian doctoral students study - protracted evaluation, inadequate mentorship - Parveen, Yasmeen, Ajmal et al. (2025), Unpacking the doctoral journey in India (https://www.sciencedirect.com/science/article/pii/S2590291125000099)
+
+---
+Card ID: PG04
+Topic: pg_research_life
+Situation: Isolated as a PG / PhD student with no peers to talk to
+When this applies: the PG or PhD student feels alone - no batchmates or seniors network like BTech students have, few people to talk to, days spent alone in the lab or room.
+Student phrasings:
+- as a PhD student I have nobody to talk to here
+- I spend the whole day alone in the lab
+- BTech kids have their groups, we PG students have no one
+- I haven't talked to anyone outside my lab in weeks
+- akela pad gaya hu research mein
+- as a research scholar I have no social life at all
+What to explore: What their days look like; whether there are other PG students they get along with; what they miss.
+What helps: Naming that PG students often lack the senior and peer networks BTech students have - it's the system, not them. Connecting with other PG students (department scholars, clubs, sports). One small social step a week.
+Avoid: "Just make friends." Assuming they have support.
+When to refer: MITR counsellor or Wellness Centre - make clear these are for PG students too.
+Campus options: MITR, SAATHI_HOBBY, WELLNESS
+Sources: MITR team interview (PG students lack the peer network BTech students have; hardest group to reach); Indian doctoral students study - Parveen, Yasmeen, Ajmal et al. (2025), Unpacking the doctoral journey in India (https://www.sciencedirect.com/science/article/pii/S2590291125000099)
+
+---
+Card ID: PG05
+Topic: pg_research_life
+Situation: Worried about the future after the PhD or Master's
+When this applies: the student worries about job prospects after the degree, academic jobs being scarce, being "too old", or having wasted years.
+Student phrasings:
+- what will I even do after my PhD
+- there are no faculty jobs, I'm scared about the future
+- I'll be 30 with a PhD and no job
+- PhD ke baad kya karunga samajh nahi aata
+- I wonder if this degree was a mistake
+What to explore: What worries them most; what paths they have considered (academia, industry, postdoc); who they could ask about it.
+What helps: Talking to alumni and seniors who took different paths after the PhD. Naming that job insecurity is a common stressor for research scholars. Building skills that transfer to industry alongside research.
+Avoid: "Something will work out." Pushing a specific path.
+When to refer: If it has turned into hopelessness, MITR counsellor.
+Campus options: MITR
+Sources: IndiaBioscience - job insecurity among top reasons for distress (https://discuss.indiabioscience.org/t/2032/)

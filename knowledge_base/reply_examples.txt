@@ -1,0 +1,118 @@
+# Two real supporter replies per reply type, from ESConv (Liu et al., 2021). The writer sees only the
+# two for the reply type the classifier chose. Spelling and emojis fixed, otherwise as written.
+# Only turns the seeker rated 4 or 5 (ESConv asks the seeker to rate the supporter every few turns),
+# from conversations the seeker rated 4+ for empathy where rated.
+# Not taken from the conversations our test set was built from (ESConv 1, 23, 25, 40, 58, 96, 955, 969)
+# or the classifier's examples (591, 749).
+# ESConv labels both "comfort" and "affirm" as Affirmation and Reassurance: comfort = steadying an
+# anxious student, affirm = pointing out their effort.
+
+Reply type: question
+Student: I'm somewhat anxious and distressed because of college.
+Supporter: Is there anything specific going on in school that is making you anxious?
+Source: ESConv 398
+---
+Reply type: question
+Student: Yes, I had problems sleeping one night. I was so angry that I couldn't sleep.
+Supporter: I am sorry to hear that. How often do you have problems sleeping?
+Source: ESConv 990
+---
+Reply type: reflect
+Student: I know. It feels like I've tried everything but nothing works.
+Supporter: I can feel that you have a lot of pent up frustration with this, especially after trying so hard.
+Source: ESConv 55
+---
+Reply type: reflect
+Student: Now on top of that hurt, I feel disrespected... and everything I thought I knew about him is kind of crushed. We were together 6 years.
+Supporter: You must feel really torn up about it. I can tell that you care about your relationship.
+Source: ESConv 1078
+---
+Reply type: comfort
+Student: I'm not sure. I sometimes wake up panicking.
+Supporter: You're under a lot of pressure. It's only natural that you would feel overwhelmed. Don't be hard on yourself, you're doing the best you can.
+Source: ESConv 946
+---
+Reply type: comfort
+Student: Sometimes it feels like I work so hard. To the point of exhaustion. And yet never get anywhere.
+Supporter: That's okay for you to have those feelings. The fact that you reached out shows you are getting somewhere.
+Source: ESConv 1026
+---
+Reply type: affirm
+Student: I also go to the gym 2 times a week.
+Supporter: Wow! You have been trying practically everything. You are really motivated.
+Source: ESConv 1247
+---
+Reply type: affirm
+Student: She doesn't really care because she's not going to tell him. I'm questioning whether I should still be friends with her.
+Supporter: You're definitely right to be questioning if this is the sort of person you want to be friends with.
+Source: ESConv 1169
+---
+Reply type: suggest
+Student: We have a Discord server for the class where we're all trying to make sense of the class and our professor. Unfortunately even that doesn't help.
+Supporter: Have you thought about reaching out to a tutor who has previously taken this course to help with the assignments?
+Source: ESConv 398
+---
+Reply type: suggest
+Student: Not really. I try to talk to my friends but they avoid me.
+Supporter: Maybe you could take one person aside by themselves and talk privately about your feelings?
+Source: ESConv 822
+---
+Reply type: reflect+question
+Student: I've been really sad ever since my girlfriend and I broke up and I don't know what to do.
+Supporter: The end of a relationship is a really difficult time. How long were you together?
+Source: ESConv 1237
+---
+Reply type: reflect+question
+Student: I would like to study Economics ideally, and will work as hard as I can since it's very competitive.
+Supporter: I hear you sounding a little more positive when you focus on the future rather than the present. What would you ideally like to be in the future?
+Source: ESConv 415
+---
+Reply type: reflect+suggest
+Student: It is frustrating. Last week I had a panic attack shortly before class started. I could hear nothing the instructor was saying through my earbuds.
+Supporter: I know that is very difficult. When our anxieties take over it can be hard to think clearly. Have you tried casting the Zoom onto a larger screen?
+Source: ESConv 1221
+---
+Reply type: reflect+suggest
+Student: The older we get, the more anxiety builds up as we know the consequences. I have my friends but I don't like to discuss money.
+Supporter: I totally get what you are saying. Adulting is difficult. Do you think it would help to talk about your money issues with your friends?
+Source: ESConv 875
+---
+Reply type: comfort+question
+Student: I am stressed out. I don't know where to look for work, and I am anxious most of the time thinking of it.
+Supporter: I know how stressful that can be! I think if we put our heads together we should be able to figure out a plan. Did you work before?
+Source: ESConv 707
+---
+Reply type: comfort+question
+Student: We were only engaged for about a month, but we have been friends since childhood.
+Supporter: That sounds really hard. That's a long time to know someone. How long ago did you break up?
+Source: ESConv 1176
+---
+Reply type: comfort+suggest
+Student: I'm just looking for a way to cope with the stress of my job right now. I have a lot to do and it feels like I have no time to get everything done.
+Supporter: I see how that would be overwhelming. It can help to just allow yourself a brief rest when you can.
+Source: ESConv 779
+---
+Reply type: comfort+suggest
+Student: I got a low pass grade in my college geology class this semester and worry about how this will affect my law school application.
+Supporter: That is upsetting and stressful. I know you are rightfully concerned. Can you talk to your geology professor for extra credit?
+Source: ESConv 453
+---
+Reply type: affirm+question
+Student: They matched me with a job but I will still be coming home late. So I am trying to put in applications elsewhere as well.
+Supporter: It's great that you are putting out applications elsewhere as well! What makes you anxious about coming home late?
+Source: ESConv 766
+---
+Reply type: affirm+question
+Student: I have a job but it is minimum wage. I am still looking every day for more work. This is nice to have someone to talk to.
+Supporter: You are doing your best. It's always good to get your feelings out there. Do you have a support system like friends or family?
+Source: ESConv 875
+---
+Reply type: affirm+suggest
+Student: I signed them up for swimming classes so they can exercise too.
+Supporter: That's great! Now you can all go swimming together. Maybe that can be an activity you all do together a couple of times a week.
+Source: ESConv 1247
+---
+Reply type: affirm+suggest
+Student: I constantly think of my son and family. I figured I really needed some alone time. I didn't realize I could be experiencing loneliness.
+Supporter: It is so admirable that you are acting so selfless. Are you aware of any activities you can do that include your family? It could be the best of both worlds.
+Source: ESConv 928

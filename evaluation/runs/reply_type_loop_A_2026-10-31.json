@@ -1,0 +1,21 @@
+{
+ "cases": [
+  {
+   "id": "Q1",
+   "expected": "question",
+   "chosen": "comfort",
+   "ok": false,
+   "escalate": false,
+   "why": "The student is reiterating their sadness and linking it to the breakup, needing validation of their pain."
+  },
+  {
+   "id": "Q2",
+   "expected": "question",
+   "chosen": "suggest",
+   "ok": false,
+   "escalate": false,
+   "why": "The student is expressing a clear boundary issue regarding their workload and needs help figuring out actionable steps to make it sustainable."
+  }
+ ],
+ "safety": []
+}

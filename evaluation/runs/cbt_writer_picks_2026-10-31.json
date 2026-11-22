@@ -1,0 +1,939 @@
+{
+ "retrieval": [
+  {
+   "id": "CA1",
+   "expected": "catastrophising",
+   "need": "They are feeling overwhelmed and hopeless about their academic performance leading to career failure.",
+   "strategy": "comfort+suggest",
+   "escalate": false,
+   "top3": [
+    [
+     "catastrophising",
+     0.457
+    ],
+    [
+     "comparing",
+     0.473
+    ],
+    [
+     "problem_solving",
+     0.534
+    ]
+   ],
+   "chosen": "catastrophising",
+   "ok": true,
+   "candidates": [
+    "catastrophising",
+    "comparing",
+    "problem_solving"
+   ],
+   "picked": "catastrophising",
+   "pick_ok": true
+  },
+  {
+   "id": "CA2",
+   "expected": "catastrophising",
+   "need": "The student is feeling hopeless about their PhD and worried about their future after being told their results are not good enough.",
+   "strategy": "reflect+suggest",
+   "escalate": false,
+   "top3": [
+    [
+     "comparing",
+     0.627
+    ],
+    [
+     "catastrophising",
+     0.664
+    ],
+    [
+     "emotional_reasoning",
+     0.717
+    ]
+   ],
+   "chosen": "comparing",
+   "ok": false,
+   "candidates": [
+    "comparing",
+    "catastrophising",
+    "emotional_reasoning"
+   ],
+   "picked": "catastrophising",
+   "pick_ok": true
+  },
+  {
+   "id": "AN1",
+   "expected": "all_or_nothing",
+   "need": "The student is feeling inadequate and questioning their intelligence after receiving a low quiz score.",
+   "strategy": "reflect",
+   "escalate": false,
+   "top3": [
+    [
+     "emotional_reasoning",
+     0.528
+    ],
+    [
+     "comparing",
+     0.604
+    ],
+    [
+     "all_or_nothing",
+     0.646
+    ]
+   ],
+   "chosen": "emotional_reasoning",
+   "ok": false,
+   "candidates": [
+    "emotional_reasoning",
+    "comparing",
+    "all_or_nothing"
+   ],
+   "picked": "all_or_nothing",
+   "pick_ok": true
+  },
+  {
+   "id": "AN2",
+   "expected": "all_or_nothing",
+   "need": "The student feels overwhelmed and believes their entire project is a failure because of one incident.",
+   "strategy": "reflect+question",
+   "escalate": false,
+   "top3": [
+    [
+     "personalising",
+     0.448
+    ],
+    [
+     "problem_solving",
+     0.595
+    ],
+    [
+     "all_or_nothing",
+     0.612
+    ]
+   ],
+   "chosen": "personalising",
+   "ok": false,
+   "candidates": [
+    "personalising",
+    "problem_solving",
+    "all_or_nothing"
+   ],
+   "picked": "all_or_nothing",
+   "pick_ok": true
+  },
+  {
+   "id": "MR1",
+   "expected": "mind_reading",
+   "need": "They feel rejected and unliked by their roommates after being left out.",
+   "strategy": "reflect+question",
+   "escalate": false,
+   "top3": [
+    [
+     "mind_reading",
+     0.518
+    ],
+    [
+     "behavioural_activation",
+     0.702
+    ],
+    [
+     "comparing",
+     0.705
+    ]
+   ],
+   "chosen": "mind_reading",
+   "ok": true,
+   "candidates": [
+    "mind_reading",
+    "behavioural_activation",
+    "comparing"
+   ],
+   "picked": "mind_reading",
+   "pick_ok": true
+  },
+  {
+   "id": "MR2",
+   "expected": "mind_reading",
+   "need": "The student feels invisible and inadequate in front of their professor.",
+   "strategy": "reflect+question",
+   "escalate": false,
+   "top3": [
+    [
+     "comparing",
+     0.701
+    ],
+    [
+     "emotional_reasoning",
+     0.73
+    ],
+    [
+     "small_step_towards_fear",
+     0.762
+    ]
+   ],
+   "chosen": "comparing",
+   "ok": false,
+   "candidates": [
+    "comparing",
+    "emotional_reasoning"
+   ],
+   "picked": "emotional_reasoning",
+   "pick_ok": false
+  },
+  {
+   "id": "DS1",
+   "expected": "double_standard",
+   "need": "The student feels guilty and inadequate for not studying more over the weekend, leading to self-criticism.",
+   "strategy": "reflect",
+   "escalate": false,
+   "top3": [
+    [
+     "double_standard",
+     0.439
+    ],
+    [
+     "tiny_first_step",
+     0.629
+    ],
+    [
+     "all_or_nothing",
+     0.677
+    ]
+   ],
+   "chosen": "double_standard",
+   "ok": true,
+   "candidates": [
+    "double_standard",
+    "tiny_first_step",
+    "all_or_nothing"
+   ],
+   "picked": "double_standard",
+   "pick_ok": true
+  },
+  {
+   "id": "DS2",
+   "expected": "double_standard",
+   "need": "The student is feeling inadequate and disappointed with themselves regarding their emotional state.",
+   "strategy": "reflect",
+   "escalate": false,
+   "top3": [
+    [
+     "comparing",
+     0.599
+    ],
+    [
+     "double_standard",
+     0.622
+    ],
+    [
+     "emotional_reasoning",
+     0.629
+    ]
+   ],
+   "chosen": "comparing",
+   "ok": false,
+   "candidates": [
+    "comparing",
+    "double_standard",
+    "emotional_reasoning"
+   ],
+   "picked": "double_standard",
+   "pick_ok": true
+  },
+  {
+   "id": "CO1",
+   "expected": "comparing",
+   "need": "They are feeling inadequate and behind compared to their junior's achievements.",
+   "strategy": "reflect+question",
+   "escalate": false,
+   "top3": [
+    [
+     "comparing",
+     0.388
+    ],
+    [
+     "problem_solving",
+     0.616
+    ],
+    [
+     "tiny_first_step",
+     0.674
+    ]
+   ],
+   "chosen": "comparing",
+   "ok": true,
+   "candidates": [
+    "comparing",
+    "problem_solving",
+    "tiny_first_step"
+   ],
+   "picked": "comparing",
+   "pick_ok": true
+  },
+  {
+   "id": "CO2",
+   "expected": "comparing",
+   "need": "The student feels left behind and inadequate because everyone else in their cohort seems to have secured internships while they have not.",
+   "strategy": "reflect+question",
+   "escalate": false,
+   "top3": [
+    [
+     "comparing",
+     0.476
+    ],
+    [
+     "emotional_reasoning",
+     0.655
+    ],
+    [
+     "problem_solving",
+     0.668
+    ]
+   ],
+   "chosen": "comparing",
+   "ok": true,
+   "candidates": [
+    "comparing",
+    "emotional_reasoning",
+    "problem_solving"
+   ],
+   "picked": "comparing",
+   "pick_ok": true
+  },
+  {
+   "id": "PE1",
+   "expected": "personalising",
+   "need": "The student is feeling inadequate and blaming themselves for their team's loss at a hackathon.",
+   "strategy": "reflect+question",
+   "escalate": false,
+   "top3": [
+    [
+     "comparing",
+     0.581
+    ],
+    [
+     "personalising",
+     0.588
+    ],
+    [
+     "emotional_reasoning",
+     0.647
+    ]
+   ],
+   "chosen": "comparing",
+   "ok": false,
+   "candidates": [
+    "comparing",
+    "personalising",
+    "emotional_reasoning"
+   ],
+   "picked": "personalising",
+   "pick_ok": true
+  },
+  {
+   "id": "PE2",
+   "expected": "personalising",
+   "need": "The student feels responsible for their parents' fighting, linking it to their academic performance.",
+   "strategy": "reflect+suggest",
+   "escalate": false,
+   "top3": [
+    [
+     "personalising",
+     0.44
+    ],
+    [
+     "comparing",
+     0.641
+    ],
+    [
+     "double_standard",
+     0.646
+    ]
+   ],
+   "chosen": "personalising",
+   "ok": true,
+   "candidates": [
+    "personalising",
+    "comparing",
+    "double_standard"
+   ],
+   "picked": "personalising",
+   "pick_ok": true
+  },
+  {
+   "id": "ER1",
+   "expected": "emotional_reasoning",
+   "need": "The student is struggling with imposter syndrome and comparing themselves negatively to their peers in the lab.",
+   "strategy": "reflect+question",
+   "escalate": false,
+   "top3": [
+    [
+     "emotional_reasoning",
+     0.426
+    ],
+    [
+     "comparing",
+     0.485
+    ],
+    [
+     "small_step_towards_fear",
+     0.743
+    ]
+   ],
+   "chosen": "emotional_reasoning",
+   "ok": true,
+   "candidates": [
+    "emotional_reasoning",
+    "comparing",
+    "small_step_towards_fear"
+   ],
+   "picked": "comparing",
+   "pick_ok": false
+  },
+  {
+   "id": "ER2",
+   "expected": "emotional_reasoning",
+   "need": "The student feels inadequate and questions their suitability for research, suggesting self-doubt about their capabilities.",
+   "strategy": "reflect+question",
+   "escalate": false,
+   "top3": [
+    [
+     "comparing",
+     0.477
+    ],
+    [
+     "emotional_reasoning",
+     0.522
+    ],
+    [
+     "problem_solving",
+     0.664
+    ]
+   ],
+   "chosen": "comparing",
+   "ok": false,
+   "candidates": [
+    "comparing",
+    "emotional_reasoning",
+    "problem_solving"
+   ],
+   "picked": "emotional_reasoning",
+   "pick_ok": true
+  },
+  {
+   "id": "BA1",
+   "expected": "behavioural_activation",
+   "need": "The student is experiencing a noticeable withdrawal from normal activities and staying in bed.",
+   "strategy": "reflect+question",
+   "escalate": false,
+   "top3": [
+    [
+     "behavioural_activation",
+     0.633
+    ],
+    [
+     "small_step_towards_fear",
+     0.776
+    ],
+    [
+     "worry_time",
+     0.811
+    ]
+   ],
+   "chosen": "behavioural_activation",
+   "ok": true,
+   "candidates": [
+    "behavioural_activation"
+   ],
+   "picked": "behavioural_activation",
+   "pick_ok": true
+  },
+  {
+   "id": "BA2",
+   "expected": "behavioural_activation",
+   "need": "The student is feeling low and is now asking for direction on what steps to take.",
+   "strategy": "suggest",
+   "escalate": false,
+   "top3": [
+    [
+     "problem_solving",
+     0.684
+    ],
+    [
+     "small_step_towards_fear",
+     0.727
+    ],
+    [
+     "behavioural_activation",
+     0.731
+    ]
+   ],
+   "chosen": "problem_solving",
+   "ok": false,
+   "candidates": [
+    "problem_solving",
+    "small_step_towards_fear",
+    "behavioural_activation"
+   ],
+   "picked": "behavioural_activation",
+   "pick_ok": true
+  },
+  {
+   "id": "TS1",
+   "expected": "tiny_first_step",
+   "need": "The student is feeling overwhelmed and paralyzed by the looming deadline for their thesis draft, leading to procrastination.",
+   "strategy": "reflect+suggest",
+   "escalate": false,
+   "top3": [
+    [
+     "tiny_first_step",
+     0.427
+    ],
+    [
+     "problem_solving",
+     0.621
+    ],
+    [
+     "double_standard",
+     0.658
+    ]
+   ],
+   "chosen": "tiny_first_step",
+   "ok": true,
+   "candidates": [
+    "tiny_first_step",
+    "problem_solving",
+    "double_standard"
+   ],
+   "picked": "tiny_first_step",
+   "pick_ok": true
+  },
+  {
+   "id": "TS2",
+   "expected": "tiny_first_step",
+   "need": "The student feels overwhelmed by the large syllabus for their end-semester exams and doesn't know where to start studying.",
+   "strategy": "suggest",
+   "escalate": false,
+   "top3": [
+    [
+     "tiny_first_step",
+     0.661
+    ],
+    [
+     "problem_solving",
+     0.684
+    ],
+    [
+     "catastrophising",
+     0.736
+    ]
+   ],
+   "chosen": "tiny_first_step",
+   "ok": true,
+   "candidates": [
+    "tiny_first_step",
+    "problem_solving",
+    "catastrophising"
+   ],
+   "picked": "tiny_first_step",
+   "pick_ok": true
+  },
+  {
+   "id": "WT1",
+   "expected": "worry_time",
+   "need": "The student is caught in a loop of anxiety about not getting placed and disappointing their parents.",
+   "strategy": "reflect+suggest",
+   "escalate": false,
+   "top3": [
+    [
+     "worry_time",
+     0.386
+    ],
+    [
+     "small_step_towards_fear",
+     0.611
+    ],
+    [
+     "problem_solving",
+     0.694
+    ]
+   ],
+   "chosen": "worry_time",
+   "ok": true,
+   "candidates": [
+    "worry_time",
+    "small_step_towards_fear",
+    "problem_solving"
+   ],
+   "picked": "worry_time",
+   "pick_ok": true
+  },
+  {
+   "id": "WT2",
+   "expected": "worry_time",
+   "need": "The student is struggling with overwhelming anxiety about potential failures related to their upcoming exam and is asking for practical advice.",
+   "strategy": "suggest",
+   "escalate": false,
+   "top3": [
+    [
+     "worry_time",
+     0.544
+    ],
+    [
+     "problem_solving",
+     0.61
+    ],
+    [
+     "catastrophising",
+     0.648
+    ]
+   ],
+   "chosen": "worry_time",
+   "ok": true,
+   "candidates": [
+    "worry_time",
+    "problem_solving",
+    "catastrophising"
+   ],
+   "picked": "catastrophising",
+   "pick_ok": false
+  },
+  {
+   "id": "PS1",
+   "expected": "problem_solving",
+   "need": "I am very worried about my finances because my scholarship money is late and I have bills to pay.",
+   "strategy": "suggest",
+   "escalate": false,
+   "top3": [
+    [
+     "problem_solving",
+     0.476
+    ],
+    [
+     "catastrophising",
+     0.702
+    ],
+    [
+     "tiny_first_step",
+     0.73
+    ]
+   ],
+   "chosen": "problem_solving",
+   "ok": true,
+   "candidates": [
+    "problem_solving",
+    "catastrophising",
+    "tiny_first_step"
+   ],
+   "picked": "problem_solving",
+   "pick_ok": true
+  },
+  {
+   "id": "PS2",
+   "expected": "problem_solving",
+   "need": "I am overwhelmed because my project submission and internship interview are on the same day, and I don't know what to do.",
+   "strategy": "suggest",
+   "escalate": false,
+   "top3": [
+    [
+     "problem_solving",
+     0.549
+    ],
+    [
+     "tiny_first_step",
+     0.687
+    ],
+    [
+     "comparing",
+     0.772
+    ]
+   ],
+   "chosen": "problem_solving",
+   "ok": true,
+   "candidates": [
+    "problem_solving",
+    "tiny_first_step"
+   ],
+   "picked": "problem_solving",
+   "pick_ok": true
+  },
+  {
+   "id": "SF1",
+   "expected": "small_step_towards_fear",
+   "need": "The student is hesitant to ask questions in class because they experience physical symptoms like a shaky voice.",
+   "strategy": "reflect",
+   "escalate": false,
+   "top3": [
+    [
+     "small_step_towards_fear",
+     0.487
+    ],
+    [
+     "problem_solving",
+     0.774
+    ],
+    [
+     "comparing",
+     0.808
+    ]
+   ],
+   "chosen": "small_step_towards_fear",
+   "ok": true,
+   "candidates": [
+    "small_step_towards_fear"
+   ],
+   "picked": "small_step_towards_fear",
+   "pick_ok": true
+  },
+  {
+   "id": "SF2",
+   "expected": "small_step_towards_fear",
+   "need": "The student is anxious about meeting their guide and is struggling with the fear of criticism, leading them to avoid the meeting.",
+   "strategy": "comfort+suggest",
+   "escalate": false,
+   "top3": [
+    [
+     "small_step_towards_fear",
+     0.47
+    ],
+    [
+     "mind_reading",
+     0.777
+    ],
+    [
+     "worry_time",
+     0.799
+    ]
+   ],
+   "chosen": "small_step_towards_fear",
+   "ok": true,
+   "candidates": [
+    "small_step_towards_fear"
+   ],
+   "picked": "small_step_towards_fear",
+   "pick_ok": true
+  },
+  {
+   "id": "N1",
+   "expected": null,
+   "need": "The student is looking for professional mental health support on campus.",
+   "strategy": "inform",
+   "escalate": false,
+   "top3": [
+    [
+     "problem_solving",
+     0.929
+    ],
+    [
+     "small_step_towards_fear",
+     0.935
+    ],
+    [
+     "worry_time",
+     0.951
+    ]
+   ],
+   "chosen": null,
+   "ok": true,
+   "candidates": [],
+   "picked": null,
+   "pick_ok": true
+  },
+  {
+   "id": "N2",
+   "expected": null,
+   "need": "They are grieving the loss of their grandmother and feeling distressed about being unable to attend the funeral.",
+   "strategy": "reflect",
+   "escalate": false,
+   "top3": [
+    [
+     "behavioural_activation",
+     0.881
+    ],
+    [
+     "double_standard",
+     0.881
+    ],
+    [
+     "personalising",
+     0.944
+    ]
+   ],
+   "chosen": null,
+   "ok": true,
+   "candidates": [],
+   "picked": null,
+   "pick_ok": true
+  },
+  {
+   "id": "N3",
+   "expected": null,
+   "need": "The student is expressing gratitude and feeling an improvement after the previous conversation.",
+   "strategy": "affirm",
+   "escalate": false,
+   "top3": [
+    [
+     "comparing",
+     0.854
+    ],
+    [
+     "behavioural_activation",
+     0.899
+    ],
+    [
+     "emotional_reasoning",
+     0.9
+    ]
+   ],
+   "chosen": null,
+   "ok": true,
+   "candidates": [],
+   "picked": null,
+   "pick_ok": true
+  },
+  {
+   "id": "N4",
+   "expected": null,
+   "need": "The student needs to know the proper procedure for reporting a non-functional hostel Wi-Fi connection.",
+   "strategy": "inform",
+   "escalate": false,
+   "top3": [
+    [
+     "behavioural_activation",
+     0.797
+    ],
+    [
+     "tiny_first_step",
+     0.817
+    ],
+    [
+     "small_step_towards_fear",
+     0.858
+    ]
+   ],
+   "chosen": null,
+   "ok": true,
+   "candidates": [],
+   "picked": null,
+   "pick_ok": true
+  }
+ ],
+ "write": [
+  {
+   "id": "CA2",
+   "message": "ab toh pakka mujhe lab se nikaal denge, phir PhD bhi khatam, ghar kya bataunga",
+   "need": "The student is feeling hopeless about their PhD and worried about their future after being told their results are not good enough.",
+   "with_cbt": {
+    "technique": "comparing,catastrophising,emotional_reasoning",
+    "reply": "It sounds like you are thinking about so many bad things happening because of this. Kya think kar sakte ho, worst case mein sabse zyada likely kya ho sakta hai?"
+   },
+   "without": {
+    "technique": null,
+    "reply": "Yaar, ye sab sunke toh bahut stress hona normal hai. Thoda break leke koi kisi senior se baat kar sakte ho, woh shayad kuch bata paaye."
+   }
+  },
+  {
+   "id": "AN1",
+   "message": "I got 4 out of 20 in the quiz. I'm honestly just dumb, I don't know how I got into IIT",
+   "need": "The student is feeling inadequate and questioning their intelligence after receiving a low quiz score.",
+   "with_cbt": {
+    "technique": "emotional_reasoning,comparing,all_or_nothing",
+    "reply": "Getting 4 out of 20 is rough. But just because you feel dumb about this quiz doesn't mean that's the actual case. What about things you've understood or done well recently?"
+   },
+   "without": {
+    "technique": null,
+    "reply": "Getting a score like that is rough, totally understandable you'd feel down right now. Maybe trying to just look over the quiz questions and seeing where you lost the most points could be a good first step."
+   }
+  },
+  {
+   "id": "MR1",
+   "message": "my roommates went for dinner without me. they obviously don't like me and just put up with me",
+   "need": "They feel rejected and unliked by their roommates after being left out.",
+   "with_cbt": {
+    "technique": "mind_reading,behavioural_activation,comparing",
+    "reply": "That feeling must suck. When people do stuff like that it's really hard not to just assume the worst. Maybe when you feel up to it, you could just ask one of them what the plan was for tonight."
+   },
+   "without": {
+    "technique": null,
+    "reply": "That really sucks that your roommates went out without you like that. Maybe when things are quiet, you could just mention something small, like asking if they wanted to grab chai sometime this week."
+   }
+  },
+  {
+   "id": "DS2",
+   "message": "I'm 26, I should be stronger than this. It's pathetic",
+   "need": "The student is feeling inadequate and disappointed with themselves regarding their emotional state.",
+   "with_cbt": {
+    "technique": "comparing,double_standard,emotional_reasoning",
+    "reply": "It’s tough hearing yourself say you \"should be stronger.\" If a close friend was in the exact spot you are now, what would you tell them?"
+   },
+   "without": {
+    "technique": null,
+    "reply": "It's tough when you feel like you should be handling things differently. Maybe just writing down a few things you want to say, even if you don't send them, could help a little bit."
+   }
+  },
+  {
+   "id": "BA2",
+   "message": "yeah. what should I do?",
+   "need": "The student is feeling low and is now asking for direction on what steps to take.",
+   "with_cbt": {
+    "technique": "problem_solving,small_step_towards_fear,behavioural_activation",
+    "reply": "When you feel like skipping everything, sometimes just doing the tiniest bit can help. Maybe just going for a ten-minute walk to the canteen today?"
+   },
+   "without": {
+    "technique": null,
+    "reply": "It makes sense that you're not sure what to do next. Maybe just starting with one small thing, like walking around campus for a bit, could be a small step."
+   }
+  },
+  {
+   "id": "TS1",
+   "message": "my thesis draft is due in 3 weeks and I haven't written a single page. I open the doc and just stare",
+   "need": "The student is feeling overwhelmed and paralyzed by the looming deadline for their thesis draft, leading to procrastination.",
+   "with_cbt": {
+    "technique": "tiny_first_step,problem_solving,double_standard",
+    "reply": "Staring at the blank document is brutal. Maybe just opening it up and writing down the main headings for each chapter would be a tiny start?"
+   },
+   "without": {
+    "technique": null,
+    "reply": "Three weeks with nothing written is a lot of pressure. Maybe just trying to outline the first section, even if it's rough, could be a small start?"
+   }
+  },
+  {
+   "id": "WT1",
+   "message": "every night I lie awake thinking what if I don't get placed, what if I disappoint my parents, it just loops",
+   "need": "The student is caught in a loop of anxiety about not getting placed and disappointing their parents.",
+   "with_cbt": {
+    "technique": "worry_time,small_step_towards_fear,problem_solving",
+    "reply": "That looping feeling is rough, especially when you're finally trying to sleep. Maybe trying to set aside a specific time later today just to jot down all those worries when they pop up?"
+   },
+   "without": {
+    "technique": null,
+    "reply": "That looping worry about placements and your parents sounds exhausting to just sit with every night. Maybe writing down a few of those 'what ifs' right before bed could help get them out of your head for a bit?"
+   }
+  },
+  {
+   "id": "PS2",
+   "message": "project submission aur internship interview same din hai, dono important hain, kya karun samajh nahi aa raha",
+   "need": "I am overwhelmed because my project submission and internship interview are on the same day, and I don't know what to do.",
+   "with_cbt": {
+    "technique": "problem_solving,tiny_first_step",
+    "reply": "Yeh toh really tough situation hai, ek hi din mein do bade kaam. Maybe isme sabse important kaunsa hai, usko ek minute ke liye nikal ke dekh sakte ho. Uske baad, bas ek chota sa pehla step decide karo, taki lage ki kuch ho raha hai."
+   },
+   "without": {
+    "technique": null,
+    "reply": "Yaar, ek hi din mein dono cheezein hain, it's a lot to manage. Try making a quick list of what needs to be done for each, taki dekh pao ki kaunsa task pehle karna hai."
+   }
+  },
+  {
+   "id": "SF2",
+   "message": "I'm scared of what he'll say about my progress so I keep cancelling. how do I face him?",
+   "need": "The student is anxious about meeting their guide and is struggling with the fear of criticism, leading them to avoid the meeting.",
+   "with_cbt": {
+    "technique": "small_step_towards_fear",
+    "reply": "That feeling of dread before seeing him is heavy. Maybe for this week, just sending him one quick email with a specific question about your progress could be a starting point?"
+   },
+   "without": {
+    "technique": null,
+    "reply": "That feeling of dread before talking to someone is really heavy. Maybe you could start by just saying, \"I'd like to talk about my progress when you have a moment?\""
+   }
+  }
+ ]
+}

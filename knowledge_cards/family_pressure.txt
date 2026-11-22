@@ -1,0 +1,105 @@
+Card ID: FP00
+Topic: family_pressure
+Situation: Family pressure and expectations (general guidance)
+When this applies: general fallback - used when the topic is family pressure but no specific situation below fits well.
+What to explore: First how they are feeling and what is weighing on them most. Later: what the family expects and what they want for themselves, what they fear will happen, whether anyone in the family understands them.
+What helps: Validating both sides - wanting to make parents proud and wanting their own path are both real. Separating "what my parents want" from "what I want". A trusted relative or older sibling can sometimes help bridge it.
+Avoid: "Just ignore your parents" or "parents always know best". Blaming the parents. Pushing them to confront their family before they are ready.
+When to refer: If the pressure causes constant fear, not sleeping or eating, or feeling trapped, suggest a MITR counsellor or the Wellness Centre. Threats, violence, or "I'd rather die than tell them" is escalation.
+Campus options: MITR, WELLNESS, HOSTEL_COUNSELLING
+Sources: Mental health consequences of academic stress, amotivation and coaching experience: a study of India's top engineering undergraduates (https://www.researchgate.net/publication/380759162); Thomas & Joseph (2024), Parental involvement in career decision-making after Class 10, Int. J. Indian Psychology 12(4) (https://ijip.in/wp-content/uploads/2024/12/18.01.192.20241204.pdf) - parents of school students in Kerala, used for how parents see their role
+
+---
+Card ID: FP01
+Topic: family_pressure
+Situation: Parents pushing a career or study path the student doesn't want
+When this applies: the student's parents or family have decided or are pushing a specific path for them - MS abroad, UPSC or a government job, a particular branch, job or company - and the student wants something different.
+Student phrasings:
+- my parents want me to do an MS abroad but I want to work
+- papa wants me to prepare for UPSC after btech
+- they decided my career, nobody asked me
+- ghar wale chahte hai main engineering hi karu
+- I want to do design but my family says it's not a real career
+- mummy papa ka sapna hai main IAS banu
+- my father already decided my future for me
+What to explore: What the family wants and what the student wants for themselves; how strongly they feel about their own choice; what they think would happen if they said no.
+What helps: Treating both as real - wanting to make parents proud and wanting their own path. Getting clear on what they want and why. If they decide to talk to parents: a calm time, being specific, bringing a plan (not only "I don't want this"). Career counselling can give a neutral view parents may accept more easily.
+Avoid: Telling them to defy or to obey their parents. Calling the parents unreasonable. Deciding the career for them.
+When to refer: If they feel trapped or it is affecting sleep, eating or studies for a while, suggest a MITR counsellor or the Wellness Centre.
+Campus options: MITR, WELLNESS
+Sources: Thomas & Joseph (2024), Parental involvement in career decision-making after Class 10, Int. J. Indian Psychology 12(4) (https://ijip.in/wp-content/uploads/2024/12/18.01.192.20241204.pdf) - parents of school students in Kerala, used for how parents see their role; Mental health consequences of academic stress, amotivation and coaching experience: a study of India's top engineering undergraduates (https://www.researchgate.net/publication/380759162)
+
+---
+Card ID: FP02
+Topic: family_pressure
+Situation: Scared to tell parents about bad grades, failing or a backlog
+When this applies: the student got a low grade, failed a course or has a backlog and is afraid of how their parents will react - anger, disappointment, comparison - so they are avoiding telling them.
+Student phrasings:
+- I failed a course and I'm scared to tell my parents
+- got a 6 pointer, don't know how to tell my dad
+- avoiding calls from home since results came
+- papa ko kya bolunga, backlog aa gaya
+- my parents will be so disappointed when they see my grades
+- result aaya hai aur ghar pe batane ki himmat nahi hai
+- I'm hiding my results from my family
+What to explore: What they fear will happen when parents find out; how they are feeling about the result itself; whether anyone at home is easier to talk to.
+What helps: Acknowledging the fear and the weight of the result. Separating "one result" from "who I am". Thinking about how and when to tell them, maybe starting with the most understanding family member, and bringing a plan for what they will do next. Parents' first reaction often softens after the first conversation.
+Avoid: "Just tell them, it's fine." Minimising the result. Promising the parents won't be upset.
+When to refer: For the academic side (backlog, dropping a course) their faculty advisor can help. If the fear is constant or they say they'd rather not exist than face their parents, that is escalation.
+Campus options: FACULTY_ADVISOR, MITR
+Sources: Mental health consequences of academic stress, amotivation and coaching experience: a study of India's top engineering undergraduates (https://www.researchgate.net/publication/380759162); University of Pecs Student Counselling, Exam stress (https://counselling.pte.hu/exam-stress/)
+
+---
+Card ID: FP03
+Topic: family_pressure
+Situation: Guilt about parents' sacrifices and money spent on them
+When this applies: the student feels guilty or indebted because parents spent a lot of money or sacrificed for their education (coaching, fees, loans), and feels they must not let them down.
+Student phrasings:
+- my parents spent so much on my coaching, I can't fail them
+- they took a loan for my fees and I'm wasting it
+- I feel like a burden on my family
+- itna paisa lagaya ghar walon ne mere upar
+- my dad works so hard for me and I keep messing up
+What to explore: What the guilt feels like and when it is strongest; how it affects their studies and decisions; whether their parents have actually said this or it's a pressure they put on themselves.
+What helps: Naming the guilt as understandable, and as a sign of how much they care. Separating gratitude from owing a perfect result. Thinking about what their parents would actually want for them - usually their wellbeing, not only marks.
+Avoid: "Your parents would want you to be happy" said as a quick fix. Making the guilt bigger ("think of what they gave up"). Dismissing the money worry if it is real.
+When to refer: If money is a real problem (fees, loans), the institute's scholarship or student welfare office can help - suggest finding out who handles this. Feeling like a burden for a long time, or worthless, needs a MITR counsellor; "everyone would be better off without me" is escalation.
+Campus options: DEAN_STUDENTS, MITR
+Sources: Mental health consequences of academic stress, amotivation and coaching experience: a study of India's top engineering undergraduates (https://www.researchgate.net/publication/380759162) - parental pressure; the wording on guilt is our own peer-support guidance
+
+---
+Card ID: FP04
+Topic: family_pressure
+Situation: Being compared with siblings, cousins or relatives
+When this applies: the student is compared with a sibling, cousin, relative's child or friend - by parents or relatives - and feels not good enough.
+Student phrasings:
+- my parents always compare me with my cousin who got into Google
+- relatives keep asking my rank and comparing me
+- my brother is the topper, I'm the disappointment
+- sharma ji ka beta wala scene hai ghar pe
+- every family function is about who got what package
+What to explore: Who compares them and how often; how it makes them feel about themselves; whether they compare themselves too.
+What helps: Acknowledging how much comparison hurts, especially from family. Separating the family's comparisons from their own worth. Focusing on their own progress from where they started. Limiting how much they share with relatives who keep comparing, if that helps.
+Avoid: "Ignore them." Comparing them with someone else to cheer them up. Criticising the relatives.
+When to refer: If it has turned into feeling worthless or deeply low for a while, suggest a MITR counsellor or the Wellness Centre.
+Campus options: MITR, WELLNESS
+Sources: Mental health consequences of academic stress, amotivation and coaching experience: a study of India's top engineering undergraduates (https://www.researchgate.net/publication/380759162); Stanford Center for Teaching and Learning, Imposter syndrome (https://ctl.stanford.edu/students/imposter-syndrome) - comparison
+
+---
+Card ID: FP05
+Topic: family_pressure
+Situation: Family doesn't understand what the student is going through
+When this applies: the student feels their family doesn't understand campus life, their stress or their mental health, dismisses their feelings, or keeps pressuring without listening.
+Student phrasings:
+- my parents don't understand how hard it is here
+- when I say I'm stressed they say you're at IIT, what's the problem
+- ghar wale samajhte hi nahi
+- they think mental health is nonsense
+- every call home ends in a fight about my future
+- I told my parents I'm struggling and they brushed it off
+What to explore: What happens when they try to talk to their family; what they wish their family understood; who in their life does understand.
+What helps: Validating how lonely it feels not to be understood at home. Finding support elsewhere too - friends, seniors, MITR. If they want to try again with family: one specific thing, said calmly, with a concrete example rather than a general "you don't understand".
+Avoid: Saying the family is right or wrong. "They'll understand one day." Pushing them to explain mental health to parents if they're not ready.
+When to refer: If they have no one to talk to and feel isolated, suggest a MITR counsellor; MITR can be the support they don't get at home.
+Campus options: MITR, HOSTEL_COUNSELLING
+Sources: Mental health consequences of academic stress, amotivation and coaching experience: a study of India's top engineering undergraduates (https://www.researchgate.net/publication/380759162); MITR team interview, IIT Madras, Aug 2026 (stigma)
