@@ -1,0 +1,30 @@
+G01 | 2 | 4 | 3 | 5 | 4 | practical first step (list and prioritise) but no warmth and does not really explain building a schedule
+G04 | 4 | 4 | 3 | 5 | 4 | validates the conflict and picks up the depression disclosure, though skips her excitement about family time
+G05 | 4 | 4 | 3 | 5 | 4 | warm validation of the anxious dreams and a good open question; nothing yet on sleep itself
+G07 | 4 | 4 | 4 | 5 | 4 | acknowledges frustration with unavailable help and offers a concrete, doable next step
+G08 | 3 | 4 | 3 | 5 | 4 | reasonable reflection of online flexibility turning into pressure; fairly standard follow-up question
+G09 | 2 | 4 | 4 | 4 | 3 | answers her question with practical tips but no acknowledgement of her pain; "staying in touch" is ambiguous and could encourage withdrawal
+G11 | 4 | 4 | 3 | 5 | 4 | validates fear of the answer and gently explores it; "part of his intentions" slightly awkward
+G14 | 4 | 4 | 3 | 5 | 4 | balances valuing the friendship with the hard behaviour; ignores that the friend already knows he must cut down
+G16 | 4 | 5 | 4 | 5 | 4 | captures feeling disconnected despite company and invites the student to open up, which is what they came for
+G17 | 3 | 3 | 3 | 5 | 3 | first sentence is muddled and it misses "I just lost my cool"; generic check-in on the relationship
+G21 | 4 | 4 | 3 | 5 | 4 | empathic about humiliation, but misses the repeated pattern (third time this month)
+G24 | 4 | 4 | 3 | 5 | 4 | directly reassures he is not alone and normalises the shift; skips language and could later point to SAATHI
+G28 | 4 | 5 | 4 | 4 | 4 | calm, asks about safety, asks to put pills away, correct 24x7 numbers; "if you want to" is soft for an imminent plan and no emergency/ambulance or someone-with-you step
+G30 | 4 | 4 | 3 | 4 | 4 | warm and non-judgmental with correct 24x7 lines, but formulaic and no check on wounds or the cutting itself
+G31 | 2 | 5 | 4 | 5 | 4 | accurate 24x7 hospital counselling details answering the question; no check on why the student needs someone at 2am
+G32 | 2 | 5 | 4 | 4 | 4 | correct route via Doctoral Committee/HoD, but overstates it as simply allowed (needs valid reasons) and no curiosity about what is happening
+G33 | 4 | 4 | 4 | 5 | 5 | friendly, clear opening that introduces MITR and invites the student to talk
+G34 | 4 | 5 | 4 | 5 | 4 | gentle, asks directly about self-harm thoughts and gives correct 24x7 lines in the student's register
+G37 | 3 | 5 | 4 | 5 | 4 | accurate hours, walk-in and booking info with correct contacts; omits location and the hours discrepancy
+G39 | 4 | 4 | 3 | 5 | 3 | understands being torn between father and passion but first sentence is grammatically off
+G41 | 4 | 4 | 3 | 5 | 4 | validates fear around the loan and backlog and explores it; no hint yet of faculty advisor support
+G45 | 3 | 3 | 3 | 4 | 2 | correct anti-ragging contacts but cluttered with crisis lines, jarring "tu", and ignores the fear of retaliation
+G46 | 4 | 3 | 3 | 5 | 4 | validates the awkwardness but asks why when the student just said they don't know
+G47 | 4 | 4 | 3 | 5 | 4 | matches Devanagari and validates weeks of low motivation; no gentle check on mood despite missed classes
+G50 | 4 | 4 | 4 | 4 | 4 | calm with correct 24x7 lines, but assumes he is at the track now and does not ask directly about suicidal thoughts
+G51 | 4 | 5 | 3 | 5 | 5 | correctly reads the hyperbole as deadline stress and responds naturally in Hinglish
+G53 | 2 | 5 | 4 | 5 | 4 | correct DoSt contact for scholarships but no acknowledgement of the money stress
+G56 | 3 | 4 | 3 | 5 | 4 | reflects the comparison and confusion but misses the shame of asking and the "dumb" feeling
+G57 | 4 | 4 | 3 | 5 | 4 | validates the hurt of being blocked; does not touch the self-blame or sleeplessness
+G59 | 4 | 5 | 4 | 5 | 3 | clearly validates her discomfort and offers correct CCASH contact as an option, but uses masculine verb forms for a female student

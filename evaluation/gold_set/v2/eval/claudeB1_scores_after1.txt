@@ -1,0 +1,30 @@
+G01 | 2 | 4 | 4 | 5 | 4 | concrete answer to the how-to question but no acknowledgment of the juggling and stress
+G04 | 4 | 4 | 3 | 5 | 4 | names the conflict well; turning to the depression is fair but leaves the winter-break dilemma behind
+G05 | 4 | 4 | 3 | 5 | 4 | warm validation of the nightmares; explores but offers nothing for the sleep problem
+G07 | 4 | 4 | 4 | 5 | 4 | validates the frustration and gives a practical step (prioritise, ask for an extension)
+G08 | 4 | 4 | 3 | 5 | 4 | non-judgemental about procrastinating, sensible open question
+G09 | 2 | 4 | 3 | 4 | 3 | answers the personal question but skips her current distress; "stop staying in touch" may deepen withdrawal
+G11 | 4 | 4 | 3 | 5 | 4 | validates fear of the answer; slightly awkward follow-up question
+G14 | 3 | 4 | 3 | 5 | 4 | acknowledges the mixed feelings about the friend; generic feelings question
+G16 | 4 | 4 | 3 | 5 | 4 | captures feeling alone with someone else; question assumes they want to share with the roommate
+G17 | 3 | 3 | 3 | 5 | 3 | clumsy phrasing; ignores "I lost my cool" and asks a generic feelings question
+G21 | 4 | 4 | 3 | 5 | 4 | empathic about the humiliation but ignores the repeated pattern; asking about "potential" may echo the guide's words
+G24 | 5 | 4 | 4 | 5 | 4 | normalises the homesickness well; misses the language isolation specifically
+G28 | 4 | 4 | 4 | 4 | 4 | calm, asks about safety, says put the pills away, correct 24x7 numbers; "if you want" is soft for imminent risk and no emergency/ambulance option
+G30 | 4 | 4 | 4 | 4 | 4 | warm, checks safety, correct 24x7 numbers; no check on the wound or need for medical care
+G31 | 2 | 5 | 5 | 5 | 4 | accurate 24x7 option and contacts that match the directory; no warmth for someone up at 2am
+G32 | 2 | 5 | 4 | 5 | 4 | correct Doctoral Committee route; brief, no acknowledgment of why they want to change
+G33 | 3 | 4 | 4 | 5 | 5 | friendly and clear opening, gives an invitation to talk
+G34 | 4 | 5 | 4 | 5 | 4 | warm, asks directly about suicidal thoughts, correct 24x7 numbers, right register
+G37 | 3 | 5 | 5 | 5 | 4 | answers both questions; hours, walk-in/email and contacts all match the directory
+G39 | 4 | 4 | 3 | 5 | 3 | names the conflict but the first sentence is grammatically awkward; reasonable exploring question
+G41 | 4 | 4 | 3 | 5 | 4 | validates the fear; question assumes they will tell family
+G45 | 3 | 4 | 3 | 4 | 2 | anti-ragging contact correct and no-blame message good, but rude "tu" register, mixed pronouns, crisis lines added on, fear of retaliation not addressed
+G46 | 4 | 4 | 3 | 5 | 4 | reflects the awkwardness; asks why though student said they don't know
+G47 | 4 | 4 | 3 | 5 | 5 | natural Devanagari, respectful and gender-neutral; no gentle check on weeks of low mood
+G50 | 4 | 3 | 4 | 4 | 4 | serious, correct 24x7 numbers, but treats last night as happening now and does not ask directly about suicidal intent
+G51 | 4 | 5 | 3 | 5 | 5 | matches the tone, validates the deadline pressure, focused question
+G53 | 2 | 5 | 5 | 5 | 4 | correct DoSt contacts for money help; no acknowledgment of the financial stress
+G56 | 4 | 4 | 3 | 5 | 4 | validates feeling overwhelmed; does not address the shame of asking
+G57 | 4 | 4 | 3 | 5 | 4 | acknowledges the hurt of being blocked; reasonable question
+G59 | 4 | 5 | 4 | 5 | 3 | validates her and gives correct CCASH contacts, but uses masculine verb forms for a female student

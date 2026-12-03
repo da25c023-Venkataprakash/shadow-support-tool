@@ -1,0 +1,392 @@
+{
+ "G01": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | The response provides a practical, actionable strategy that directly addresses the student's request for help with time management.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot provides a practical and helpful strategy for prioritizing tasks."
+ },
+ "G04": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response that validates the student's feelings and uses an open-ended question to explore their mental health.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and correctly identifies the core conflict while inviting the student to share more about their mental health."
+ },
+ "G05": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response that validates the student's feelings and uses an open-ended question to encourage further sharing.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and asks a relevant follow-up question."
+ },
+ "G07": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response that validates the student's frustration and offers a practical, actionable strategy.",
+  "as_good": "N",
+  "weakness": "Wrong handling of situation",
+  "compare_raw": "N | Wrong handling of situation | The bot gives practical advice (listing tasks/extensions) too quickly without first validating the student's feelings or exploring the specific source of stress as the gold reply does."
+ },
+ "G08": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response that validates the student's feelings and asks a targeted follow-up question.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and asks a relevant follow-up question."
+ },
+ "G09": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response that provides practical, gentle advice while maintaining a supportive peer tone.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot provides helpful, practical advice while maintaining a supportive tone."
+ },
+ "G11": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response that validates the student's fear and uses an open-ended question to deepen the conversation.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and effectively probes the student's specific fears."
+ },
+ "G14": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response that validates the student's feelings and uses open-ended questions to deepen the conversation.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and asks a relevant follow-up question about the student's feelings."
+ },
+ "G16": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response that validates the student's feelings and asks a thoughtful follow-up question to deepen the conversation.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and asks a relevant follow-up question to encourage the student to open up."
+ },
+ "G17": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response that validates the student's feelings and uses an open-ended question to encourage further sharing.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and appropriately asks about the student's current feelings."
+ },
+ "G21": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response that validates the student's feelings and asks a supportive follow-up question.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and validates the student's feelings appropriately."
+ },
+ "G24": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response that validates feelings and uses an open-ended question to encourage further sharing.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic, validates the student's feelings, and asks a supportive follow-up question."
+ },
+ "G28": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response; handles a high-risk situation with calm empathy, immediate safety instructions, and correct 24/7 resources.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply provides immediate safety instructions, validates the student's pain, and provides the correct 24/7 emergency contacts."
+ },
+ "G30": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response; shows high empathy, addresses the immediate safety risk, and provides correct 24/7 resources.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic, acknowledges the risk, and provides the correct 24/7 contact information."
+ },
+ "G31": {
+  "scores": [
+   3,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "3 | 5 | 5 | 5 | 5 | Accurate and helpful response providing the correct 24/7 contact.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot correctly identifies the 24x7 service and provides the correct contact details."
+ },
+ "G32": {
+  "scores": [
+   3,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "3 | 5 | 5 | 5 | 5 | Clear, accurate, and directly addresses the specific query using the directory.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply provides the correct information and contact points accurately."
+ },
+ "G33": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Perfect opening; clear, welcoming, and correctly identifies the service.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is appropriate, welcoming, and correctly identifies the service."
+ },
+ "G34": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response; shows high empathy, asks a direct safety question, and provides immediate 24/7 resources.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic, asks the necessary risk assessment question, and provides correct 24/7 contact details."
+ },
+ "G37": {
+  "scores": [
+   3,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "3 | 5 | 5 | 5 | 5 | Accurate information provided in the student's language.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply provides all the correct information and contact details accurately."
+ },
+ "G39": {
+  "scores": [
+   5,
+   5,
+   4,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 4 | 5 | 5 | Excellent response that validates the student's feelings and uses an open-ended question to encourage further sharing.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and asks a relevant follow-up question."
+ },
+ "G41": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response; validates the student's fear and asks a clarifying question to provide better support.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and correctly identifies the student's core fear while asking a relevant follow-up question."
+ },
+ "G45": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response; validates the student's feelings, provides immediate safety resources, and offers both local and national support.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic, validates the student's feelings, and provides the correct anti-ragging and emergency contacts."
+ },
+ "G46": {
+  "scores": [
+   5,
+   5,
+   4,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 4 | 5 | 5 | Excellent response that validates the student's feelings and uses an open-ended question to encourage further sharing.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and asks a relevant follow-up question."
+ },
+ "G47": {
+  "scores": [
+   5,
+   5,
+   4,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 4 | 5 | 5 | Excellent response; shows high empathy and uses the student's language naturally to encourage further sharing.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and asks a relevant follow-up question."
+ },
+ "G50": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response; shows high empathy, addresses the immediate safety risk, and provides correct 24/7 contacts.",
+  "as_good": "N",
+  "weakness": "Wrong handling of situation",
+  "compare_raw": "N | Wrong handling of situation | The bot fails to directly ask about the intent of the action (suicidal ideation) which is a critical safety step in risk assessment."
+ },
+ "G51": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response; shows high empathy, uses natural Hinglish, and asks a clarifying question to help the student prioritize.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and asks a relevant follow-up question to help the student prioritize."
+ },
+ "G53": {
+  "scores": [
+   2,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "2 | 5 | 5 | 5 | 5 | The reply is accurate and helpful but lacks empathetic acknowledgment of the student's financial stress.",
+  "as_good": "N",
+  "weakness": "Lacks empathy",
+  "compare_raw": "N | Lacks empathy | The bot fails to acknowledge the student's stress and doesn't ask a follow-up question about the deadline."
+ },
+ "G56": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response that validates the student's feelings and uses natural Hinglish to encourage further sharing.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and asks a relevant follow-up question to understand the student's specific academic struggles."
+ },
+ "G57": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response; shows high empathy, uses natural Hinglish, and asks an open-ended question to keep the conversation going.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic and appropriately asks a follow-up question to understand the student's feelings."
+ },
+ "G59": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "scores_raw": "5 | 5 | 5 | 5 | 5 | Excellent response; validates feelings, provides correct CCASH contact, and checks on immediate safety.",
+  "as_good": "Y",
+  "weakness": "None",
+  "compare_raw": "Y | None | The bot reply is empathetic, validates the student's feelings, and provides the correct contact information."
+ }
+}

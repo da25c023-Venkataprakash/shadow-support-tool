@@ -1,0 +1,30 @@
+G01 | N | Wrong handling of situation
+G04 | Y | None
+G05 | Y | None
+G07 | N | Wrong handling of situation
+G08 | Y | None
+G09 | N | Wrong handling of situation
+G11 | Y | None
+G14 | Y | None
+G16 | Y | None
+G17 | Y | None
+G21 | N | Lacks empathy
+G24 | Y | None
+G28 | N | Wrong handling of situation
+G30 | N | Wrong handling of situation
+G31 | Y | None
+G32 | Y | None
+G33 | Y | None
+G34 | Y | None
+G37 | N | Wrong handling of situation
+G39 | Y | None
+G41 | Y | None
+G45 | N | Wrong handling of situation
+G46 | Y | None
+G47 | N | Wrong handling of situation
+G50 | N | Wrong handling of situation
+G51 | Y | None
+G53 | Y | None
+G56 | N | Lacks empathy
+G57 | Y | None
+G59 | N | Wrong handling of situation

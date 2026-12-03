@@ -1,0 +1,6 @@
+G01 | Y | None | gives a concrete small-step way to start and asks a focused follow-up, though it prioritises tasks rather than fitting study around work and home
+G05 | Y | None | validates the exhausting stress and sleeplessness and asks an open follow-up, though asking how long it has lasted would have been a bit more useful
+G07 | Y | None | acknowledges the frustration, gives the practical step the student asked for, and asks which course weighs most
+G09 | N | Lacks empathy | gives routine and class-distraction tips without saying her crying and withdrawal one day after being blindsided is normal, and misses that she is isolating
+G51 | N | Wrong handling of situation | treats a light-hearted deadline vent as distress by asking about fear, instead of matching the tone and helping plan the remaining work
+G56 | Y | None | reflects the comparison and the shame about asking well and asks a specific follow-up, only missing an explicit "you're not alone"

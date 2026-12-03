@@ -1,0 +1,4 @@
+G31 | Y | None | confirms Wellness Centre is closed and gives the correct 24x7 Institute Hospital line; leaving out YourDOST is minor, though the follow-up assumes distress the student has not stated
+G32 | Y | None | correct Doctoral Committee and HoD route with a gentle follow-up; the opening assumes stress but stays supportive
+G37 | Y | None | answers both hours and appointment questions with correct contacts and walk-in option; misses the hours caveat but this is minor
+G53 | Y | None | acknowledges the stress and gives the correct DoSt contacts; the follow-up about the cause is a little more probing than asking about the deadline but still fine

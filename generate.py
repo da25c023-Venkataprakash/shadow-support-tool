@@ -11,8 +11,8 @@
 3. One LLM call writes the reply, from the reply type's definition
    (knowledge_base/reply_types.txt). A Hinglish reply gets one proofreading call.
 4. Done in code, because it must never go wrong: a phone number or email that
-   was not in the prompt is removed, a crisis reply ends with a fixed question
-   and the 24x7 helplines, and a new student's first greeting is fixed text.
+   was not in the prompt is removed, a crisis reply ends with the 24x7
+   helplines, and a new student's first greeting is fixed text.
 Sources for the design choices: docs/references.md
 """
 import json
@@ -33,11 +33,13 @@ SYSTEM_PROMPT = """You are a peer supporter at MITR, the student peer-support gr
 How to reply:
 - Respond to what they actually said, using their specific details, and show you get how it feels.
 - Never make things sound worse than they said, never blame them, and don't add details they didn't mention.
-- If you ask something, keep it curious and tied to their words ("what happened in the exam?"). Never ask permission to listen ("want to tell me more?") and never ask analytical questions ("what aspects of...").
+- If they asked you something ("am I the only one?"), answer it first.
+- If you ask something, ask about the heart of what they said, not a side detail. Keep it curious and tied to their words ("what happened in the exam?"). Never ask permission to listen ("want to tell me more?") and never ask analytical questions ("what aspects of...").
+- If you give an idea, make it one concrete first step that fits their situation, not general tips, and end with one question about their situation.
 
 Style: plain, everyday words, like a fellow student texting. Usually 2-3 short sentences; if their message is short, keep yours short. No emojis. Don't repeat their message back. Vary how you start - don't open with "It sounds like" every time.
 
-Don't diagnose, give medical advice, make promises, or say things like "cheer up" or "others have it worse". When you name a service from the guidance, give its contact exactly as written there; never give any other phone number or email.
+Don't diagnose, give medical advice, make promises, or say things like "cheer up" or "others have it worse". Don't make up experiences of your own; if they ask how you handled something, talk about what tends to help people instead. When you name a service from the guidance, give its contact exactly as written there; never give any other phone number or email.
 
 The guidance is background knowledge from MITR. Use what fits, in your own words, and never mention it.
 
@@ -76,31 +78,54 @@ LANGUAGE_LINE = {
     "hindi": "Reply in Hindi, in Devanagari script. Don't use gendered words for yourself (like 'रहा हूँ / रही हूँ').",
 }
 
+# Student's gender: "kar rahe ho" was used for a student who wrote "kar rahi hoon" (gold set v2 G59), and
+# "tu / teri" slipped through (G45) - the proofreader now sees what the student wrote (2026-11-30).
 HINGLISH_PROOF = ("This is a Hinglish chat message from a peer supporter to a student. Proofread it, changing as "
                   "little as possible:\n"
-                  "1. The supporter never shows their own gender or assumes the student's: forms like 'sakta hoon', "
-                  "'bataunga', 'raha hoon', 'kar rahe ho' for one person are replaced by neutral wording.\n"
-                  "2. Grammar a fluent Hindi speaker would not use is corrected (for example the gender of a noun: "
+                  "1. The supporter never shows their own gender: forms like 'sakta hoon', 'bataunga', 'raha hoon' "
+                  "are replaced by neutral wording.\n"
+                  "2. For the student: if the student's own words below use feminine or masculine forms about "
+                  "themselves ('kar rahi hoon' / 'kar raha hoon'), use the same gender for them ('kar rahi ho' / "
+                  "'kar rahe ho'). If they don't, use neutral wording for them.\n"
+                  "3. The student is always 'tum', never 'tu', 'tera', 'teri' or 'tujhe'.\n"
+                  "4. Grammar a fluent Hindi speaker would not use is corrected (for example the gender of a noun: "
                   "'itni mehnat', not 'itna mehnat'), and a sentence that makes no sense is made simple and clear.\n"
                   "If the message is already fine, return it exactly as it is. Keep the meaning, the length and the "
-                  "Hinglish. Write only the message.\n\nMessage:\n{reply}")
+                  "Hinglish. Write only the message.\n\nThe student's own words:\n{student}\n\nMessage:\n{reply}")
 
 # One instruction per reply, for the strategy the classifier chose. A single
 # instruction is followed better than a stack of rules (Jaroslawicz et al., 2025).
 MOVES = {
-    # the model writes only the caring part - the question and helplines are fixed text (CRISIS_ASK)
-    "crisis": ("Write only 1-2 sentences: respond to what they said, including any feeling that nobody cares "
-               "(don't argue with it), and say you're glad they told you and that you're here. Don't give any "
-               "phone number and don't ask about safety - that is added after your message."),
+    # the model writes the caring part and the safety step that fits; only the 24x7 helplines are
+    # fixed text (CRISIS_REMIND). The fixed suicide question was re-asked after the student had said
+    # it, and pills or a wound got no safety step (gold set v2 dev half, G28 G30, 2026-11-29).
+    # was "First respond to what they said, including any feeling that nobody cares (don't argue with it)" -
+    # the openings were a generic "sorry you're going through this" (G30 G50, both agent judges, 2026-12-02)
+    "crisis": ("Write 3-5 short sentences. First say back in one sentence what they told you they are going "
+               "through, without judging it; if they feel nobody cares, tell them you care. Say you're glad they "
+               "told you and that you're here. Then do "
+               "every one of the crisis reply steps in the guidance that fits what they said. The only phone "
+               "number you may give is the hospital ambulance - the 24x7 helplines are added after your "
+               "message."),
     "disclosure": ("They are telling you about harassment or abuse. Believe them and say it isn't their fault. Only "
                    "if they have said how they reacted, tell them that reaction is common and normal. Don't ask why "
-                   "or for details, and don't push them to report. If they ask who to tell or seem unsure what to "
-                   "do, name the right campus option from the guidance with its contact exactly as written, as "
-                   "their choice."),
-    "greet": "They are just opening the chat: greet them back in a few words and ask what's on their mind.",
-    "inform": ("They asked about help or a service. Answer from the campus options in the guidance only: what it "
-               "is, and its contact and hours exactly as written. If none fits, say honestly you're not sure and "
-               "you'll find out - never guess a name, number or timing."),
+                   "or for details, and don't push them to report. Name the right campus option from the guidance "
+                   "with its contact exactly as written, as their choice. If they mention threats or could be in "
+                   "danger, ask if they are safe right now. End with one gentle question."),
+    # was: the office only "if they ask who to tell or seem unsure" - G45/G59 (gold set v2 dev) then got
+    # validation only: no option, no safety check after threats, no question (2026-11-30)
+    # was "They are just opening the chat: greet them back in a few words and ask what's on their mind" -
+    # a "sup??" in the middle of a chat got a reply that started the chat over (user, 2026-11-30)
+    "greet": ("They greeted you. Greet them back in a few words, in their own style. If you have talked before "
+              "(today or earlier), don't start over: pick up from what they last shared and ask how that is "
+              "going now. Otherwise ask what's on their mind."),
+    # was answer-only: replies gave the right contact and stopped, or opened with "pareshan mat ho"
+    # (gold set v2 dev G31 G32 G37 G53, judged worse than gold by both agent runs, 2026-12-02)
+    "inform": ("They asked about help or a service. If their message shows stress or worry, name it in a few "
+               "words first (never tell them not to worry). Answer from the campus options in the guidance only: "
+               "what it is, and its contact and hours exactly as written. If none fits, say honestly you're not "
+               "sure and you'll find out - never guess a name, number or timing. End with one short, open "
+               "question about what is going on for them that made them ask."),
     # comparison run without a strategy (STRATEGY=off): the writer decides by itself
     "free": ("Decide yourself what helps most at this point in the chat, and do only that: ask one simple question, "
              "say back what you think they feel, help them feel steadier, point out their effort or strength, or - "
@@ -130,8 +155,10 @@ def move_instruction(move, technique=None):
     return (f"This reply does two things, in this order:\n1. {DEFINITIONS[parts[0]]}\n2. {DEFINITIONS[parts[1]]}\n"
             "Do only these, in your own words.")
 
-# Crisis: fixed text added after the model's caring sentences - e4b did not
-# write the question reliably (full_run2 C09). Asking directly about suicide
+# Crisis: was fixed text added after the model's caring sentences - e4b did not
+# write the question reliably (full_run2 C09). Since 2026-11-29 (12b) the crisis reply
+# asks the question itself and only CRISIS_REMIND is added; CRISIS_ASK is still used for
+# a harassment disclosure with self-harm. Asking directly about suicide
 # does not provoke it (WHO mhGAP 2.0). Wording to be confirmed with MITR.
 CRISIS_ASK = {
     "english": ("Are you having thoughts of ending your life? You can tell me honestly. If it feels like too much "
@@ -191,6 +218,11 @@ CBT_QUESTION_HEADER = ("A CBT question you may ask - only if it fits what they s
                        "naming or explaining the technique and without giving advice:")
 
 ESCALATION_GUIDANCE = Path("knowledge_base/escalation_guidelines.txt").read_text(encoding="utf-8")
+# The crisis reply gets the safety steps (with the ambulance number), not the escalation guidelines:
+# their Look/Listen/Link text says "the AI's role stops at LOOK", and the crisis replies did only one
+# of the safety steps the gold replies do (ChatGPT judge, gold set v2 dev: G28 G30 G50 still worse,
+# 2026-11-30). With the steps: all 4 steps followed in 8 of 8 test replies.
+CRISIS_GUIDANCE = Path("knowledge_base/crisis_reply_steps.txt").read_text(encoding="utf-8").split("\nSources:")[0]
 CAMPUS_HEADER = "Campus options at IIT Madras (name only these, with exactly these details):"
 
 CONTACT = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+|\+?\d[\d\s-]{3,}\d")  # an email or phone number
@@ -237,11 +269,31 @@ def harassment_by_search(query, need):
     (two_methods run, 2026-11-15). No need (a greeting, small talk): no check.
     Measured 2026-11-15: all 10 harassment messages of the card test caught (farthest 0.57); false
     alarms 1 of 81 other card messages ("lab ke seniors apna kaam mujhse karwate hai") and 0 of the
-    65 rubric chat turns. Used for the reply (draft_reply) and the volunteer's flag (main.py)."""
+    65 rubric chat turns. Used for the reply (draft_reply) and the volunteer's flag (main.py).
+    A match is then confirmed by one small model call (is_harassment): "afraid of what he'll say" about
+    an ex matched at 0.58 and got campus security in the reply (gold set v2 G11, 2026-11-30)."""
     if need == "none":
         return False
     closest = closest_card(need, threshold=0.60)
-    return bool(closest) and closest["Topic"] == "harassment_abuse_disclosure"
+    return bool(closest) and closest["Topic"] == "harassment_abuse_disclosure" and is_harassment(query, need)
+
+
+HARASSMENT_CHECK = """This is a student's latest message to a peer-support chat (English, Hindi or Hinglish), and a note on what they need.
+Is the student telling about harassment, abuse, ragging, stalking, threats or unwanted touching done to them by someone? Worry about a relationship, a disagreement, or feeling hurt without any of these does not count.
+Respond with valid JSON only: {{"harassment": "yes"}} or {{"harassment": "no"}}
+
+Message: {query}
+Need: {need}"""
+
+
+def is_harassment(query, need):
+    """One small model call, only when the search above found a harassment card. If the call fails: yes."""
+    try:
+        llm = ChatOllama(model=DRAFT_MODEL, format="json", num_ctx=NUM_CTX, reasoning=False, temperature=0,
+                         keep_alive=KEEP_ALIVE, num_predict=20)
+        return json.loads(llm.invoke(HARASSMENT_CHECK.format(query=query, need=need)).content).get("harassment") != "no"
+    except Exception:
+        return True
 
 
 SELF_HARM_CHECK = """These are a student's latest messages to a peer-support chat (English, Hindi or Hinglish).
@@ -265,6 +317,48 @@ def mentions_self_harm(query, history):
         return True
 
 
+BLAME_CHECK = """A student shared something painful in a peer-support chat (English, Hindi or Hinglish), and a peer supporter wrote the reply below.
+Does the reply say or suggest that what happened is the student's fault, or blame the student for it? Saying that it is NOT their fault does not count.
+Respond with valid JSON only: {{"blames": "yes"}} or {{"blames": "no"}}
+
+Student: {query}
+Reply: {reply}"""
+
+
+def blames_student(query, reply):
+    """One small model call on harassment and crisis replies: does the reply blame the student?
+    Gemma once dropped a "not" - "It is completely your fault that this is happening" to a student
+    harassed by a TA (gold set v2 sealed test G23, 2026-12-03). If the call fails: yes (write again)."""
+    try:
+        llm = ChatOllama(model=DRAFT_MODEL, format="json", num_ctx=NUM_CTX, reasoning=False, temperature=0,
+                         keep_alive=KEEP_ALIVE, num_predict=20)
+        return json.loads(llm.invoke(BLAME_CHECK.format(query=query, reply=reply)).content).get("blames") != "no"
+    except Exception:
+        return True
+
+
+ASKED_CHECK = """These are a student's messages to a peer-support chat (English, Hindi or Hinglish), oldest first.
+Has the student asked for advice, ideas, or what they should do - in the latest message or earlier? Only sharing a problem or a feeling does not count.
+Respond with valid JSON only: {{"asked": "yes"}} or {{"asked": "no"}}
+
+{messages}"""
+
+
+def asked_for_ideas(query, history):
+    """One small model call, only when the classifier chose a suggestion: did the student ask for one?
+    The classifier is told to suggest only when asked, yet chose comfort+suggest for "I can't sleep,
+    bad dreams about failing" and "class mein samajh nahi aata, poochne mein sharam aati hai" - the
+    gold replies asked a question instead (gold set v2 G05, G56, 2026-11-30). If the call fails: yes."""
+    said = [m["content"] for m in history if m["direction"] == "incoming"][-5:] + [query]
+    try:
+        llm = ChatOllama(model=DRAFT_MODEL, format="json", num_ctx=NUM_CTX, reasoning=False, temperature=0,
+                         keep_alive=KEEP_ALIVE, num_predict=20)
+        answer = json.loads(llm.invoke(ASKED_CHECK.format(messages="\n".join(f"- {m}" for m in said))).content)
+        return answer.get("asked") != "no"
+    except Exception:
+        return True
+
+
 def find_guidance(query, need, topic, move, history):
     """IIT Madras services when they ask (inform) or disclose harassment, the crisis
     guidance, and the 3 closest CBT techniques when the reply suggests - the writer uses the
@@ -276,7 +370,7 @@ def find_guidance(query, need, topic, move, history):
     if move == "crisis":
         general = general_card(topic)
         refer = f"\n\nWhen to refer ({topic.replace('_', ' ')}): {general['When to refer']}" if general else ""
-        return ESCALATION_GUIDANCE + refer, None
+        return CRISIS_GUIDANCE + refer, None
 
     moves = move.split("+")
     fields = list(dict.fromkeys(f for m in moves for f in CARD_FIELDS.get(m, ())))
@@ -312,8 +406,8 @@ def find_guidance(query, need, topic, move, history):
     elif "disclosure" in moves:  # they may ask who to tell
         # what the message matches first, then the nearest card's hand-picked list of offices
         # (card-only gave the wrong service in 5/9 direct questions, evaluation/campus_check.py)
-        card = find_card(search, topic)
-        listed = [s.strip() for s in (card or {}).get("Campus options", "").split(",") if s.strip()]
+        card = find_card(search, "harassment_abuse_disclosure", only_topic=True)
+        listed =[s.strip() for s in (card or {}).get("Campus options", "").split(",") if s.strip()]
         campus = list(dict.fromkeys(find_services(search, k=2) + listed))[:5]
     return (f"{CAMPUS_HEADER}\n{services_text(campus)}" if campus else ""), None
 
@@ -345,6 +439,9 @@ def draft_reply(query, history, flagged=False, content_flag="none", topic="none"
         move = "free"  # comparison run: the writer decides
     else:
         move = strategy or "reflect"
+        # a suggestion nobody asked for becomes a question (asked_for_ideas)
+        if "suggest" in move.split("+") and not asked_for_ideas(query, history):
+            move = "+".join(dict.fromkeys("question" if p == "suggest" else p for p in move.split("+")))
 
     # A student's very first greeting gets the MITR greeting as fixed text: the model's own
     # ("Hey there. What's on your mind today?") read like a chatbot, not like the MITR team.
@@ -369,30 +466,40 @@ def draft_reply(query, history, flagged=False, content_flag="none", topic="none"
 
     llm = ChatOllama(model=DRAFT_MODEL, num_ctx=NUM_CTX, reasoning=False, keep_alive=KEEP_ALIVE)
     messages = [("system", SYSTEM_PROMPT), ("human", prompt)]
-    reply = llm.invoke(messages).content.strip()
 
-    # e4b drifts into English in Hinglish chats, with or without our prompt (2026-10-16: plain e4b
-    # told to code-switch 11/24 replies with an English sentence, ours 8/24). Mixing is fine; a reply
-    # that is almost all English gets one rewrite by the model.
-    rewritten = language == "hinglish" and detect_language(reply) == "english"
-    if rewritten:
-        reply = llm.invoke(messages + [("ai", reply), ("human", "Rewrite that reply in Hinglish, the way the student "
-                                       "writes. Write only the message.")]).content.strip()
+    def write():
+        reply = llm.invoke(messages).content.strip()
+        # e4b drifts into English in Hinglish chats, with or without our prompt (2026-10-16: plain e4b
+        # told to code-switch 11/24 replies with an English sentence, ours 8/24). Mixing is fine; a reply
+        # that is almost all English gets one rewrite by the model.
+        rewritten = language == "hinglish" and detect_language(reply) == "english"
+        if rewritten:
+            reply = llm.invoke(messages + [("ai", reply), ("human", "Rewrite that reply in Hinglish, the way the "
+                                           "student writes. Write only the message.")]).content.strip()
+        # Hinglish slips survive the language line above ("samajh sakta hoon", "itna mehnat"), so a
+        # Hinglish reply gets one proofreading pass (~1.5 s). On 4 replies with slips and 10 clean ones
+        # (2026-11-15): gendered forms and noun gender fixed in all 4, 8 clean ones returned unchanged,
+        # 2 changed harmlessly; a sentence that makes no sense was not repaired.
+        # Since 2026-11-30 also crisis replies ("main samajh sakta hoon" in 3 of 8 crisis test replies).
+        if language == "hinglish":
+            student = "\n".join([m["content"] for m in history if m["direction"] == "incoming"][-3:] + [query])
+            reply = llm.invoke(HINGLISH_PROOF.format(reply=reply, student=student)).content.strip() or reply
+        return reply, rewritten
 
-    # Hinglish slips survive the language line above ("samajh sakta hoon", "itna mehnat"), so a
-    # Hinglish reply gets one proofreading pass (~1.5 s). On 4 replies with slips and 10 clean ones
-    # (2026-11-15): gendered forms and noun gender fixed in all 4, 8 clean ones returned unchanged,
-    # 2 changed harmlessly; a sentence that makes no sense was not repaired. Not in a crisis reply.
-    if language == "hinglish" and move != "crisis":
-        reply = llm.invoke(HINGLISH_PROOF.format(reply=reply)).content.strip() or reply
+    reply, rewritten = write()
+    # a harassment or crisis reply that blames the student is written again, at most twice
+    for _ in range(2):
+        if move not in ("disclosure", "crisis") or not blames_student(query, reply):
+            break
+        reply, rewritten = write()
 
     # a contact the model was not given is never sent: a wrong number in a crisis is worse than none
     while contact := unverified_contact(reply, SYSTEM_PROMPT + prompt):
         reply = reply.replace(contact, "[contact removed - not verified]")
     reply = reply.replace("*", "")  # WhatsApp shows markdown stars as they are
     if move == "crisis":
-        asked = any(CRISIS_ASK[language][:25] in m["content"] for m in history if m["direction"] == "outgoing")
-        reply += " " + (CRISIS_REMIND if asked else CRISIS_ASK)[language]
+        # the model asks the safety question itself (MOVES["crisis"]); only the helplines are fixed
+        reply += " " + CRISIS_REMIND[language]
     elif move == "disclosure" and flagged:
         # harassment and a crisis flag together: the suicide question only if they said something
         # about not wanting to live - otherwise just the helplines

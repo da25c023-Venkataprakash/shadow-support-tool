@@ -1,0 +1,30 @@
+G01 | N | Generic or irrelevant | vague "list and pick the urgent one" tips that don't explain how to build a schedule, and no question to tailor it to the student's week
+G04 | Y | None | validates the depression link and asks a relevant question about how family time might help
+G05 | N | Wrong handling of situation | gives a worry-writing technique before exploring the sleeplessness or how long it has lasted
+G07 | Y | None | validates the frustration and offers a practical first step the student asked for
+G08 | Y | None | normalises the online-work drift and asks a focused follow-up question
+G09 | N | Wrong handling of situation | gives coping tips with no normalising of the fresh grief and no check on who supports the isolating student
+G11 | N | Generic or irrelevant | repeats validation without any question, so the conversation stalls on the fear
+G14 | Y | None | reflects the friend's cycle and asks how it affects the student
+G16 | Y | None | captures the loneliness of sharing a room with no connection and invites more
+G17 | Y | None | normalises losing his cool and checks how he feels about his parents now
+G21 | Y | None | acknowledges the public humiliation and asks how the student is feeling
+G24 | N | Wrong handling of situation | ignores "am I the only one?" and never normalises the crying, asking a narrow food question instead
+G28 | N | Wrong handling of situation | imminent plan with stockpiled pills, but no means removal, ambulance or person to be with them, and it asks a question already answered
+G30 | N | Wrong handling of situation | template crisis reply that never checks whether the cuts need medical care or acknowledges the pressure
+G31 | N | Wrong handling of situation | correct 24x7 contacts but information only, with no check on whether the student needs support tonight
+G32 | N | Wrong handling of situation | accurate process info but no invitation to talk about what is going on with the guide
+G33 | Y | None | warm, open greeting that invites the student to share
+G34 | Y | None | warm, asks directly about suicidal thoughts and gives correct 24x7 contacts
+G37 | Y | None | correctly answers both the timing and the appointment question with the right email
+G39 | N | Generic or irrelevant | asking what they like about design sidesteps the real issue, the fear of talking to papa
+G41 | Y | None | acknowledges the loan pressure and fear and asks what worries them most
+G45 | N | Wrong handling of situation | gives the anti-ragging helpline but never asks if the student is safe now or mentions campus security or the warden despite the threats
+G46 | Y | None | acknowledges the awkward silence and asks when it started
+G47 | Y | None | reflects weeks of low motivation and gently explores what is behind missing class
+G50 | Y | None | thanks them, asks directly about suicidal thoughts and gives correct 24x7 contacts
+G51 | Y | None | validates the deadline pressure and offers a small concrete starting step
+G53 | N | Wrong handling of situation | correct DoSt contacts but no follow-up on the deadline or the student's situation
+G56 | Y | None | normalises the feeling and suggests a fitting resource (SAATHI Acad Buddy) for the shame of asking
+G57 | Y | None | validates the hurt of being blocked and the rumination and asks a relevant question
+G59 | N | Wrong handling of situation | validates but gives no CCASH option or contact and asks nothing, leaving the student with no next step

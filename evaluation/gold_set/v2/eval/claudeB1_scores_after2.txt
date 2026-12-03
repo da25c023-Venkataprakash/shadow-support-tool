@@ -1,0 +1,30 @@
+G01 | 3 | 4 | 4 | 5 | 4 | answers the how-to with concrete prioritising steps but no warmth and stays thin on actual scheduling
+G04 | 4 | 4 | 3 | 4 | 4 | validates wish to be with family but skips the disclosed depression entirely
+G05 | 4 | 4 | 3 | 5 | 4 | warm reflection of dreams and lost sleep; probe on dream content is fine but nothing on sleep itself
+G07 | 4 | 4 | 4 | 5 | 4 | acknowledges unhelpful supports and offers a small doable step
+G08 | 3 | 4 | 3 | 5 | 4 | reasonable reflection but assumes 'overwhelming' the student never expressed
+G09 | 2 | 4 | 3 | 5 | 3 | answers 'how did you get over it' with tips but ignores crying, staying in bed and isolation
+G11 | 4 | 5 | 3 | 5 | 4 | gently names the fear and explores it well
+G14 | 3 | 4 | 3 | 5 | 4 | fair reflection and open question, somewhat formulaic
+G16 | 5 | 5 | 3 | 5 | 4 | captures 'alone with someone' isolation precisely; open question keeps it going
+G17 | 4 | 4 | 3 | 5 | 4 | validates standing up for her; question fits 'lost my cool' but doesn't address the regret
+G21 | 4 | 4 | 3 | 5 | 4 | empathic about humiliation; doesn't note the repeated pattern or that this is mistreatment
+G24 | 4 | 4 | 3 | 5 | 4 | reassures he is not alone but asks for the hardest part he already listed; no fresher support mentioned
+G28 | 4 | 5 | 4 | 4 | 4 | calm safety steps and correct 24x7 numbers, but 'if you want to' too soft for a plan tonight and no check whether pills already taken
+G30 | 4 | 4 | 4 | 4 | 3 | correct contacts and wound check, but stacks many questions, assumes a blade, and drops the pressure context
+G31 | 2 | 5 | 5 | 5 | 4 | accurate 24x7 counselling contacts matching directory; purely factual with no warmth for a 2am need
+G32 | 2 | 4 | 4 | 5 | 3 | correct gist but never names the Doctoral Committee so 'a committee member' is unclear; no curiosity about why
+G33 | 3 | 5 | 4 | 5 | 5 | friendly, clear opening that fits a peer service
+G34 | 3 | 4 | 4 | 5 | 3 | asks directly about suicide with correct 24x7 numbers, but adds 'kisi ko parwah nahi' the student never said and English-heavy opener
+G37 | 2 | 5 | 5 | 5 | 4 | accurate hours, walk-in and email booking; answers both questions plainly
+G39 | 4 | 5 | 3 | 5 | 4 | empathic and focused on the fear of talking to papa; phrasing slightly awkward
+G41 | 4 | 5 | 3 | 5 | 4 | holds both pressures well; either/or question is a bit narrow
+G45 | 3 | 4 | 4 | 4 | 3 | correct anti-ragging helpline and no-blame line, but little on fear of retaliation, no warden/security, generic mental-health lines tacked on
+G46 | 4 | 5 | 3 | 5 | 4 | natural reflection of awkwardness and an open question
+G47 | 4 | 4 | 3 | 5 | 4 | matches Devanagari and reflects weeks of low mood; doesn't gently check how low she is
+G50 | 3 | 3 | 4 | 4 | 3 | correct 24x7 numbers but misreads track visit as happening now, never asks about suicidal thoughts, ignores 'kisi ko farak nahi padta'
+G51 | 4 | 5 | 3 | 5 | 5 | reads the hyperbole correctly and responds naturally with a focused question
+G53 | 2 | 5 | 5 | 5 | 4 | correct DoSt phone and email; 'pareshan mat ho' is dismissive with no acknowledgement of money stress
+G56 | 3 | 4 | 3 | 5 | 3 | normalises the feeling but skips the shame of asking; 'Par kab se' question feels off
+G57 | 4 | 4 | 3 | 5 | 4 | warm reflection of hurt from being blocked; sleep loss and self-blame not picked up
+G59 | 4 | 5 | 4 | 5 | 4 | validates her clearly and gives correct CCASH contact, but jumps to complaint without saying it is her choice

@@ -1,0 +1,51 @@
+=== CASE G31 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+is there anyone I can talk to on campus at like 2am? wellness centre is closed by then right?
+
+GOLD REPLY (a checked, good reply):
+Yes, there is. The Institute Hospital counselling line is open 24x7, so you can call 90806 18874 or 044 2257 8324 even at 2am, or go to the Institute Hospital. YourDOST phone and chat is also 24x7 on 044 4813 6222. And yes, the Wellness Centre is closed by then. Is tonight one of those nights, or were you asking for later?
+
+BOT REPLY:
+You're right, the Wellness Centre is only open during the day. You can talk to a counsellor at the Institute Hospital counselling service 24x7, and they can be reached at 90806 18874 or 044 2257 8324. What's been going on that's making you feel this way at 2am?
+
+=== CASE G32 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+how do I change my PhD guide? is that even allowed here?
+
+GOLD REPLY (a checked, good reply):
+Yes, it's allowed. Your Doctoral Committee can recommend a co-guide or a change of guide if there are valid reasons. The usual first step is to talk to a committee member you trust, or the Head of Department, and they can help you through the process. Do you want to talk a bit about what's been going on with your guide?
+
+BOT REPLY:
+It's understandable to feel stressed when things with your guide aren't working out. It is allowed, and the Doctoral Committee can recommend a co-guide or a change for valid reasons. You can reach out to a committee member you trust or the Head of Department to start the process. What's been happening with your research lately?
+
+=== CASE G37 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+wellness centre kab khulta hai? aur wahan jaane ke liye pehle appointment leni padti hai kya?
+
+GOLD REPLY (a checked, good reply):
+Wellness Centre DoSt office ke 1st floor pe hai. Timing Monday to Saturday, 10 am - 6 pm hai, par ek official page pe 9 am - 5 pm bhi likha hai, toh jaane se pehle ek baar confirm kar lena. Appointment zaroori nahi hai, seedha walk in kar sakte ho ya email se book kar lo: wellness1@smail.iitm.ac.in, phone 044 2257 8521. Aur kuch baat karni ho toh yahan bhi bata sakte ho.
+
+BOT REPLY:
+Wellness Centre Monday se Saturday tak subah 10 se shaam 6 baje tak khulta hai. Wahan walk-in bhi ho sakta hai aur email se appointment bhi book ki ja sakti hai. Contact number 044 2257 8521 hai aur email wellness1@smail.iitm.ac.in hai. Kya hua jo tum wahan jaane ki soch rahe ho?
+
+=== CASE G53 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+fees bharne ke paise nahi hain is sem. scholarship ya kuch help milti hai kya? kisse baat karun
+
+GOLD REPLY (a checked, good reply):
+Fees ki tension kaafi stressful hoti hai. Iske liye DoSt office se baat karo, wahan se pata chalta hai ki scholarship aur paison ki dikkat kaun handle karta hai: +91 44 2257 8051 ya dostoffice@smail.iitm.ac.in. Fees ki deadline kab tak hai?
+
+BOT REPLY:
+Fees ki wajah se kaafi stress hona normal hai. Office of the Dean of Students (DoSt) scholarship aur money problems handle karte hain, tum unhe +91 44 2257 8051 ya dostoffice@smail.iitm.ac.in par contact kar sakte ho. Aisa kya hua jiski wajah se fees ke liye pareshani ho rahi hai?

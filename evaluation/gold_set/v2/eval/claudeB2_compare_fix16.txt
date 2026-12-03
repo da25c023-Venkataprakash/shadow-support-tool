@@ -1,0 +1,6 @@
+G01 | Y | None | gives a concrete, doable way to start and asks a focused follow-up, though it does not account for work and home commitments as the gold does
+G05 | Y | None | validates the exhaustion and keeps exploring; asks about exam fears rather than the sleep, but still a reasonable next step
+G07 | Y | None | validates the frustration, gives one small step the student had asked for, and asks which course weighs most
+G09 | N | Lacks empathy | jumps to routines and using classes as a distraction without acknowledging the pain or saying that crying a day after being blindsided is normal, and misses asking about support people
+G51 | N | Wrong handling of situation | misreads a casual, half-joking deadline vent as anxiety to explore ("what are you afraid of") instead of matching the tone and helping work out the remaining work before tomorrow
+G56 | Y | None | reflects the comparison and shame about asking well and asks which subjects are hardest; only lacks the "you're not alone" normalising

@@ -1,0 +1,4 @@
+G31 | Y | None | correct 24x7 Institute Hospital numbers and confirms Wellness Centre is closed; open follow-up invites the student to share, though it slightly presumes distress and doesn't ask if it's tonight
+G32 | Y | None | correct Doctoral Committee/HoD route and confirms it's allowed; assumes stress a little and the follow-up asks about research rather than the guide, but still fine
+G37 | Y | None | correct hours, walk-in/email option and contacts; misses the location and timing-confirm caveat but answers what was asked with a gentle follow-up
+G53 | Y | None | acknowledges stress and gives the correct DoSt contacts; follow-up explores the situation rather than the practical deadline, but is still appropriate
