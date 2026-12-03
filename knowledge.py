@@ -71,7 +71,7 @@ def search(folder, query, k, threshold):
 
 
 # --- situation cards ---
-def find_card(query, topic):
+def find_card(query, topic, only_topic=False):
     """Of the 3 closest specific cards that are close enough, the first one of the classifier's
     topic - or the closest, if none is of that topic. No card close enough: the general card of
     the topic (or None).
@@ -79,8 +79,15 @@ def find_card(query, topic):
     classifier's need + the message, 2026-11-15): 69 right. The closest card of any topic: 63.
     Only cards of the topic: 67 - the classifier's topic is wrong for 12 of the 91, and then
     the right card can't be found at all. The message alone, any topic: 53. Most of the 22
-    still wrong are a neighbouring card that also fits (lonely / no friends, low after a breakup)."""
-    close = list(dict.fromkeys(search(CARDS_CHROMA_DIR, query, 30, CARD_THRESHOLD)))[:3]
+    still wrong are a neighbouring card that also fits (lonely / no friends, low after a breakup).
+    only_topic: the closest card of the topic, or its general card - for a harassment disclosure,
+    where the topic is already known (G59 "senior keeps touching my shoulder" got the loneliness
+    card HL05 and so no CCASH, gold set v2, 2026-11-30)."""
+    close = list(dict.fromkeys(search(CARDS_CHROMA_DIR, query, 30, CARD_THRESHOLD)))
+    if only_topic:
+        found = [cid for cid in close if CARDS[cid]["Topic"] == topic]
+        return CARDS[found[0]] if found else general_card(topic)
+    close = close[:3]
     found = [cid for cid in close if CARDS[cid]["Topic"] == topic] or close
     return CARDS[found[0]] if found else general_card(topic)
 

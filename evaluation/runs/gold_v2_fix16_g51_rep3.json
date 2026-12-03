@@ -1,0 +1,13 @@
+[
+ {
+  "id": "G51",
+  "model": "gemma4:12b",
+  "student_message": "ye assignment mujhe maar dalega yaar 😭 kal submission hai aur abhi tak half bhi nahi hua",
+  "move": "comfort+question",
+  "baseline_reply": "Kal submission hai aur abhi tak half bhi nahi hua toh pressure feel hona natural hai. Ek saath sab dekhne ke bajaye, kya koi ek chhota part hai jo agle 15 minutes mein khatam ho sakta hai?",
+  "gemma_reply": "Kal submission hai aur abhi tak kaam khatam nahi hua, toh itna stress hona banta hai. Yeh assignment ka pressure abhi sabse zyada kya cheez pareshan kar raha hai?",
+  "seconds": 17.5,
+  "gpu_temp_before": 59,
+  "gpu_temp_after": 63
+ }
+]

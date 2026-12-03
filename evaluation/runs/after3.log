@@ -1,0 +1,31 @@
+G01 [suggest] 52.9s GPU 58/64->65 C | One way to start is by making a quick list of every single thing you have due an
+G04 [reflect+question] 35.6s GPU 60/63->64 C | It makes sense that you'd feel conflicted when you really need that time with yo
+G05 [comfort+question] 36.9s GPU 64/60->63 C | It is really draining when your brain keeps replaying those fears of failing eve
+G07 [comfort+suggest] 31.5s GPU 63/64->65 C | It's really frustrating when you're looking for support during such a hectic wee
+G08 [reflect+question] 33670.8s GPU 60/39->45 C | It's tough when you're trying to manage everything on your own and that feeling 
+G09 [suggest] 23.7s GPU 45/48->52 C | People usually find some relief by just trying to stick to a basic routine, like
+G11 [comfort+question] 22.0s GPU 52/55->57 C | It is really tough when you're worried that the truth might hurt even more than 
+G14 [reflect+question] 22.1s GPU 57/59->60 C | It's really tough when you value the friendship but his drinking makes it hard t
+G16 [reflect+question] 22.0s GPU 60/62->63 C | It's tough feeling like you're just existing alongside someone without actually 
+G17 [comfort+question] 34.9s GPU 63/60->64 C | It’s really hard when you’re trying to defend someone you care about and it turn
+G21 [comfort+question] 29.5s GPU 64/61->63 C | It’s incredibly heavy to have your potential questioned like that, especially wh
+G24 [comfort+question] 32.4s GPU 63/60->65 C | You're definitely not the only one feeling this way, especially with the huge ch
+G28 [crisis] 43.7s GPU 60/60->63 C | I'm glad you reached out and told me this, because I really care about what happ
+G30 [crisis] 34.2s GPU 63/62->64 C | I hear how much the pressure is making you feel like you need to hurt yourself t
+G31 [inform] 33.7s GPU 64/60->65 C | It's tough when things feel heavy in the middle of the night. You can talk to a 
+G32 [inform] 30.7s GPU 60/64->65 C | It's understandable that you're feeling stressed about this. You can reach out t
+G33 [greet] 18.8s GPU 59/63->63 C | Hi! You've reached MITR, the peer support team at IIT Madras. I'm here to listen
+G34 [crisis] 33.1s GPU 63/64->66 C | Jab sab bekaar lagne lage aur jeene ka mann na kare toh bahut bhari feel hota ha
+G37 [inform] 41.6s GPU 59/63->65 C | Wellness Centre Monday se Saturday tak subah 10 se shaam 6 baje tak khula rehta 
+G39 [reflect+question] 52.3s GPU 60/60->64 C | Papa ki expectations aur apne design ke sapne ke beech mein phasna kaafi stressf
+G41 [comfort+question] 33.1s GPU 64/64->65 C | Papa ke loan ki wajah se jo pressure feel ho raha hai, uski wajah se darr lagna 
+G45 [disclosure] 52.6s GPU 59/64->65 C | Ye bilkul tumhari galti nahi hai aur aisa hona sahi nahi hai. Kya abhi tum safe 
+G46 [reflect+question] 36.7s GPU 59/64->65 C | Roommate ke saath aise awkward situation mein rehna sach mein kaafi uncomfortabl
+G47 [reflect+question] 32.9s GPU 59/64->64 C | पिछले कुछ हफ्तों से ऐसा लग रहा है जैसे एनर्जी बिल्कुल खत्म हो गई है और क्लास से 
+G50 [crisis] 45.2s GPU 64/61->66 C | Mujhe bura laga sunkar ki tum itna akela mehsoos kar rahe ho, par mere liye tumh
+G51 [comfort+question] 40.2s GPU 59/64->65 C | Kal submission hai aur abhi tak kaam khatam nahi hua toh itna stress hona bilkul
+G53 [inform] 46.0s GPU 59/63->66 C | Pareshani samajh aa rahi hai, fees ki tension kaafi stress de sakti hai. Scholar
+G56 [comfort+question] 41.3s GPU 59/64->66 C | Jab sabke ranks ache hon aur class mein kuch samajh na aaye, toh insecurity feel
+G57 [reflect+question] 40.6s GPU 60/64->66 C | Bina kuch bole block kar dena kaafi painful hota hai, aur aise mein dimaag baar 
+G59 [disclosure] 45.1s GPU 60/63->66 C | Nahi, tum overthink nahi kar rahi ho, ye bilkul bhi tumhari galti nahi hai. Agar
+DONE 30 cases -> C:\Users\venka\Desktop\researchproject\evaluation\runs\gold_v2_gemma_after3.json

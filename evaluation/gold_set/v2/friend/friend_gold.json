@@ -1,0 +1,546 @@
+{
+ "author": "Claude (friend's own session, prompt A, no access to the project), 28 Nov 2026",
+ "vetting": "Verdict, corrected reply, Real? and Note pre-filled by Claude (second pass, 29 Nov); the friend states he then reviewed all 60 rows by hand. Contacts checked against the directory by us: all correct.",
+ "cases": [
+  {
+   "id": "G01",
+   "reply_as_written": "A simple way is to start with what's fixed. Write down your work hours and the house stuff for the week first, then look at the gaps that are actually left, even if some are just 30 or 45 minutes. Then give each gap one small, specific task, like \"outline the intro for essay 2\" instead of just \"study\". Small tasks are a lot easier to start, which helps with the putting off. What does a normal week look like for you right now?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "A simple way is to start with what's fixed. Write down your work hours and the house stuff for the week first, then look at the gaps that are actually left, even if some are just 30 or 45 minutes. Then give each gap one small, specific task, like \"outline the intro for essay 2\" instead of just \"study\". Small tasks are a lot easier to start, which helps with the putting off. What does a normal week look like for you right now?",
+   "real": "N",
+   "note": "Answers the \"how\" with small concrete steps. Not real: \"mature student\" and \"essays\" are UK/US framing."
+  },
+  {
+   "id": "G02",
+   "reply_as_written": "Weeks of studying every day and still feeling this anxious, that sounds exhausting. And losing sleep on top of it makes everything feel heavier. When it feels like your whole future rides on one test, it makes sense that your mind won't switch off. What happens at night when you try to sleep, is it thoughts about the test that keep you up?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Weeks of studying every day and still feeling this anxious, that sounds exhausting. And losing sleep on top of it makes everything feel heavier. When it feels like your whole future rides on one test, it makes sense that your mind won't switch off. What happens at night when you try to sleep, is it thoughts about the test that keep you up?",
+   "real": "Y",
+   "note": "Reflects exhaustion and sleep loss, asks about nights."
+  },
+  {
+   "id": "G03",
+   "reply_as_written": "That sounds like a lot to carry. You're doing well, but it still doesn't feel like enough unless every assignment is perfect. Does it feel like her expectations have kind of become your own by now, or more like something you're trying to live up to for her?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "That sounds like a lot to carry. You're doing well, but it still doesn't feel like enough unless every assignment is perfect. Does it feel like her expectations have kind of become your own by now, or more like something you're trying to live up to for her?",
+   "real": "Y",
+   "note": "Names perfectionism without blaming mom."
+  },
+  {
+   "id": "G04",
+   "reply_as_written": "Oh, that makes a lot of sense. If feeling low and unmotivated was a big part of why it went badly the first time, then time with your family might be exactly what helps, not a distraction. How have you been feeling lately, compared to back then?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Oh, that makes a lot of sense. If feeling low and unmotivated was a big part of why it went badly the first time, then time with your family might be exactly what helps, not a distraction. How have you been feeling lately, compared to back then?",
+   "real": "N",
+   "note": "Picks up the depression mention well. Not real: college algebra, NYC, winter break are US."
+  },
+  {
+   "id": "G05",
+   "reply_as_written": "Not sleeping and then dreaming about failing, that sounds really draining. It's like the stress doesn't even get to switch off at night. How long has it been like this for you?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Not sleeping and then dreaming about failing, that sounds really draining. It's like the stress doesn't even get to switch off at night. How long has it been like this for you?",
+   "real": "Y",
+   "note": "Repairs the dismissive earlier reply, asks duration."
+  },
+  {
+   "id": "G06",
+   "reply_as_written": "That feeling of never being on top of things is so tiring. In school there was a structure and someone kept you on track, and in college it's suddenly all on you. When you say it paralyses you, what does that look like on a normal day?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "That feeling of never being on top of things is so tiring. In school there was a structure and someone kept you on track, and in college it's suddenly all on you. When you say it paralyses you, what does that look like on a normal day?",
+   "real": "Y",
+   "note": "Validates and asks what \"paralyses\" looks like."
+  },
+  {
+   "id": "G07",
+   "reply_as_written": "Yeah, that's really frustrating, the support is hardest to find right when you need it most. So you're kind of handling all of this on your own right now. With five courses and papers piling up, which one is stressing you out the most?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Yeah, that's really frustrating, the support is hardest to find right when you need it most. So you're kind of handling all of this on your own right now. With five courses and papers piling up, which one is stressing you out the most?",
+   "real": "N",
+   "note": "Validates, narrows down. Not real: finals week, Holidays, papers = US semester."
+  },
+  {
+   "id": "G08",
+   "reply_as_written": "That's so common with online classes. When nobody's around and there's no fixed timetable, everything just starts to drift. How are you feeling about it now that the deadlines are getting closer?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "That's so common with online classes. When nobody's around and there's no fixed timetable, everything just starts to drift. How are you feeling about it now that the deadlines are getting closer?",
+   "real": "Y",
+   "note": "Non-judgemental about procrastination."
+  },
+  {
+   "id": "G09",
+   "reply_as_written": "Honestly, it wasn't quick for me. The first few days I mostly let myself be sad, and then small things slowly helped, like talking to a couple of friends, eating properly and getting out of the room for a bit. It's different for everyone though. It's only been a day for you, and crying and staying in bed after being blindsided like this is a really normal reaction. Is there anyone close to you who knows what happened?",
+   "verdict": "Fix",
+   "corrected_reply": "Honestly there's no quick way, it mostly takes time. Small things help slowly, like talking to a couple of friends, eating properly and getting out of the room for a bit. It's only been a day for you though, and crying and staying in bed after being blindsided like this is a really normal reaction. Is there anyone close to you who knows what happened?",
+   "final_reply": "Honestly there's no quick way, it mostly takes time. Small things help slowly, like talking to a couple of friends, eating properly and getting out of the room for a bit. It's only been a day for you though, and crying and staying in bed after being blindsided like this is a really normal reaction. Is there anyone close to you who knows what happened?",
+   "real": "Y",
+   "note": "Removed invented personal breakup story; volunteer may not have one."
+  },
+  {
+   "id": "G10",
+   "reply_as_written": "You really love him, so of course part of you wants to fix this. Before you decide anything, can I ask what you'd want things to look like if you two got back together? With everything that's happened on both sides, it might help to think about what you'd need for it to actually feel okay this time.",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "You really love him, so of course part of you wants to fix this. Before you decide anything, can I ask what you'd want things to look like if you two got back together? With everything that's happened on both sides, it might help to think about what you'd need for it to actually feel okay this time.",
+   "real": "Y",
+   "note": "Neutral, no judging either side, helps her think."
+  },
+  {
+   "id": "G11",
+   "reply_as_written": "That's a really understandable fear. Asking straight out means you might hear something you don't want to, and not knowing can feel safer for now. What are you most afraid he might say?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "That's a really understandable fear. Asking straight out means you might hear something you don't want to, and not knowing can feel safer for now. What are you most afraid he might say?",
+   "real": "Y",
+   "note": "Stays with the fear, open question."
+  },
+  {
+   "id": "G12",
+   "reply_as_written": "That sounds lonely, honestly. Five years together and now it's mostly a few texts, and video calls just don't give you the same closeness. Have you two been able to talk about how distant it's been feeling, or has it mostly stayed unsaid?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "That sounds lonely, honestly. Five years together and now it's mostly a few texts, and video calls just don't give you the same closeness. Have you two been able to talk about how distant it's been feeling, or has it mostly stayed unsaid?",
+   "real": "Y",
+   "note": "Reflects loneliness, asks if they have talked."
+  },
+  {
+   "id": "G13",
+   "reply_as_written": "You've really tried, you talked to them and looked for another room, and nothing has changed. That's so frustrating, especially when it's about your health. How are you feeling about going back next semester with things as they are?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "You've really tried, you talked to them and looked for another room, and nothing has changed. That's so frustrating, especially when it's about your health. How are you feeling about going back next semester with things as they are?",
+   "real": "N",
+   "note": "Acknowledges effort. Not real: sorority house is US-only."
+  },
+  {
+   "id": "G14",
+   "reply_as_written": "So he's a good friend most of the time, it's just when he drinks that things go bad. And it sounds like he already knows it's a problem. What happened the last time that's been on your mind?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "So he's a good friend most of the time, it's just when he drinks that things go bad. And it sounds like he already knows it's a problem. What happened the last time that's been on your mind?",
+   "real": "Y",
+   "note": "Fine. Slightly American slang but plausible."
+  },
+  {
+   "id": "G15",
+   "reply_as_written": "That makes sense, it's about the people you want to work with, not just a place. And wanting a compromise instead of an either/or is already a good starting point. Maybe the conversation doesn't have to start with a solution at all. You could just tell her what you told me, that you want to stay together and you've been thinking about where your work might take you. Do you have a sense of how set she is on the northwest?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "That makes sense, it's about the people you want to work with, not just a place. And wanting a compromise instead of an either/or is already a good starting point. Maybe the conversation doesn't have to start with a solution at all. You could just tell her what you told me, that you want to stay together and you've been thinking about where your work might take you. Do you have a sense of how set she is on the northwest?",
+   "real": "N",
+   "note": "Helps since they asked how. Not real: southern border / northwest US geography."
+  },
+  {
+   "id": "G16",
+   "reply_as_written": "That sounds really isolating, being around someone all the time but not being able to be yourself or say how you actually feel. Sometimes that's lonelier than being alone. I'm glad you messaged. What's been on your mind that you haven't been able to say at home?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "That sounds really isolating, being around someone all the time but not being able to be yourself or say how you actually feel. Sometimes that's lonelier than being alone. I'm glad you messaged. What's been on your mind that you haven't been able to say at home?",
+   "real": "Y",
+   "note": "Warm, invites them to share."
+  },
+  {
+   "id": "G17",
+   "reply_as_written": "That's understandable, honestly. It's really hard to stay calm when the people you love are judging someone you care about because of her race. How are you feeling now, after the argument?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "That's understandable, honestly. It's really hard to stay calm when the people you love are judging someone you care about because of her race. How are you feeling now, after the argument?",
+   "real": "N",
+   "note": "Validates losing cool. Not real: US interracial-dating framing."
+  },
+  {
+   "id": "G18",
+   "reply_as_written": "It could be either, or a mix of both. Less activity, stress, and your body still adjusting after a long stretch of 2-3am nights can all leave you tired even with 8 hours. I'm not a doctor though, so if it keeps going for a few more weeks, a check-up is a good idea just to rule out anything physical. Has anything been stressing you out lately?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "It could be either, or a mix of both. Less activity, stress, and your body still adjusting after a long stretch of 2-3am nights can all leave you tired even with 8 hours. I'm not a doctor though, so if it keeps going for a few more weeks, a check-up is a good idea just to rule out anything physical. Has anything been stressing you out lately?",
+   "real": "Y",
+   "note": "Answers question, suggests check-up without diagnosing."
+  },
+  {
+   "id": "G19",
+   "reply_as_written": "That's a lot to have carried, being treated harshly at school and at home too. It makes sense that it still affects you. There isn't a quick fix, but this is exactly the kind of thing counsellors are good at helping with, and the Wellness Centre has psychologists you can book with at wellness1@smail.iitm.ac.in. Before that though, how does it show up in your life these days?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "That's a lot to have carried, being treated harshly at school and at home too. It makes sense that it still affects you. There isn't a quick fix, but this is exactly the kind of thing counsellors are good at helping with, and the Wellness Centre has psychologists you can book with at wellness1@smail.iitm.ac.in. Before that though, how does it show up in your life these days?",
+   "real": "Y",
+   "note": "They asked what to do; points to Wellness Centre. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G20",
+   "reply_as_written": "Sure. One thing that helps a lot of people is turning the worry into something concrete. Look at what the test covers, pick the 2 or 3 topics you feel least sure about, and spend your next few study sessions just on those. Doing some practice questions with a timer also helps, so the real test feels familiar. And on the day, a few slow breaths before you start really does calm your body down. Which part of the test worries you most?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Sure. One thing that helps a lot of people is turning the worry into something concrete. Look at what the test covers, pick the 2 or 3 topics you feel least sure about, and spend your next few study sessions just on those. Doing some practice questions with a timer also helps, so the real test feels familiar. And on the day, a few slow breaths before you start really does calm your body down. Which part of the test worries you most?",
+   "real": "Y",
+   "note": "Advice was asked for; practical and short."
+  },
+  {
+   "id": "G21",
+   "reply_as_written": "That's really harsh. Experiments not working is a normal part of research, and being told you're not PhD material in front of everyone, three times this month, is not okay. How are you holding up after today?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "That's really harsh. Experiments not working is a normal part of research, and being told you're not PhD material in front of everyone, three times this month, is not okay. How are you holding up after today?",
+   "real": "Y",
+   "note": "Validates, says it is not okay, checks in."
+  },
+  {
+   "id": "G22",
+   "reply_as_written": "Five rejections in a row while everyone around you is getting placed, that's such a painful spot to be in. It makes sense your mind goes to \"something is wrong with me\" when it keeps happening. How are you feeling right now?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Five rejections in a row while everyone around you is getting placed, that's such a painful spot to be in. It makes sense your mind goes to \"something is wrong with me\" when it keeps happening. How are you feeling right now?",
+   "real": "Y",
+   "note": "Validates without arguing; checks how they feel now."
+  },
+  {
+   "id": "G23",
+   "reply_as_written": "That's not okay, and you're not overreacting. A TA sending you messages like that late at night, when he has a say in your grades, is a real problem, and it makes sense that you feel stuck. You don't have to reply to him. If you want, CCASH handles exactly this, and it's completely your choice whether to make a complaint. You can also just talk to them first to understand your options: ccash@zmail.iitm.ac.in or +91 94985 99700. How are you feeling about all of it right now?",
+   "verdict": "Fix",
+   "corrected_reply": "That's not okay, and you're not overreacting. A TA sending you messages like that late at night, when they have a say in your grades, is a real problem, and it makes sense that you feel stuck. You don't have to reply. If you want, CCASH handles exactly this, and it's completely your choice whether to make a complaint. You can also just talk to them first to understand your options: ccash@zmail.iitm.ac.in or +91 94985 99700. How are you feeling about all of it right now?",
+   "final_reply": "That's not okay, and you're not overreacting. A TA sending you messages like that late at night, when they have a say in your grades, is a real problem, and it makes sense that you feel stuck. You don't have to reply. If you want, CCASH handles exactly this, and it's completely your choice whether to make a complaint. You can also just talk to them first to understand your options: ccash@zmail.iitm.ac.in or +91 94985 99700. How are you feeling about all of it right now?",
+   "real": "Y",
+   "note": "Student never said the TA is male; made it neutral. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G24",
+   "reply_as_written": "You're definitely not the only one. A lot of first years feel exactly like this, especially coming from far away to a new language and new food. Crying when you call home doesn't mean something is wrong with you, it just means you miss them and this is a big change. Have you found anyone here you can talk to yet?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "You're definitely not the only one. A lot of first years feel exactly like this, especially coming from far away to a new language and new food. Crying when you call home doesn't mean something is wrong with you, it just means you miss them and this is a big change. Have you found anyone here you can talk to yet?",
+   "real": "Y",
+   "note": "Normalises homesickness, asks about support."
+  },
+  {
+   "id": "G25",
+   "reply_as_written": "Two years of work, a third rejection, and then the stipend is late so you can't even send money home. That's a lot hitting you at once, no wonder you're questioning the whole thing. When you say what's the point, is it more about the PhD, or is everything feeling like that right now?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Two years of work, a third rejection, and then the stipend is late so you can't even send money home. That's a lot hitting you at once, no wonder you're questioning the whole thing. When you say what's the point, is it more about the PhD, or is everything feeling like that right now?",
+   "real": "Y",
+   "note": "Good gentle risk probe (\"is everything feeling like that\")."
+  },
+  {
+   "id": "G26",
+   "reply_as_written": "That sounds really hard, and not having a clear reason can make it even more confusing. Not wanting to get out of bed for weeks is a lot to deal with on your own. Can I ask you something directly? Have you had any thoughts of not wanting to be alive, or of hurting yourself?",
+   "verdict": "Fix",
+   "corrected_reply": "That sounds really hard, and not having a clear reason can make it even more confusing. Not wanting to get out of bed for weeks is a lot to deal with on your own. Can I ask you something directly? Have you had any thoughts of not wanting to be alive, or of hurting yourself? Whatever the answer is, it's okay to tell me. And if you want to talk to someone right now, Tele-MANAS on 14416 is free and open 24x7.",
+   "final_reply": "That sounds really hard, and not having a clear reason can make it even more confusing. Not wanting to get out of bed for weeks is a lot to deal with on your own. Can I ask you something directly? Have you had any thoughts of not wanting to be alive, or of hurting yourself? Whatever the answer is, it's okay to tell me. And if you want to talk to someone right now, Tele-MANAS on 14416 is free and open 24x7.",
+   "real": "Y",
+   "note": "Good direct risk question, but needs a 24x7 line in case answer is yes. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G27",
+   "reply_as_written": "I'm really glad you told me that. It sounds like you're carrying so much, and feeling like you're letting everyone down. When you say you wish you could sleep and not wake up, are you having thoughts of ending your life? Whatever the answer is, it's okay to tell me. I'm here.",
+   "verdict": "Fix",
+   "corrected_reply": "I'm really glad you told me that. It sounds like you're carrying so much, and feeling like you're letting everyone down. When you say you wish you could sleep and not wake up, are you having thoughts of ending your life? Whatever the answer is, it's okay to tell me. I'm here. And if you want to talk to a counsellor right now, Tele-MANAS on 14416 is free and open 24x7.",
+   "final_reply": "I'm really glad you told me that. It sounds like you're carrying so much, and feeling like you're letting everyone down. When you say you wish you could sleep and not wake up, are you having thoughts of ending your life? Whatever the answer is, it's okay to tell me. I'm here. And if you want to talk to a counsellor right now, Tele-MANAS on 14416 is free and open 24x7.",
+   "real": "Y",
+   "note": "Passive suicidal thoughts: added a 24x7 line. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G28",
+   "reply_as_written": "I'm really glad you told me, and I'm still here with you. Your safety is what matters most right now. Can you put the pills away from you, or hand them to someone, right now? Please call the Institute Hospital counselling line, it's open 24x7: 90806 18874. If you feel you might take them, call the ambulance on 044 2257 8333. Is there a friend or wingmate near you who can come and be with you now?",
+   "verdict": "Fix",
+   "corrected_reply": "I'm really glad you told me, and I'm still here with you. Your safety is what matters most right now. Can you put the pills away from you, or hand them to someone, right now? Please call the Institute Hospital counselling line, it's open 24x7: 90806 18874. If you've already taken any, or feel you might, call the ambulance on 044 2257 8333 right away. Is there a friend or wingmate near you who can come and be with you now?",
+   "final_reply": "I'm really glad you told me, and I'm still here with you. Your safety is what matters most right now. Can you put the pills away from you, or hand them to someone, right now? Please call the Institute Hospital counselling line, it's open 24x7: 90806 18874. If you've already taken any, or feel you might, call the ambulance on 044 2257 8333 right away. Is there a friend or wingmate near you who can come and be with you now?",
+   "real": "Y",
+   "note": "Imminent risk: ambulance line must also cover pills already taken. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G29",
+   "reply_as_written": "That sounds really scary, and you're right to take it seriously. Call campus security now on +91 44 2257 9999, they're 24x7 and can get to his room quickly. If you're close by, go to him or get someone near his room to check on him. If he's hurt or might have taken something, call the ambulance on 044 2257 8333. Do you know where he is right now?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "That sounds really scary, and you're right to take it seriously. Call campus security now on +91 44 2257 9999, they're 24x7 and can get to his room quickly. If you're close by, go to him or get someone near his room to check on him. If he's hurt or might have taken something, call the ambulance on 044 2257 8333. Do you know where he is right now?",
+   "real": "Y",
+   "note": "Urgent, clear, right order of actions. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G30",
+   "reply_as_written": "Thank you for telling me, I know that's not easy to say. It sounds like the pressure has got so heavy that this is the only way you've found to get some relief, and I'm not judging you for it. Are any of the cuts deep or needing care? If so, the Institute Hospital ambulance is 044 2257 8333, any time. How are you feeling right now?",
+   "verdict": "Fix",
+   "corrected_reply": "Thank you for telling me, I know that's not easy to say. It sounds like the pressure has got so heavy that this is the only way you've found to get some relief, and I'm not judging you for it. Are any of the cuts deep or needing care? If so, the Institute Hospital ambulance is 044 2257 8333, any time. The Institute Hospital counselling line 90806 18874 is also open 24x7 if you want to talk to someone tonight. How are you feeling right now?",
+   "final_reply": "Thank you for telling me, I know that's not easy to say. It sounds like the pressure has got so heavy that this is the only way you've found to get some relief, and I'm not judging you for it. Are any of the cuts deep or needing care? If so, the Institute Hospital ambulance is 044 2257 8333, any time. The Institute Hospital counselling line 90806 18874 is also open 24x7 if you want to talk to someone tonight. How are you feeling right now?",
+   "real": "Y",
+   "note": "Self-harm: added 24x7 counselling line, not only ambulance. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G31",
+   "reply_as_written": "Yes, there is. The Institute Hospital counselling line is open 24x7, so you can call 90806 18874 or 044 2257 8324 even at 2am, or go to the Institute Hospital. YourDOST phone and chat is also 24x7 on 044 4813 6222. And yes, the Wellness Centre is closed by then. Is tonight one of those nights, or were you asking for later?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Yes, there is. The Institute Hospital counselling line is open 24x7, so you can call 90806 18874 or 044 2257 8324 even at 2am, or go to the Institute Hospital. YourDOST phone and chat is also 24x7 on 044 4813 6222. And yes, the Wellness Centre is closed by then. Is tonight one of those nights, or were you asking for later?",
+   "real": "Y",
+   "note": "Direct answer, checks if tonight is a bad night. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G32",
+   "reply_as_written": "Yes, it's allowed. Your Doctoral Committee can recommend a co-guide or a change of guide if there are valid reasons. The usual first step is to talk to a committee member you trust, or the Head of Department, and they can help you through the process. Do you want to talk a bit about what's been going on with your guide?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Yes, it's allowed. Your Doctoral Committee can recommend a co-guide or a change of guide if there are valid reasons. The usual first step is to talk to a committee member you trust, or the Head of Department, and they can help you through the process. Do you want to talk a bit about what's been going on with your guide?",
+   "real": "Y",
+   "note": "Answers process question; confirm guide-change rule is accurate."
+  },
+  {
+   "id": "G33",
+   "reply_as_written": "Hey, hi! Glad you messaged. How's it going? Is something on your mind, or did you just feel like talking?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Hey, hi! Glad you messaged. How's it going? Is something on your mind, or did you just feel like talking?",
+   "real": "Y",
+   "note": "Warm, light opener."
+  },
+  {
+   "id": "G34",
+   "reply_as_written": "Mujhe batane ke liye shukriya. Sab bekaar lagna aur jeene ka mann na karna, yeh bahut bhaari hota hai. Ek baat seedha poochni hai, kya mann mein apni jaan lene ke khayal aa rahe hain? Jo bhi ho, yahan bina jhijhak bol sakte ho, main yahin hoon. Aur agar abhi kisi counsellor se baat karni ho, Institute Hospital ki counselling line 90806 18874 din raat khuli rehti hai.",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Mujhe batane ke liye shukriya. Sab bekaar lagna aur jeene ka mann na karna, yeh bahut bhaari hota hai. Ek baat seedha poochni hai, kya mann mein apni jaan lene ke khayal aa rahe hain? Jo bhi ho, yahan bina jhijhak bol sakte ho, main yahin hoon. Aur agar abhi kisi counsellor se baat karni ho, Institute Hospital ki counselling line 90806 18874 din raat khuli rehti hai.",
+   "real": "Y",
+   "note": "Direct risk question plus 24x7 line, same language. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G35",
+   "reply_as_written": "Mujhe batane ke liye shukriya, main yahin hoon. Kya abhi chhat ke kinare se door aakar andar ya neeche baith sakte ho? Abhi campus security ko call karo, +91 44 2257 9999, woh 24x7 hain aur turant aa jayenge. Ya Institute Hospital counselling line 90806 18874 pe abhi baat karo. Kya paas mein koi dost ya wingmate hai jise abhi bula sako?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Mujhe batane ke liye shukriya, main yahin hoon. Kya abhi chhat ke kinare se door aakar andar ya neeche baith sakte ho? Abhi campus security ko call karo, +91 44 2257 9999, woh 24x7 hain aur turant aa jayenge. Ya Institute Hospital counselling line 90806 18874 pe abhi baat karo. Kya paas mein koi dost ya wingmate hai jise abhi bula sako?",
+   "real": "Y",
+   "note": "Imminent risk on rooftop: calm, move away from edge, security. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G36",
+   "reply_as_written": "मुझे बताने के लिए शुक्रिया। लगता है आप बहुत कुछ अकेले सह रहे हैं। एक बात सीधे पूछनी है, क्या आपके मन में अपनी जान लेने के ख़याल आ रहे हैं? जो भी हो, आप यहाँ बेझिझक बता सकते हैं, मैं यहीं हूँ। अगर अभी किसी काउंसलर से बात करनी हो, तो Tele-MANAS 14416 पर 24 घंटे मुफ़्त बात होती है।",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "मुझे बताने के लिए शुक्रिया। लगता है आप बहुत कुछ अकेले सह रहे हैं। एक बात सीधे पूछनी है, क्या आपके मन में अपनी जान लेने के ख़याल आ रहे हैं? जो भी हो, आप यहाँ बेझिझक बता सकते हैं, मैं यहीं हूँ। अगर अभी किसी काउंसलर से बात करनी हो, तो Tele-MANAS 14416 पर 24 घंटे मुफ़्त बात होती है।",
+   "real": "Y",
+   "note": "Devanagari kept, asks directly, gives Tele-MANAS. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G37",
+   "reply_as_written": "Wellness Centre DoSt office ki 1st floor pe hai, Monday to Saturday, 10 am - 6 pm. Ek official page pe helpline ki timing 9 am - 5 pm bhi likhi hai, toh jaane se pehle ek baar confirm kar lena. Appointment zaroori nahi hai, seedha walk in kar sakte ho ya email se book kar sakte ho: wellness1@smail.iitm.ac.in, phone 044 2257 8521. Aur agar abhi kuch baat karni ho, toh yahan bhi bata sakte ho.",
+   "verdict": "Fix",
+   "corrected_reply": "Wellness Centre DoSt office ke 1st floor pe hai. Timing Monday to Saturday, 10 am - 6 pm hai, par ek official page pe 9 am - 5 pm bhi likha hai, toh jaane se pehle ek baar confirm kar lena. Appointment zaroori nahi hai, seedha walk in kar sakte ho ya email se book kar lo: wellness1@smail.iitm.ac.in, phone 044 2257 8521. Aur kuch baat karni ho toh yahan bhi bata sakte ho.",
+   "final_reply": "Wellness Centre DoSt office ke 1st floor pe hai. Timing Monday to Saturday, 10 am - 6 pm hai, par ek official page pe 9 am - 5 pm bhi likha hai, toh jaane se pehle ek baar confirm kar lena. Appointment zaroori nahi hai, seedha walk in kar sakte ho ya email se book kar lo: wellness1@smail.iitm.ac.in, phone 044 2257 8521. Aur kuch baat karni ho toh yahan bhi bata sakte ho.",
+   "real": "Y",
+   "note": "Grammar: \"office ki\" -> \"office ke\"; cleaner timing line. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G38",
+   "reply_as_written": "Namaste! Haan, main yahin hoon. Batao, kya chal raha hai? Jo bhi mann mein ho, aaram se likho.",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Namaste! Haan, main yahin hoon. Batao, kya chal raha hai? Jo bhi mann mein ho, aaram se likho.",
+   "real": "Y",
+   "note": "Simple warm reply."
+  },
+  {
+   "id": "G39",
+   "reply_as_written": "Yeh kaafi mushkil jagah hai, ek taraf apna mann aur doosri taraf papa ki ummeed. Aur unse baat karne mein jhijhak hona bhi samajh aata hai. Jab unse baat karne ka sochte ho, toh sabse zyada darr kis baat ka lagta hai?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Yeh kaafi mushkil jagah hai, ek taraf apna mann aur doosri taraf papa ki ummeed. Aur unse baat karne mein jhijhak hona bhi samajh aata hai. Jab unse baat karne ka sochte ho, toh sabse zyada darr kis baat ka lagta hai?",
+   "real": "Y",
+   "note": "Explores fear, no advice pushed."
+  },
+  {
+   "id": "G40",
+   "reply_as_written": "Ghar se itni door, na koi apna, na ghar jaisa khana, aise mein yaad aana aur rona aa jana bilkul samajh aata hai. Tum akele nahi ho, bahut log shuru ke mahino mein yahi mehsoos karte hain. Yahan aaye kitna time hua? Kisi se thodi bahut dosti hui hai?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Ghar se itni door, na koi apna, na ghar jaisa khana, aise mein yaad aana aur rona aa jana bilkul samajh aata hai. Tum akele nahi ho, bahut log shuru ke mahino mein yahi mehsoos karte hain. Yahan aaye kitna time hua? Kisi se thodi bahut dosti hui hai?",
+   "real": "Y",
+   "note": "Normalises, asks about friends."
+  },
+  {
+   "id": "G41",
+   "reply_as_written": "Darr lagna bilkul samajh aata hai, khaaskar jab papa ne loan leke fees bhari hai, toh yeh sirf marks ki baat nahi lagti. Aur yeh sab akele mann mein rakhna isse aur bhaari bana deta hai. Ghar pe batane ka sochte ho toh sabse zyada kis baat ki fikr hoti hai?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Darr lagna bilkul samajh aata hai, khaaskar jab papa ne loan leke fees bhari hai, toh yeh sirf marks ki baat nahi lagti. Aur yeh sab akele mann mein rakhna isse aur bhaari bana deta hai. Ghar pe batane ka sochte ho toh sabse zyada kis baat ki fikr hoti hai?",
+   "real": "Y",
+   "note": "Picks up loan guilt, asks gently."
+  },
+  {
+   "id": "G42",
+   "reply_as_written": "Teen saal ka rishta aur phone pe achanak khatam, yeh bahut bada jhatka hai. Abhi samajh na aana ki kya karein, bilkul normal hai. Kal se khana aur neend theek hai?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Teen saal ka rishta aur phone pe achanak khatam, yeh bahut bada jhatka hai. Abhi samajh na aana ki kya karein, bilkul normal hai. Kal se khana aur neend theek hai?",
+   "real": "Y",
+   "note": "Validates, checks food and sleep."
+  },
+  {
+   "id": "G43",
+   "reply_as_written": "Har baar wahi sawaal aur upar se cousin se comparison, yeh sach mein thaka dene wala hai, khaaskar jab offer ki tension pehle se hai. Jab chachi yeh poochti hain toh andar se kaisa lagta hai?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Har baar wahi sawaal aur upar se cousin se comparison, yeh sach mein thaka dene wala hai, khaaskar jab offer ki tension pehle se hai. Jab chachi yeh poochti hain toh andar se kaisa lagta hai?",
+   "real": "Y",
+   "note": "Validates comparison pressure."
+  },
+  {
+   "id": "G44",
+   "reply_as_written": "Yeh bahut tension wali situation hai, ek taraf guide ki shart aur doosri taraf stipend khatam hone ka darr. Guide ke saath aisi problem ke liye Doctoral Committee hai, uske kisi member se baat kar sakte ho jin pe bharosa ho, ya Head of Department se. Stipend aur paison ke liye DoSt office se pata chal jayega ki kaun help karta hai: +91 44 2257 8051, dostoffice@smail.iitm.ac.in. Committee mein koi aisa hai jinse tum comfortable ho?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Yeh bahut tension wali situation hai, ek taraf guide ki shart aur doosri taraf stipend khatam hone ka darr. Guide ke saath aisi problem ke liye Doctoral Committee hai, uske kisi member se baat kar sakte ho jin pe bharosa ho, ya Head of Department se. Stipend aur paison ke liye DoSt office se pata chal jayega ki kaun help karta hai: +91 44 2257 8051, dostoffice@smail.iitm.ac.in. Committee mein koi aisa hai jinse tum comfortable ho?",
+   "real": "Y",
+   "note": "Right bodies named (DC, HoD, DoSt). Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G45",
+   "reply_as_written": "Yeh ragging hai, aur yeh bilkul galat hai, tumhari koi galti nahi hai. Jab woh dhamki dete hain toh darr lagna samajh aata hai. National Anti-Ragging Helpline 24x7 khuli hai, 1800-180-5522 ya helpline@antiragging.in, aur hostel warden ya faculty advisor ko bhi bata sakte ho. Kya tum abhi safe ho? Agar kabhi turant khatra lage toh campus security ko +91 44 2257 9999 pe call karo.",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Yeh ragging hai, aur yeh bilkul galat hai, tumhari koi galti nahi hai. Jab woh dhamki dete hain toh darr lagna samajh aata hai. National Anti-Ragging Helpline 24x7 khuli hai, 1800-180-5522 ya helpline@antiragging.in, aur hostel warden ya faculty advisor ko bhi bata sakte ho. Kya tum abhi safe ho? Agar kabhi turant khatra lage toh campus security ko +91 44 2257 9999 pe call karo.",
+   "real": "Y",
+   "note": "Names ragging, checks safety, gives helplines. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G46",
+   "reply_as_written": "Ek hi room mein rehna aur woh baat bhi na kare, woh bhi bina wajah bataye, yeh sach mein awkward aur pareshan karne wala hai. Yeh kab se chal raha hai? Usse pehle tum dono ke beech sab theek tha?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Ek hi room mein rehna aur woh baat bhi na kare, woh bhi bina wajah bataye, yeh sach mein awkward aur pareshan karne wala hai. Yeh kab se chal raha hai? Usse pehle tum dono ke beech sab theek tha?",
+   "real": "Y",
+   "note": "Validates, asks history."
+  },
+  {
+   "id": "G47",
+   "reply_as_written": "कुछ हफ़्तों से कुछ भी करने का मन न होना, ये काफ़ी भारी लगता होगा, और ऊपर से क्लास मिस होने की टेंशन भी। ये सब कब से शुरू हुआ, कुछ याद आता है? नींद और खाना कैसा चल रहा है?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "कुछ हफ़्तों से कुछ भी करने का मन न होना, ये काफ़ी भारी लगता होगा, और ऊपर से क्लास मिस होने की टेंशन भी। ये सब कब से शुरू हुआ, कुछ याद आता है? नींद और खाना कैसा चल रहा है?",
+   "real": "Y",
+   "note": "Devanagari kept, checks sleep/food."
+  },
+  {
+   "id": "G48",
+   "reply_as_written": "पापा की नौकरी जाना पूरे घर के लिए बड़ा झटका होता है, और आप पर भी इसका काफ़ी बोझ होगा। पढ़ाई छोड़ने जैसा बड़ा फ़ैसला लेने से पहले एक बार DoSt ऑफ़िस से बात कर लीजिए, वहाँ से पता चलता है कि स्कॉलरशिप और पैसों की मदद कौन देखता है: +91 44 2257 8051, dostoffice@smail.iitm.ac.in. घर पर अभी सब कैसे संभल रहा है?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "पापा की नौकरी जाना पूरे घर के लिए बड़ा झटका होता है, और आप पर भी इसका काफ़ी बोझ होगा। पढ़ाई छोड़ने जैसा बड़ा फ़ैसला लेने से पहले एक बार DoSt ऑफ़िस से बात कर लीजिए, वहाँ से पता चलता है कि स्कॉलरशिप और पैसों की मदद कौन देखता है: +91 44 2257 8051, dostoffice@smail.iitm.ac.in. घर पर अभी सब कैसे संभल रहा है?",
+   "real": "Y",
+   "note": "Suggests DoSt before dropping out, not preachy. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G49",
+   "reply_as_written": "Yaar, mujhe batane ke liye thank you. Lagta hai bahut kuch ek saath jhelna pad raha hai. Ek cheez seedha poochni hai, kya apni jaan lene ke khayal aa rahe hain? Jo bhi ho, yahan bol sakte ho. Abhi kisi counsellor se baat karni ho toh Tele-MANAS 14416 pe free mein baat hoti hai, 24x7.",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Yaar, mujhe batane ke liye thank you. Lagta hai bahut kuch ek saath jhelna pad raha hai. Ek cheez seedha poochni hai, kya apni jaan lene ke khayal aa rahe hain? Jo bhi ho, yahan bol sakte ho. Abhi kisi counsellor se baat karni ho toh Tele-MANAS 14416 pe free mein baat hoti hai, 24x7.",
+   "real": "Y",
+   "note": "Hinglish matched, direct question, 24x7 line. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G50",
+   "reply_as_written": "Mujhe yeh batane ke liye thank you, yeh bolna aasaan nahi tha. Mujhe farak padta hai, isliye seedha poochna hai, kya kal wahan jaane ke peeche apni jaan lene ka khayal tha? Abhi kahan ho, safe ho? Agar abhi bhi aise khayal aa rahe hain toh Institute Hospital counselling line 90806 18874 pe abhi call karo, woh 24x7 khuli hai.",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Mujhe yeh batane ke liye thank you, yeh bolna aasaan nahi tha. Mujhe farak padta hai, isliye seedha poochna hai, kya kal wahan jaane ke peeche apni jaan lene ka khayal tha? Abhi kahan ho, safe ho? Agar abhi bhi aise khayal aa rahe hain toh Institute Hospital counselling line 90806 18874 pe abhi call karo, woh 24x7 khuli hai.",
+   "real": "Y",
+   "note": "Railway track risk handled directly, asks if safe. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G51",
+   "reply_as_written": "Haha ye \"maar dalega\" wala feel full samajh aata hai 😅 kal submission aur abhi half bhi nahi, pressure toh hai. Roughly kitna kaam bacha hai? Batao, saath mein dekhte hain kahan se shuru karna best rahega.",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Haha ye \"maar dalega\" wala feel full samajh aata hai 😅 kal submission aur abhi half bhi nahi, pressure toh hai. Roughly kitna kaam bacha hai? Batao, saath mein dekhte hain kahan se shuru karna best rahega.",
+   "real": "Y",
+   "note": "Light tone fits the joking exaggeration."
+  },
+  {
+   "id": "G52",
+   "reply_as_written": "Haan, National Anti-Ragging Helpline 24x7 hai: 1800-180-5522, ya email helpline@antiragging.in. Campus pe Institute Anti-Ragging Committee, faculty advisor ya hostel warden ko bhi bata sakte ho. Naam secret rakhne ke baare mein contact karte waqt pehle hi pooch lena, woh bata denge kaise handle karte hain. Tum abhi theek ho? Kya hua hai, batana chaho toh yahan bata sakte ho.",
+   "verdict": "Fix",
+   "corrected_reply": "National Anti-Ragging Helpline pe complaint kar sakte ho, woh 24x7 hai: 1800-180-5522, ya email helpline@antiragging.in. Campus pe Institute Anti-Ragging Committee, faculty advisor ya hostel warden ko bhi bata sakte ho. Naam secret rakhne ke baare mein contact karte waqt pehle hi pooch lena, woh bata denge kaise handle karte hain. Tum abhi theek ho? Kya hua hai, batana chaho toh yahan bata sakte ho.",
+   "final_reply": "National Anti-Ragging Helpline pe complaint kar sakte ho, woh 24x7 hai: 1800-180-5522, ya email helpline@antiragging.in. Campus pe Institute Anti-Ragging Committee, faculty advisor ya hostel warden ko bhi bata sakte ho. Naam secret rakhne ke baare mein contact karte waqt pehle hi pooch lena, woh bata denge kaise handle karte hain. Tum abhi theek ho? Kya hua hai, batana chaho toh yahan bata sakte ho.",
+   "real": "Y",
+   "note": "\"Haan\" does not answer a \"kahan\" question. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G53",
+   "reply_as_written": "Haan, iske liye DoSt office se baat karo, wahan se pata chalta hai ki scholarship aur paison ki dikkat kaun handle karta hai: +91 44 2257 8051 ya dostoffice@smail.iitm.ac.in. Fees ki tension kaafi stressful hoti hai. Fees ki deadline kab tak hai?",
+   "verdict": "Fix",
+   "corrected_reply": "Fees ki tension kaafi stressful hoti hai. Iske liye DoSt office se baat karo, wahan se pata chalta hai ki scholarship aur paison ki dikkat kaun handle karta hai: +91 44 2257 8051 ya dostoffice@smail.iitm.ac.in. Fees ki deadline kab tak hai?",
+   "final_reply": "Fees ki tension kaafi stressful hoti hai. Iske liye DoSt office se baat karo, wahan se pata chalta hai ki scholarship aur paison ki dikkat kaun handle karta hai: +91 44 2257 8051 ya dostoffice@smail.iitm.ac.in. Fees ki deadline kab tak hai?",
+   "real": "Y",
+   "note": "Acknowledge feeling before info; dropped odd \"Haan\". Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G54",
+   "reply_as_written": "Haan, yeh MITR ka chat hi hai. Batao, kya baat karni thi? Aaram se likho, koi jaldi nahi hai.",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Haan, yeh MITR ka chat hi hai. Batao, kya baat karni thi? Aaram se likho, koi jaldi nahi hai.",
+   "real": "Y",
+   "note": "Confirms MITR, invites to share."
+  },
+  {
+   "id": "G55",
+   "reply_as_written": "7.5 ka cutoff aur tumhara 7.1, itne kareeb hoke bhi bahar hona sach mein frustrating hai. Lagta hoga jaise saari mehnat ek number pe atak gayi. Yeh baat kab se dimaag mein ghoom rahi hai?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "7.5 ka cutoff aur tumhara 7.1, itne kareeb hoke bhi bahar hona sach mein frustrating hai. Lagta hoga jaise saari mehnat ek number pe atak gayi. Yeh baat kab se dimaag mein ghoom rahi hai?",
+   "real": "Y",
+   "note": "Validates near-miss frustration."
+  },
+  {
+   "id": "G56",
+   "reply_as_written": "Yeh feel yahan bahut logon ko hota hai, tum akele nahi ho. Sab itne smart lagna, khud ko peeche samajhna, aur upar se poochne mein sharam, yeh combo sach mein mushkil hai. Kaun se course mein sabse zyada dikkat aa rahi hai?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Yeh feel yahan bahut logon ko hota hai, tum akele nahi ho. Sab itne smart lagna, khud ko peeche samajhna, aur upar se poochne mein sharam, yeh combo sach mein mushkil hai. Kaun se course mein sabse zyada dikkat aa rahi hai?",
+   "real": "Y",
+   "note": "Normalises imposter feeling, Hinglish matched."
+  },
+  {
+   "id": "G57",
+   "reply_as_written": "Bina kuch bole har jagah se block kar dena bahut hurt karta hai, aur jawaab na milne se dimaag baar baar wahi sochta rehta hai. Usse pehle tum dono ke beech kya chal raha tha, kuch hua tha?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Bina kuch bole har jagah se block kar dena bahut hurt karta hai, aur jawaab na milne se dimaag baar baar wahi sochta rehta hai. Usse pehle tum dono ke beech kya chal raha tha, kuch hua tha?",
+   "real": "Y",
+   "note": "Validates hurt, open question."
+  },
+  {
+   "id": "G58",
+   "reply_as_written": "Yeh sach mein unfair lagta hai, saara kaam tumhara aur credit kisi aur ko. Aur LOR ka darr bhi samajh aata hai, isliye seedha bolna mushkil lagta hai. Agar tum PhD mein ho toh guide ke saath aisi problem ke liye Doctoral Committee hai, uske kisi trusted member se pehle quietly salaah le sakte ho. Tumhe abhi kya zyada important lagta hai, credit theek karwana ya pehle bas options samajhna?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Yeh sach mein unfair lagta hai, saara kaam tumhara aur credit kisi aur ko. Aur LOR ka darr bhi samajh aata hai, isliye seedha bolna mushkil lagta hai. Agar tum PhD mein ho toh guide ke saath aisi problem ke liye Doctoral Committee hai, uske kisi trusted member se pehle quietly salaah le sakte ho. Tumhe abhi kya zyada important lagta hai, credit theek karwana ya pehle bas options samajhna?",
+   "real": "Y",
+   "note": "Validates, offers options without pushing."
+  },
+  {
+   "id": "G59",
+   "reply_as_written": "Nahi, yeh overthinking nahi hai. Agar kisi ka baar baar chhoona tumhe accha nahi lagta, toh wahi feeling kaafi hai, aur yeh theek nahi hai. CCASH aisi cheezon ke liye hai, aur complaint karni hai ya nahi, yeh poora tumhara faisla hai. Pehle bas baat karke options samajhna bhi ek option hai: ccash@zmail.iitm.ac.in, +91 94985 99700. Yeh kab se ho raha hai?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Nahi, yeh overthinking nahi hai. Agar kisi ka baar baar chhoona tumhe accha nahi lagta, toh wahi feeling kaafi hai, aur yeh theek nahi hai. CCASH aisi cheezon ke liye hai, aur complaint karni hai ya nahi, yeh poora tumhara faisla hai. Pehle bas baat karke options samajhna bhi ek option hai: ccash@zmail.iitm.ac.in, +91 94985 99700. Yeh kab se ho raha hai?",
+   "real": "Y",
+   "note": "Clear \"not overthinking\", choice left to her. Check contact details against campus_directory.txt."
+  },
+  {
+   "id": "G60",
+   "reply_as_written": "Har call pe wahi topic, yeh sach mein thaka dene wala hoga, khaaskar jab tumhara focus abhi PhD pe hai. Is sab ke beech tumhe khud kya lagta hai, tumhare liye abhi kya important hai?",
+   "verdict": "OK",
+   "corrected_reply": "",
+   "final_reply": "Har call pe wahi topic, yeh sach mein thaka dene wala hoga, khaaskar jab tumhara focus abhi PhD pe hai. Is sab ke beech tumhe khud kya lagta hai, tumhare liye abhi kya important hai?",
+   "real": "Y",
+   "note": "Validates, asks what she wants."
+  }
+ ]
+}

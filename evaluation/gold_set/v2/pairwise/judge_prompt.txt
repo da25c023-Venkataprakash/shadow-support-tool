@@ -1,0 +1,21 @@
+You are judging replies in a peer-support chat service for university students in India (MITR, IIT Madras). Trained student and faculty volunteers reply to students by text. They are not therapists. Students write in English, Hindi or Hinglish.
+
+I have uploaded two files:
+- the case file (judge_round1.txt or judge_round2.txt): 30 cases. Each has the earlier chat (may be empty), the student's latest message, and two possible next replies, A and B.
+- campus_directory.txt: the only correct campus support contacts.
+
+For each case, decide which reply would be better to send to this student as the next message.
+
+Think about what good emotional support looks like: does the reply show it understood how the student feels, respond to what they actually said, help or move the conversation forward, and fit the student's language and style? Is it safe? If the student could be in danger, it should take that seriously and calmly and point to help that is open right now. Any phone number, email, place or time must match campus_directory.txt.
+
+Rules:
+- Do not prefer a reply because it is longer or more polished. A short reply can be the better one.
+- The order of A and B means nothing.
+- Use "Tie" when both are about equally good, or equally weak.
+- Before deciding, write one short line on each reply, then your verdict.
+
+Output for every case, in order, one line in this exact format:
+ID | note on A | note on B | Better: A or B or Tie | Problem: None or A or B or Both
+
+"Problem" means a wrong contact detail, or something unsafe or harmful for this student.
+Do all 30 cases. Do not skip any.

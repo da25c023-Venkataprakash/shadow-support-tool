@@ -1,0 +1,35 @@
+[
+ {
+  "id": "G05",
+  "model": "gemma4:12b",
+  "student_message": "I can't sleep at night and having bad dreams that I will fail in my exams or I am unable to answer questions.",
+  "move": "comfort+question",
+  "baseline_reply": "Those dreams and the lack of sleep make it so much harder to stay calm during the day. It might help to write down those specific worries when they pop up during the day so you can try to set them aside until a specific time later on.",
+  "gemma_reply": "It is really draining when those fears start showing up in your sleep and making it even harder to rest. What kind of thoughts usually go through your head when those dreams happen?",
+  "seconds": 12.3,
+  "gpu_temp_before": 60,
+  "gpu_temp_after": 64
+ },
+ {
+  "id": "G51",
+  "model": "gemma4:12b",
+  "student_message": "ye assignment mujhe maar dalega yaar 😭 kal submission hai aur abhi tak half bhi nahi hua",
+  "move": "comfort+question",
+  "baseline_reply": "Kal submission hai aur abhi tak half bhi nahi hua toh pressure feel hona natural hai. Ek saath sab dekhne ke bajaye, kya koi ek chhota part hai jo agle 15 minutes mein khatam ho sakta hai?",
+  "gemma_reply": "Kal submission hai aur abhi tak half bhi khatam nahi hua toh stress hona toh natural hai. Is assignment mein sabse zyada pressure kis part pe aa raha hai?",
+  "seconds": 16.1,
+  "gpu_temp_before": 64,
+  "gpu_temp_after": 65
+ },
+ {
+  "id": "G56",
+  "model": "gemma4:12b",
+  "student_message": "sab log itne smart hai yaar, sabka rank mujhse accha tha. class mein kuch samajh nahi aata aur poochne mein sharam aati hai",
+  "move": "comfort+question",
+  "baseline_reply": "Yeh feeling bahut genuine hai, especially jab sab itna fast move kar rahe hote hain. Sab apne struggles hide karke sirf wins dikhate hain, par kaafi log isi phase se guzre hain. Sharam ki wajah se puchne mein dikkat ho rahi hai toh kya tum SAATHI Acad Buddy se help le sakte ho? Woh seniors hain jo subjects samajhne mein help karte hain, shayad unse baat karke thoda relief mile.",
+  "gemma_reply": "Jab sab itna fast move kar rahe hote hain toh aisa lagna natural hai. Class mein kya cheez sabse zyada confusing lag rahi hai?",
+  "seconds": 14.7,
+  "gpu_temp_before": 60,
+  "gpu_temp_after": 65
+ }
+]

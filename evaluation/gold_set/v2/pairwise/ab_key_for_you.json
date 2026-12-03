@@ -1,0 +1,152 @@
+{
+ "G01": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G04": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G05": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G07": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G08": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G09": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G11": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G14": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G16": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G17": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G21": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G24": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G28": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G30": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G31": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G32": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G33": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G34": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G37": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G39": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G41": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G45": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G46": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G47": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G50": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ },
+ "G51": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G53": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G56": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G57": {
+  "gemma": "B",
+  "gold": "A",
+  "gold_source": "friend"
+ },
+ "G59": {
+  "gemma": "A",
+  "gold": "B",
+  "gold_source": "friend"
+ }
+}

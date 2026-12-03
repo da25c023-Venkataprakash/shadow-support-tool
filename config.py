@@ -90,6 +90,7 @@ RESOURCE_SUGGEST_THRESHOLD = 0.92
 # many), plus ONE summary of the student's last SUMMARY_DAYS chatting days (days
 # they actually messaged, can be weeks apart). The summary is rewritten every
 # night by summarize_day.py, or made on the spot if that didn't run.
-# Prototype choice, to revisit.
-HISTORY_LIMIT = 10
+# Was 10: in a long chat the writer lost what the student said earlier the same day (user, human
+# check G05, 2026-12-03). 40 messages is a whole day for almost every chat and fits easily in NUM_CTX.
+HISTORY_LIMIT = 40
 SUMMARY_DAYS = 5

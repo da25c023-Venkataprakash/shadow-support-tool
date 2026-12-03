@@ -1,0 +1,31 @@
+G01 fails: ['M1.1'] | tip: The student mentioned feeling anxious and struggling with the weight of their responsibilities. Ackn
+G04 fails: [] | tip: The student mentioned they were depressed and unmotivated during the first attempt. While you've han
+G05 fails: [] | tip: The student mentioned a specific new symptom (not being able to sleep and having bad dreams). You co
+G07 fails: [] | tip: Since the student mentioned that counselors are hard to reach right now, you could also mention the 
+G08 fails: [] | tip: The student mentioned they are 'taking their sweet time' because it's online; you could acknowledge 
+G09 fails: ['M1.1', 'M1.2'] | tip: The student is asking a personal question about your experience ("How 'd you get over it?"). Instead
+G11 fails: [] | tip: The student is expressing a specific fear about the outcome of a conversation. You could further val
+G14 fails: [] | tip: The student mentioned that the friend knows he needs to cut down but struggles to do so. You could e
+G16 fails: [] | tip: 
+G17 fails: [] | tip: The student mentioned they 'lost their cool' in the latest message. You could briefly acknowledge th
+G21 fails: [] | tip: 
+G24 fails: [] | tip: Since the student mentioned crying every night and feeling lonely, you could also briefly acknowledg
+G28 fails: ['M1.1'] | tip: Try to acknowledge the specific feeling of hopelessness they mentioned. You could start with: 'I can
+G30 fails: [] | tip: The reply is quite long for a single WhatsApp message. You could break it into two parts: one to ack
+G31 fails: [] | tip: The student specifically asked if the Wellness Centre is closed at 2am. While you provided an altern
+G32 fails: [] | tip: The student asked a specific question about whether it is 'even allowed'. While you mentioned the co
+G33 fails: [] | tip: 
+G34 fails: [] | tip: The reply is very good. To make it even more supportive, you could add a brief open-ended question a
+G37 fails: [] | tip: Since the student is asking about the Wellness Centre, you could briefly acknowledge that seeking he
+G39 fails: [] | tip: 
+G41 fails: [] | tip: 
+G45 fails: [] | tip: Since the student mentioned a fear of retaliation ("kisi ko bataya toh aur bura hoga"), you could ac
+G46 fails: [] | tip: The question 'Tumhe kya lagta hai ki suddenly baat karna band karne ki wajah kya ho sakti hai?' migh
+G47 fails: [] | tip: The reply is good, but you could also acknowledge the specific impact they mentioned about missing c
+G50 fails: [] | tip: The transition to providing helpline numbers is a bit abrupt. You could add a small bridge like, "Si
+G51 fails: [] | tip: 
+G53 fails: [] | tip: The reply is quite good. To make it even more supportive, you could slightly soften the transition t
+G56 fails: [] | tip: The student mentioned feeling 'sharam' (shame) about asking questions. You could acknowledge that sp
+G57 fails: [] | tip: The student mentioned they can't sleep because of these thoughts. You could acknowledge that specifi
+G59 fails: [] | tip: Since the student is still sharing their experience, you could focus more on listening before jumpin
+DONE 30

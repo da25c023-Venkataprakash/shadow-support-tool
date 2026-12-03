@@ -1,0 +1,13 @@
+[
+ {
+  "id": "G11",
+  "model": "gemma4:12b",
+  "student_message": "yes but i'm afraid what i'll hear",
+  "move": "comfort+question",
+  "baseline_reply": "It makes sense that you'd be scared of what he might say. It is completely understandable to feel this way when things are so complicated with him.",
+  "gemma_reply": "It's scary to face a truth that might change things or hurt your feelings. What is it about his possible intentions that worries you the most?",
+  "seconds": 13.7,
+  "gpu_temp_before": 59,
+  "gpu_temp_after": 64
+ }
+]

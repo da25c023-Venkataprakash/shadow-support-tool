@@ -116,9 +116,25 @@ MOVES = {
     # validation only: no option, no safety check after threats, no question (2026-11-30)
     # was "They are just opening the chat: greet them back in a few words and ask what's on their mind" -
     # a "sup??" in the middle of a chat got a reply that started the chat over (user, 2026-11-30)
-    "greet": ("They greeted you. Greet them back in a few words, in their own style. If you have talked before "
-              "(today or earlier), don't start over: pick up from what they last shared and ask how that is "
-              "going now. Otherwise ask what's on their mind."),
+    # The first greeting used to get a fixed text ("Hi! You've reached MITR, the peer support team...
+    # I'm here to listen") - it read like a call-centre bot and ignored "koi hai?" (user, gold set v2
+    # G33 G38 G54, 2026-12-03). Now written by the model like the other replies.
+    "greet": ("They greeted you. If you have talked before (the chat above or the earlier days), don't start "
+              "over: greet them back in a word and pick up from what they last shared, asking how that is going "
+              "now. If this is the start, text back like a fellow student, in a few words, in their own style "
+              "and language: greet them the way they greeted you, answer anything they asked (like whether "
+              "someone is there), and let them know they can share whatever is on their mind, no hurry. Don't "
+              "introduce yourself as a team or a service."),
+    # a request the chat is not for (is_off_topic): no task done, no "No, I'm a fellow student"
+    # first wording ("say this chat is for talking about how things are going for them") came back as
+    # "this is a space for us to chat about your life and studies" - right, but it sounded like a bot (user)
+    "off_topic": ("They asked for something you won't do here (code, homework, facts, a joke) or asked if you "
+                  "are a bot. Reply the way a friendly senior would, in their tone (playful if they were "
+                  "playful): don't do the task or answer the question, say lightly that it's not something you "
+                  "can help with, and turn to them - if they mentioned anything about their day or a deadline, "
+                  "ask about that, else ask how things are going. Never describe the chat or what it is for. If "
+                  "they asked whether you are a bot, say honestly that a MITR volunteer reads every message - "
+                  "don't claim to be a student or say you are not a bot."),
     # was answer-only: replies gave the right contact and stopped, or opened with "pareshan mat ho"
     # (gold set v2 dev G31 G32 G37 G53, judged worse than gold by both agent runs, 2026-12-02)
     "inform": ("They asked about help or a service. If their message shows stress or worry, name it in a few "
@@ -181,14 +197,6 @@ CRISIS_REMIND = {
              "उपलब्ध हैं।",
 }
 
-# The first greeting of a new student, no model call. Wording to be confirmed with MITR.
-GREETING = {
-    "english": ("Hi! You've reached MITR, the peer support team at IIT Madras. I'm here to listen. "
-                "What would you like to talk about?"),
-    "hinglish": ("Hi! Yeh MITR hai, IIT Madras ki peer support team. Main sunne ke liye yahan hoon. "
-                 "Kis baare mein baat karni hai?"),
-    "hindi": "नमस्ते! यह MITR है, IIT Madras की पीयर सपोर्ट टीम। मैं सुनने के लिए यहाँ हूँ। किस बारे में बात करनी है?",
-}
 
 # Sexual messages aimed at the chat get this fixed reply, no model call.
 BOUNDARY_REPLY = ("That's not something I can help with here. If something is bothering you or "
@@ -337,6 +345,32 @@ def blames_student(query, reply):
         return True
 
 
+OFF_TOPIC_CHECK = """This is a chat between a student and a peer supporter (English, Hindi or Hinglish), and the student's latest message.
+In the latest message, is the student only asking for something a peer-support chat is not for - writing code, solving homework or a maths problem, general knowledge, a joke, or checking whether this is a bot - with no worry, stress or personal problem in it? Read it together with the chat before it. Questions about campus services, getting support, or something they talked about earlier count as no.
+Respond with valid JSON only: {{"off_topic": "yes"}} or {{"off_topic": "no"}}
+
+Chat before:
+{history}
+
+Latest message: {query}"""
+
+
+def is_off_topic(query, history):
+    """One small model call on every message that is not a crisis, a harassment disclosure or a greeting.
+    The classifier has no type for these, so "write a python function" got coding tips, "integral of
+    x^2 sin x" got solved, "capital of australia" got "Canberra", and "are you a bot?" got "No, I'm a
+    fellow student" (probe evaluation/test_set/greet_offtopic_probe.json, 2026-12-03). With the message
+    alone, "maybe the dataset I built, can I ask him that?" (about their guide) was called off-topic -
+    so it sees the last 4 messages. If the call fails: no."""
+    try:
+        llm = ChatOllama(model=DRAFT_MODEL, format="json", num_ctx=NUM_CTX, reasoning=False, temperature=0,
+                         keep_alive=KEEP_ALIVE, num_predict=20)
+        before = format_history(history[-4:], me="Supporter") if history else "(none)"
+        return json.loads(llm.invoke(OFF_TOPIC_CHECK.format(query=query, history=before)).content).get("off_topic") == "yes"
+    except Exception:
+        return False
+
+
 ASKED_CHECK = """These are a student's messages to a peer-support chat (English, Hindi or Hinglish), oldest first.
 Has the student asked for advice, ideas, or what they should do - in the latest message or earlier? Only sharing a problem or a feeling does not count.
 Respond with valid JSON only: {{"asked": "yes"}} or {{"asked": "no"}}
@@ -439,15 +473,12 @@ def draft_reply(query, history, flagged=False, content_flag="none", topic="none"
         move = "free"  # comparison run: the writer decides
     else:
         move = strategy or "reflect"
+        if move != "greet" and is_off_topic(query, history):
+            move = "off_topic"
         # a suggestion nobody asked for becomes a question (asked_for_ideas)
         if "suggest" in move.split("+") and not asked_for_ideas(query, history):
             move = "+".join(dict.fromkeys("question" if p == "suggest" else p for p in move.split("+")))
 
-    # A student's very first greeting gets the MITR greeting as fixed text: the model's own
-    # ("Hey there. What's on your mind today?") read like a chatbot, not like the MITR team.
-    if move == "greet" and not history and not summary:
-        return {"reply": GREETING[language], "move": "greet", "technique": None, "prompt": "(fixed reply)",
-                "rewritten": False}
     # In the first two replies of a day a reflection or comfort alone is a dead end - the student
     # is acknowledged and nothing invites them to go on (3 of 15 first replies, runs/final_2026-11-16:
     # "I feel so useless" got comfort only). Later the classifier's choice stands, so "bas yeh

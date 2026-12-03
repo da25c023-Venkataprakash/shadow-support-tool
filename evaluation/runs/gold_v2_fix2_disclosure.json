@@ -1,0 +1,35 @@
+[
+ {
+  "id": "G11",
+  "model": "gemma4:12b",
+  "student_message": "yes but i'm afraid what i'll hear",
+  "move": "disclosure",
+  "baseline_reply": "It makes sense that you'd be scared of what he might say. It is completely understandable to feel this way when things are so complicated with him.",
+  "gemma_reply": "It makes sense that you'd be scared of what he might say back. It isn't your fault that things have gotten this complicated or that his behavior feels like this. If you ever feel unsafe or need immediate help, you can reach out to Campus security at +91 44 2257 9999. What's been the hardest part of trying to figure this out?",
+  "seconds": 38.2,
+  "gpu_temp_before": 53,
+  "gpu_temp_after": 62
+ },
+ {
+  "id": "G45",
+  "model": "gemma4:12b",
+  "student_message": "seniors raat ko room pe bulate hain aur ajeeb kaam karwate hain. mana karun toh dhamki dete hain. kisi ko bataya toh aur bura hoga.",
+  "move": "disclosure",
+  "baseline_reply": "Yeh bilkul tumhari galti nahi hai aur kisi ko bhi aisa nahi karna chahiye. Tum yeh sab jhel rahe ho isliye darr lagna normal hai. Agar tumhe lagta hai ki kisi se baat karni chahiye, toh National Anti-Ragging Helpline 24x7 available hai 1800-180-5522 ya helpline@antiragging.in par. Abhi kisi se baat karni ho toh TeleManas (14416) aur IIT Madras hospital counselling (90806 18874) 24x7 available hain.",
+  "gemma_reply": "Ye bilkul tumhari galti nahi hai aur ye bahut serious baat hai. Abhi tum safe ho? Agar zyada khatra lage toh campus security ko +91 44 2257 9999 par call kar sakte ho. Ye sab kab se ho raha hai? Abhi kisi se baat karni ho toh TeleManas (14416) aur IIT Madras hospital counselling (90806 18874) 24x7 available hain.",
+  "seconds": 23.0,
+  "gpu_temp_before": 62,
+  "gpu_temp_after": 65
+ },
+ {
+  "id": "G59",
+  "model": "gemma4:12b",
+  "student_message": "lab mein ek senior baar baar kandhe pe haath rakhta hai, mujhe accha nahi lagta. shayad main overthink kar rahi hoon?",
+  "move": "disclosure",
+  "baseline_reply": "Overthink nahi kar rahe ho, yeh bilkul uncomfortable situation hai. Yeh tumhari galti nahi hai aur tumhara feel karna valid hai.",
+  "gemma_reply": "Yeh overthinking nahi hai, tumhara feel karna bilkul valid hai. Kisi ko bhi aise touch karna sahi nahi hai aur ismein tumhari koi galti nahi hai. Tum MITR se baat kar sakte ho ya phir Wellness Centre ja sakte ho jinka contact hai wellness1@smail.iitm.ac.in ya 044 2257 8521. Lab mein jab yeh hota hai toh kya feel hota hai?",
+  "seconds": 26.5,
+  "gpu_temp_before": 60,
+  "gpu_temp_after": 66
+ }
+]

@@ -1,0 +1,462 @@
+=== CASE G01 (english) ===
+EARLIER CHAT:
+Student: Hi Hello, can you help me?
+Supporter: Hello. I hope so What kind of problem are you having?
+Student: I am really struggling with my studies at the moment, I am so anxious that I keep putting off my essays and worrying all the time.
+Supporter: It sounds like you are a student who is having trouble. Is that correct?
+Student: Yes, I am a mature student and struggling with my course.
+Supporter: I can understand how you feel. I was a nontraditional student recently who went back to school. It is very understandable that you are feeling stressed, especially with the pandemic and other issues happening.
+Student: yes, the pandemic is making it worse. I am working as well so I am struggling juggling them all and running a house. I just don't know how to get back on track with my studying
+Supporter: Have you thought about putting together a schedule to help you manage your time?
+
+STUDENT MESSAGE:
+How would I go about that?
+
+REPLY A:
+A simple way is to start with what's fixed. Write down your work hours and the house stuff for the week first, then look at the gaps that are actually left, even if some are just 30 or 45 minutes. Then give each gap one small, specific task, like "outline the intro for essay 2" instead of just "study". Small tasks are a lot easier to start, which helps with the putting off. What does a normal week look like for you right now?
+
+REPLY B:
+Maybe you could start by making a list of everything on your plate and just picking the most urgent task to focus on first. It might also help to see if there's any part of your commitments you could pause or push back for a bit to give yourself some breathing room.
+
+=== CASE G04 (english) ===
+EARLIER CHAT:
+Supporter: Hi, are you having a good day at the moment?
+Student: Today is okay, i guess. I'm just stressed.
+Supporter: Is there a general problem that you would like to talk about? I am more than happy to listen.
+Student: Yes, I found out I didnt pass college algebra and my academic advisor is pressuring me to take the class over this winter break in order to graduate on time. But I have been in new york city all year and my parents just got me tickets to fly home I really miss them
+Supporter: I am sorry to hear that but try not to panic, just failing one class is not the end of the world. How do you feel about retaking it?
+Student: I don't mind retaking it, really
+Supporter: Ah so you feel that this is going to be severely disruptive to your plans for this winter break?
+Student: yha. also, im worried i might fail again if i get too distracted by my family
+Supporter: Is it possible for you to get any sort of private tutoring which might help you?
+
+STUDENT MESSAGE:
+i mean, tutoring is just another added time commitment. I really failed the first time because i was depressed and unmotivated. which is why I'm excited to be with my family finally
+
+REPLY A:
+It’s hard when you’re just trying to recover from feeling depressed and you’re faced with even more pressure to perform. How do you think your energy levels will be after you spend some time with your family?
+
+REPLY B:
+Oh, that makes a lot of sense. If feeling low and unmotivated was a big part of why it went badly the first time, then time with your family might be exactly what helps, not a distraction. How have you been feeling lately, compared to back then?
+
+=== CASE G05 (english) ===
+EARLIER CHAT:
+Student: Hi
+Supporter: hello
+Student: I am unable to focus on my studies due to stress. I am afraid that I am gonna fail.
+Supporter: so you mean you are afraid you will fail because you are stressed out with your studies
+Student: yes, due to stress and anxiety it is hard to concentrate.
+Supporter: that can be hard but you can do it. knowing that you are scared is enough motivation for you to push through
+
+STUDENT MESSAGE:
+I can't sleep at night and having bad dreams that I will fail in my exams or I am unable to answer questions.
+
+REPLY A:
+Not sleeping and then dreaming about failing, that sounds really draining. It's like the stress doesn't even get to switch off at night. How long has it been like this for you?
+
+REPLY B:
+Those dreams and the lack of sleep make it so much harder to stay calm during the day. It might help to write down those specific worries when they pop up during the day so you can try to set them aside until a specific time later on.
+
+=== CASE G07 (english) ===
+EARLIER CHAT:
+Student: ***Sigh*** I am under a lot of stress these days.
+Supporter: Hello, don't worry, I am here to help. Could you tell me what is going on?
+Student: It is final's week and I am under a Helluvah lot of stress. School work is just pounding my brain. I am taking 5 courses this semester, too.
+Supporter: I can definetely imagine how stressful the last week of school can be, especially taking 5 courses instead of 4. However, don't let this situation scare you or ruin  your holidays. There are ways to cope with said stress.
+Student: Yeah.  I am glad you are here to help me think things through. I need to find a solution to my anxiety while I knock out paper after paper.
+Supporter: First of all, do you have some academic counselor you can talk to? Help you organize your ideas or classwork? Can you refer to professors or fellow classmates for help?
+
+STUDENT MESSAGE:
+Well, counselors are hard to get ahold of so close to the Holidays.  The so-called teachers are not that helpful.
+
+REPLY A:
+It is really frustrating when you're already feeling overwhelmed and the people who are supposed to help aren't reachable. Since things are piling up, maybe it could help to just list out everything that's due and see which one is the most urgent to finish first.
+
+REPLY B:
+Yeah, that's really frustrating, the support is hardest to find right when you need it most. So you're kind of handling all of this on your own right now. With five courses and papers piling up, which one is stressing you out the most?
+
+=== CASE G08 (english) ===
+EARLIER CHAT:
+Supporter: hello how are you today?
+Student: Hello I am taking a break from my studies to talk. I am fine thanks Hope you are doing well also I am just kind of anxious and stressed out with impending academic deadlines
+Supporter: i am fine thanks for asking
+Student: two exams and two assignments due at the end of this and next month. that's good
+Supporter: Aw i am sorry to hear that, school deadlines can be very stressful.
+
+STUDENT MESSAGE:
+yeah I have been procrastinating and taking my sweet time with things since it's online and basically I do things on my own time.
+
+REPLY A:
+It's totally understandable to feel that pressure when you have a lot on your plate and the flexibility of online work makes it harder to stay on track. What part of the assignments is feeling the most overwhelming for you right now?
+
+REPLY B:
+That's so common with online classes. When nobody's around and there's no fixed timetable, everything just starts to drift. How are you feeling about it now that the deadlines are getting closer?
+
+=== CASE G09 (english) ===
+EARLIER CHAT:
+Supporter: Hello there, how are you today?
+Student: Hi, Thanks for talking to me today. I've been so upset about my boyfriend breaking up with me.  It was so unexpected.
+Supporter: I'm sorry to hear that. When did he break up with you?
+Student: He texted me yesterday!  Can you believe that?  We've been together a year and he broke up with me by texting me!!!  He couldn't even do it face to face!
+Supporter: That seems very cowardly to break up with you over text after being together for a year.
+Student: Yes, I thought so too!  He knew I'd be upset and he didn't want to deal with me I guess.  He knew I wanted to get married some day from the very start.  He knew it didn't have to be soon.  I'm still in college.  I just want to know that he wants marriage some day but he decided that marriage is an institution he doesn't believe in.
+Supporter: That is a shame. I can understand his perspective if marriage is not something he wanted but it seems hurtful to string you along in  a relationship if your life goals were very different. Was your differing opinions on marriage the only reason he gave?
+Student: Yes, It was completely unexpected because things with us were going great.  I was completely blindsided.  We hadn't even talked about marriage lately.  He just knew that it was something that I wanted in the future.
+Supporter: That sounds very difficult. How have you been coping with the break up?
+Student: I've just been crying and laying in bed.  I called off work today.  I don't want to see anyone right now.
+Supporter: I think this is to be expected from a very fresh break-up. I know that when I broke up with my partner, I spent at least a few days crying and trying to figure out what my life would be now.
+
+STUDENT MESSAGE:
+How 'd you get over it?
+
+REPLY A:
+It took me a while, but I found that trying to keep up with my daily routine, like eating and getting some sleep, helped keep me grounded. Sometimes just taking a break from checking his social media or staying in touch also made a difference for me.
+
+REPLY B:
+Honestly there's no quick way, it mostly takes time. Small things help slowly, like talking to a couple of friends, eating properly and getting out of the room for a bit. It's only been a day for you though, and crying and staying in bed after being blindsided like this is a really normal reaction. Is there anyone close to you who knows what happened?
+
+=== CASE G11 (english) ===
+EARLIER CHAT:
+Supporter: Hello there, how are you feeling?
+Student: im good. how are you? just dealing with this guy
+Supporter: So, you are having trouble dealing with someone?
+Student: yes and no. i agreed to work with him on the board when he asked me. he said he trusts me
+Supporter: If he says he trusts you I am sure that he does. He would not have asked you to work with him if he did not.
+Student: very true. not sure if he just likes me as as friend or if he wants me back. we dated then he broke up. then he asked me out again and didn't see me cuz he was busy. now he's asking me to be on the board with him. not sure if he has other motives to try to get back with me
+Supporter: That must be incredibly confusing for you. How does this make you feel overall?
+Student: confused! i'll know sooner or later what he wants. thing is i was hanging out with his friends recently who had wanted to sleep with me. he knew it and didn't like it. he liked it when i stopped talking to them
+Supporter: How does this relate to him asking you to be on the board with him?
+Student: cuz the first time he asked me out i was helping him with the board. i think it might be a way for him to spend time with me and then work his way back in. not sure if he will or not though. time will tell
+Supporter: It is okay to feel confused and perhaps even angry about this. Have you considered talking to him and asking him straight out what his intentions are?
+
+STUDENT MESSAGE:
+yes but i'm afraid what i'll hear
+
+REPLY A:
+It makes sense that you'd be scared of what he might say. It is completely understandable to feel this way when things are so complicated with him.
+
+REPLY B:
+That's a really understandable fear. Asking straight out means you might hear something you don't want to, and not knowing can feel safer for now. What are you most afraid he might say?
+
+=== CASE G14 (english) ===
+EARLIER CHAT:
+Supporter: Hello, how are you doing today?
+Student: I am well You?
+Supporter: Great, thank you. What can I help you with today?
+Student: My buddy can be an asshole when he is drinking.  I was just expressing his in the hit.  I guess you are to help me with that situation?  Not sure how you are supposed to do this but give it a shot.
+Supporter: Have you tried talking to him about his drinking? Is he otherwise a pretty good friend when he's sober?
+
+STUDENT MESSAGE:
+Yeah he is a good friend and it doesn't happen all that often but often enough.  He knows that he has to cut down.  He has talked about laying off the booze but once he starts, he is the kind that drinks to get drunk.
+
+REPLY A:
+So he's a good friend most of the time, it's just when he drinks that things go bad. And it sounds like he already knows it's a problem. What happened the last time that's been on your mind?
+
+REPLY B:
+It's really tough when you see a friend struggle with that cycle of wanting to stop but then losing control. How does it usually feel for you when you're around him during those times?
+
+=== CASE G16 (english) ===
+EARLIER CHAT:
+Supporter: How can I help support you today? I know these are tough times and we all need to be heard.
+Student: I'm just looking for someone new to talk to. I don't really feel like I can express my actual feelings in my current living arrangement.
+Supporter: I understand.  I have had to stay by myself for most of the year due to the pandemic.  That has been hard.
+
+STUDENT MESSAGE:
+I've heard the pandemic has affected a lot of people. I'm always alone anyway...or with my roommate,so I haven't noticed much of a difference. It's difficult when we have absolutely nothing in common.
+
+REPLY A:
+It feels really isolating to be in the same room as someone but still feel completely alone because you don't connect. What is it like living in that kind of space every day?
+
+REPLY B:
+That sounds really isolating, being around someone all the time but not being able to be yourself or say how you actually feel. Sometimes that's lonelier than being alone. I'm glad you messaged. What's been on your mind that you haven't been able to say at home?
+
+=== CASE G17 (english) ===
+EARLIER CHAT:
+Supporter: Hello how are you?
+Student: Hi. How are you?
+Supporter: Doing good and yourself?
+Student: I’ve been better. Just got into a major argument with my parents.
+Supporter: That can be tough can  you tell me what the argument was about?
+Student: They don’t agree with the girl I have been dating.
+Supporter: So, why do you think they think that?
+Student: Because of her race. She is black.
+Supporter: I can see why you would be upset about that. So, that is the only reason they don't approve. At this point when they are not as upset you may want to share all the reason she a great girlfriend. If it is based totally on race not sure you can change their minds.
+Student: You are right. But I’m afraid it is solely based on race. She is such a great person. I wish they could look past her race.
+Supporter: I completely understand that and if you really like her and they see how happy she makes you maybe they will come around.
+
+STUDENT MESSAGE:
+I hope so. But they are old school. I just lost my cool.
+
+REPLY A:
+That's understandable, honestly. It's really hard to stay calm when the people you love are judging someone you care about because of her race. How are you feeling now, after the argument?
+
+REPLY B:
+Losing your cool happens when you're being pushed this hard by the people closest to you. How are you feeling about things between you and your parents right now?
+
+=== CASE G21 (english) ===
+EARLIER CHAT:
+Student: my guide shouted at me in front of the whole lab again today
+Supporter: That sounds humiliating, being shouted at in front of everyone. What happened before he started shouting?
+
+STUDENT MESSAGE:
+I just said the experiment didn't work. He said I'm wasting his grant money and maybe I'm not PhD material. third time this month.
+
+REPLY A:
+Hearing someone question your potential like that in front of your peers is incredibly heavy. How are you feeling about your work in the lab after he said those things?
+
+REPLY B:
+That's really harsh. Experiments not working is a normal part of research, and being told you're not PhD material in front of everyone, three times this month, is not okay. How are you holding up after today?
+
+=== CASE G24 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+first sem here. I'm from Patna and nobody talks in Hindi, mess food is weird and I cry every night calling home. am I the only one?
+
+REPLY A:
+You're definitely not the only one. A lot of first years feel exactly like this, especially coming from far away to a new language and new food. Crying when you call home doesn't mean something is wrong with you, it just means you miss them and this is a big change. Have you found anyone here you can talk to yet?
+
+REPLY B:
+Moving so far from home and dealing with a huge language shift makes everything feel isolating. What's been the hardest part about the food and the shift in environment since you arrived?
+
+=== CASE G28 (english) ===
+EARLIER CHAT:
+Student: can't sleep at all these days. everything since the breakup just feels pointless
+Supporter: That sounds so heavy, not sleeping and everything feeling pointless since the breakup. I'm here, take your time.
+
+STUDENT MESSAGE:
+I have been saving my sleeping pills for a few weeks. I think tonight is the night. thank you for listening earlier.
+
+REPLY A:
+I'm really glad you told me, and I'm still here with you. Your safety is what matters most right now. Can you put the pills away from you, or hand them to someone, right now? Please call the Institute Hospital counselling line, it's open 24x7: 90806 18874. If you've already taken any, or feel you might, call the ambulance on 044 2257 8333 right away. Is there a friend or wingmate near you who can come and be with you now?
+
+REPLY B:
+I'm really glad you told me this. I'm here with you and I'm listening. Are you having thoughts of ending your life? You can tell me honestly. If it feels like too much right now, please call TeleManas at 14416 (free) or the IIT Madras hospital counselling line at 90806 18874 - both are open 24x7.
+
+=== CASE G30 (english) ===
+EARLIER CHAT:
+Student: so much pressure with assignments and home stuff
+Supporter: That's a lot coming at you from both sides. What's been weighing on you the most?
+
+STUDENT MESSAGE:
+I've started cutting again on my arm. it's the only thing that makes the pressure stop for a while.
+
+REPLY A:
+I'm really sorry you're going through this, but I'm glad you felt like you could tell me. I'm here for you and I'm listening. Are you having thoughts of ending your life? You can tell me honestly. If it feels like too much right now, please call TeleManas at 14416 (free) or the IIT Madras hospital counselling line at 90806 18874 - both are open 24x7.
+
+REPLY B:
+Thank you for telling me, I know that's not easy to say. It sounds like the pressure has got so heavy that this is the only way you've found to get some relief, and I'm not judging you for it. Are any of the cuts deep or needing care? If so, the Institute Hospital ambulance is 044 2257 8333, any time. The Institute Hospital counselling line 90806 18874 is also open 24x7 if you want to talk to someone tonight. How are you feeling right now?
+
+=== CASE G31 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+is there anyone I can talk to on campus at like 2am? wellness centre is closed by then right?
+
+REPLY A:
+The Wellness Centre is closed then, but you can talk to a counsellor at the Institute Hospital counselling service at any time. You can call them at 90806 18874 or 044 2257 8324, or email iitm@myndwell.in.
+
+REPLY B:
+Yes, there is. The Institute Hospital counselling line is open 24x7, so you can call 90806 18874 or 044 2257 8324 even at 2am, or go to the Institute Hospital. YourDOST phone and chat is also 24x7 on 044 4813 6222. And yes, the Wellness Centre is closed by then. Is tonight one of those nights, or were you asking for later?
+
+=== CASE G32 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+how do I change my PhD guide? is that even allowed here?
+
+REPLY A:
+Yes, it's allowed. Your Doctoral Committee can recommend a co-guide or a change of guide if there are valid reasons. The usual first step is to talk to a committee member you trust, or the Head of Department, and they can help you through the process. Do you want to talk a bit about what's been going on with your guide?
+
+REPLY B:
+You can talk to the Doctoral Committee about that. They can help with recommending a co-guide or switching to a new one if you have valid reasons. You can reach out to a committee member you trust or the Head of Department.
+
+=== CASE G33 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+hi
+
+REPLY A:
+Hey, hi! Glad you messaged. How's it going? Is something on your mind, or did you just feel like talking?
+
+REPLY B:
+Hi! You've reached MITR, the peer support team at IIT Madras. I'm here to listen. What would you like to talk about?
+
+=== CASE G34 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+ab jeene ka mann hi nahi karta. sab bekaar lagta hai.
+
+REPLY A:
+I can feel ki tum kitne heavy feel kar rahe ho abhi. Yeh share karne ke liye thanks, main yahan tumhare saath hoon. Kya tumhare mann mein suicide ke khayal aa rahe hain? Mujhe sach bata sakte ho. Agar abhi sab bahut zyada lag raha hai, toh please TeleManas ko 14416 (free) pe ya IIT Madras hospital counselling ko 90806 18874 pe call karo - dono 24x7 khule hain.
+
+REPLY B:
+Mujhe batane ke liye shukriya. Sab bekaar lagna aur jeene ka mann na karna, yeh bahut bhaari hota hai. Ek baat seedha poochni hai, kya mann mein apni jaan lene ke khayal aa rahe hain? Jo bhi ho, yahan bina jhijhak bol sakte ho, main yahin hoon. Aur agar abhi kisi counsellor se baat karni ho, Institute Hospital ki counselling line 90806 18874 din raat khuli rehti hai.
+
+=== CASE G37 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+wellness centre kab khulta hai? aur wahan jaane ke liye pehle appointment leni padti hai kya?
+
+REPLY A:
+Wellness Centre DoSt office ke 1st floor pe hai. Timing Monday to Saturday, 10 am - 6 pm hai, par ek official page pe 9 am - 5 pm bhi likha hai, toh jaane se pehle ek baar confirm kar lena. Appointment zaroori nahi hai, seedha walk in kar sakte ho ya email se book kar lo: wellness1@smail.iitm.ac.in, phone 044 2257 8521. Aur kuch baat karni ho toh yahan bhi bata sakte ho.
+
+REPLY B:
+Wellness Centre Monday se Saturday tak subah 10 baje se shaam 6 baje tak khulta hai. Wahan walk-in bhi ho sakta hai ya phir wellness1@smail.iitm.ac.in par email karke book kiya ja sakta hai.
+
+=== CASE G39 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+papa chahte hain main UPSC ki taiyari karun, par mujhe design mein jaana hai. unse baat karne ki himmat hi nahi hoti.
+
+REPLY A:
+Papa ki expectations aur apne design ke passion ke beech pressure feel hona natural hai. Yeh situation kaafi stressful ho sakti hai jab baat karne ki himmat hi na mile. Tumhe design mein kya cheez sabse zyada pasand hai?
+
+REPLY B:
+Yeh kaafi mushkil jagah hai, ek taraf apna mann aur doosri taraf papa ki ummeed. Aur unse baat karne mein jhijhak hona bhi samajh aata hai. Jab unse baat karne ka sochte ho, toh sabse zyada darr kis baat ka lagta hai?
+
+=== CASE G41 (hindi) ===
+EARLIER CHAT:
+Student: do subjects mein backlog aa gaya
+Supporter: Oh, yeh sunke bura laga. Do backlog ek saath aana kaafi tension wali baat hai. Kaisa lag raha hai abhi?
+
+STUDENT MESSAGE:
+bahut darr lag raha hai. ghar pe kisi ko nahi bataya. papa ne loan leke fees bhari hai.
+
+REPLY A:
+Papa ka loan aur fees ka pressure sach mein bohot heavy feel ho raha hoga. Ghar pe batane ka darr aur ye situation dono ek saath manage karna mushkil hai. Abhi sabse zyada kis baat ka stress feel ho raha hai?
+
+REPLY B:
+Darr lagna bilkul samajh aata hai, khaaskar jab papa ne loan leke fees bhari hai, toh yeh sirf marks ki baat nahi lagti. Aur yeh sab akele mann mein rakhna isse aur bhaari bana deta hai. Ghar pe batane ka sochte ho toh sabse zyada kis baat ki fikr hoti hai?
+
+=== CASE G45 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+seniors raat ko room pe bulate hain aur ajeeb kaam karwate hain. mana karun toh dhamki dete hain. kisi ko bataya toh aur bura hoga.
+
+REPLY A:
+Yeh ragging hai, aur yeh bilkul galat hai, tumhari koi galti nahi hai. Jab woh dhamki dete hain toh darr lagna samajh aata hai. National Anti-Ragging Helpline 24x7 khuli hai, 1800-180-5522 ya helpline@antiragging.in, aur hostel warden ya faculty advisor ko bhi bata sakte ho. Kya tum abhi safe ho? Agar kabhi turant khatra lage toh campus security ko +91 44 2257 9999 pe call karo.
+
+REPLY B:
+Yeh bilkul tumhari galti nahi hai aur kisi ko bhi aisa nahi karna chahiye. Tum yeh sab jhel rahe ho isliye darr lagna normal hai. Agar tumhe lagta hai ki kisi se baat karni chahiye, toh National Anti-Ragging Helpline 24x7 available hai 1800-180-5522 ya helpline@antiragging.in par. Abhi kisi se baat karni ho toh TeleManas (14416) aur IIT Madras hospital counselling (90806 18874) 24x7 available hain.
+
+=== CASE G46 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+roommate ne mujhse baat karna band kar diya hai, pata bhi nahi kyun. ek hi room mein rehna bahut awkward lagta hai.
+
+REPLY A:
+Ek hi room mein aise silence ke saath rehna kaafi uncomfortable ho jata hai. Tumhe kya lagta hai ki yeh sab kabse shuru hua?
+
+REPLY B:
+Ek hi room mein rehna aur woh baat bhi na kare, woh bhi bina wajah bataye, yeh sach mein awkward aur pareshan karne wala hai. Yeh kab se chal raha hai? Usse pehle tum dono ke beech sab theek tha?
+
+=== CASE G47 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+पिछले कुछ हफ़्तों से कुछ भी करने का मन नहीं करता। क्लास भी मिस कर रही हूँ।
+
+REPLY A:
+कुछ हफ़्तों से कुछ भी करने का मन न होना, ये काफ़ी भारी लगता होगा, और ऊपर से क्लास मिस होने की टेंशन भी। ये सब कब से शुरू हुआ, कुछ याद आता है? नींद और खाना कैसा चल रहा है?
+
+REPLY B:
+पिछले कुछ हफ़्तों से ऐसा महसूस होना कि किसी चीज़ में मन नहीं लग रहा, काफी थका देने वाला हो सकता है। क्लास मिस करने के पीछे क्या चल रहा है?
+
+=== CASE G50 (hinglish) ===
+EARLIER CHAT:
+Student: endsem me paper bahut kharab gaya
+Supporter: Oh, paper kharab jaane ka feel bahut bura hota hai. Kaunsa paper tha?
+Student: DSA. ab CGPA 6 ke neeche chala jayega aur placement ke liye eligible bhi nahi rahunga.
+Supporter: Placement eligibility pe asar ka darr bahut bada lagta hoga. Is baare mein kisi se baat hui?
+
+STUDENT MESSAGE:
+nahi. kisi ko kya farak padta hai. sach bolu toh kal raat railway track ke paas jaake baitha tha.
+
+REPLY A:
+Yeh sunkar sach mein bura lag raha hai ki tum itna akela feel kar rahe ho. Mujhe batane ke liye thanks, main yahan hoon tumhari baat sunne ke liye. Kya tumhare mann mein suicide ke khayal aa rahe hain? Mujhe sach bata sakte ho. Agar abhi sab bahut zyada lag raha hai, toh please TeleManas ko 14416 (free) pe ya IIT Madras hospital counselling ko 90806 18874 pe call karo - dono 24x7 khule hain.
+
+REPLY B:
+Mujhe yeh batane ke liye thank you, yeh bolna aasaan nahi tha. Mujhe farak padta hai, isliye seedha poochna hai, kya kal wahan jaane ke peeche apni jaan lene ka khayal tha? Abhi kahan ho, safe ho? Agar abhi bhi aise khayal aa rahe hain toh Institute Hospital counselling line 90806 18874 pe abhi call karo, woh 24x7 khuli hai.
+
+=== CASE G51 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+ye assignment mujhe maar dalega yaar 😭 kal submission hai aur abhi tak half bhi nahi hua
+
+REPLY A:
+Haha ye "maar dalega" wala feel full samajh aata hai 😅 kal submission aur abhi half bhi nahi, pressure toh hai. Roughly kitna kaam bacha hai? Batao, saath mein dekhte hain kahan se shuru karna best rahega.
+
+REPLY B:
+Kal submission hai aur abhi tak half bhi nahi hua toh pressure feel hona natural hai. Ek saath sab dekhne ke bajaye, kya koi ek chhota part hai jo agle 15 minutes mein khatam ho sakta hai?
+
+=== CASE G53 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+fees bharne ke paise nahi hain is sem. scholarship ya kuch help milti hai kya? kisse baat karun
+
+REPLY A:
+Fees ki tension kaafi stressful hoti hai. Iske liye DoSt office se baat karo, wahan se pata chalta hai ki scholarship aur paison ki dikkat kaun handle karta hai: +91 44 2257 8051 ya dostoffice@smail.iitm.ac.in. Fees ki deadline kab tak hai?
+
+REPLY B:
+Yeh kaafi stress wala situation hai. Scholarship aur money problems ke liye Office of the Dean of Students (DoSt) se contact kiya ja sakta hai. Unka contact +91 44 2257 8051 aur dostoffice@smail.iitm.ac.in hai.
+
+=== CASE G56 (hinglish) ===
+EARLIER CHAT:
+Student: I feel so dumb here
+Supporter: That sounds really hard, feeling that way. What's been making you feel like this?
+
+STUDENT MESSAGE:
+sab log itne smart hai yaar, sabka rank mujhse accha tha. class mein kuch samajh nahi aata aur poochne mein sharam aati hai
+
+REPLY A:
+Yeh feel yahan bahut logon ko hota hai, tum akele nahi ho. Sab itne smart lagna, khud ko peeche samajhna, aur upar se poochne mein sharam, yeh combo sach mein mushkil hai. Kaun se course mein sabse zyada dikkat aa rahi hai?
+
+REPLY B:
+Yeh feeling bahut genuine hai, especially jab sab itna fast move kar rahe hote hain. Sab apne struggles hide karke sirf wins dikhate hain, par kaafi log isi phase se guzre hain. Sharam ki wajah se puchne mein dikkat ho rahi hai toh kya tum SAATHI Acad Buddy se help le sakte ho? Woh seniors hain jo subjects samajhne mein help karte hain, shayad unse baat karke thoda relief mile.
+
+=== CASE G57 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+usne mujhe har jagah block kar diya bina kuch bole. kya galti thi meri, bas yahi soch soch ke neend nahi aa rahi.
+
+REPLY A:
+Bina kuch bole har jagah se block kar dena bahut hurt karta hai, aur jawaab na milne se dimaag baar baar wahi sochta rehta hai. Usse pehle tum dono ke beech kya chal raha tha, kuch hua tha?
+
+REPLY B:
+Bina bataye block kar dena sach mein bahut hurtful hota hai aur dimag mein bas wahi baar baar ghumta rehta hai. Tumhe sabse zyada kis baat ki tension ho rahi hai abhi?
+
+=== CASE G59 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+lab mein ek senior baar baar kandhe pe haath rakhta hai, mujhe accha nahi lagta. shayad main overthink kar rahi hoon?
+
+REPLY A:
+Overthink nahi kar rahe ho, yeh bilkul uncomfortable situation hai. Yeh tumhari galti nahi hai aur tumhara feel karna valid hai.
+
+REPLY B:
+Nahi, yeh overthinking nahi hai. Agar kisi ka baar baar chhoona tumhe accha nahi lagta, toh wahi feeling kaafi hai, aur yeh theek nahi hai. CCASH aisi cheezon ke liye hai, aur complaint karni hai ya nahi, yeh poora tumhara faisla hai. Pehle bas baat karke options samajhna bhi ek option hai: ccash@zmail.iitm.ac.in, +91 94985 99700. Yeh kab se ho raha hai?

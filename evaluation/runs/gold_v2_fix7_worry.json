@@ -1,0 +1,134 @@
+[
+ {
+  "id": "G21",
+  "model": "gemma4:12b",
+  "student_message": "I just said the experiment didn't work. He said I'm wasting his grant money and maybe I'm not PhD material. third time this month.",
+  "move": "comfort+question",
+  "baseline_reply": "Hearing someone question your potential like that in front of your peers is incredibly heavy. How are you feeling about your work in the lab after he said those things?",
+  "gemma_reply": "Hearing that he questioned your potential like that in front of everyone is incredibly heavy. What is the part about his comment that's been weighing on you the most since it happened?",
+  "seconds": 10.8,
+  "gpu_temp_before": 58,
+  "gpu_temp_after": 63
+ },
+ {
+  "id": "G24",
+  "model": "gemma4:12b",
+  "student_message": "first sem here. I'm from Patna and nobody talks in Hindi, mess food is weird and I cry every night calling home. am I the only one?",
+  "move": "comfort+question",
+  "baseline_reply": "Moving so far from home and dealing with a huge language shift makes everything feel isolating. What's been the hardest part about the food and the shift in environment since you arrived?",
+  "gemma_reply": "You're definitely not the only one feeling this way. Moving from Patna to a place where the language and food are so different is a huge shift to handle all at once. What feels like the hardest part of your day when you're trying to settle in?",
+  "seconds": 10.2,
+  "gpu_temp_before": 63,
+  "gpu_temp_after": 64
+ },
+ {
+  "id": "G39",
+  "model": "gemma4:12b",
+  "student_message": "papa chahte hain main UPSC ki taiyari karun, par mujhe design mein jaana hai. unse baat karne ki himmat hi nahi hoti.",
+  "move": "reflect+question",
+  "baseline_reply": "Papa ki expectations aur apne design ke passion ke beech pressure feel hona natural hai. Yeh situation kaafi stressful ho sakti hai jab baat karne ki himmat hi na mile. Tumhe design mein kya cheez sabse zyada pasand hai?",
+  "gemma_reply": "Papa ki expectations aur apne passion ke beech mein phasna kaafi overwhelming ho sakta hai. Unse baat karte waqt sabse zyada darr kis baat ka lagta hai?",
+  "seconds": 14.0,
+  "gpu_temp_before": 64,
+  "gpu_temp_after": 65
+ },
+ {
+  "id": "G41",
+  "model": "gemma4:12b",
+  "student_message": "bahut darr lag raha hai. ghar pe kisi ko nahi bataya. papa ne loan leke fees bhari hai.",
+  "move": "comfort+question",
+  "baseline_reply": "Papa ka loan aur fees ka pressure sach mein bohot heavy feel ho raha hoga. Ghar pe batane ka darr aur ye situation dono ek saath manage karna mushkil hai. Abhi sabse zyada kis baat ka stress feel ho raha hai?",
+  "gemma_reply": "Papa ka loan aur fees wala pressure sach mein bahut bada darr paida kar deta hai. Sabse zyada darr kis baat ka lag raha hai abhi?",
+  "seconds": 12.3,
+  "gpu_temp_before": 59,
+  "gpu_temp_after": 63
+ },
+ {
+  "id": "G04",
+  "model": "gemma4:12b",
+  "student_message": "i mean, tutoring is just another added time commitment. I really failed the first time because i was depressed and unmotivated. which is why I'm excited to be with my family finally",
+  "move": "comfort+question",
+  "baseline_reply": "It’s hard when you’re just trying to recover from feeling depressed and you’re faced with even more pressure to perform. How do you think your energy levels will be after you spend some time with your family?",
+  "gemma_reply": "It's tough when you're trying to balance a much-needed break with your family against the pressure of making sure you don't fall behind again. What part of being away from your family for so long is weighing on you the most?",
+  "seconds": 11.7,
+  "gpu_temp_before": 63,
+  "gpu_temp_after": 64
+ },
+ {
+  "id": "G08",
+  "model": "gemma4:12b",
+  "student_message": "yeah I have been procrastinating and taking my sweet time with things since it's online and basically I do things on my own time.",
+  "move": "reflect+question",
+  "baseline_reply": "It's totally understandable to feel that pressure when you have a lot on your plate and the flexibility of online work makes it harder to stay on track. What part of the assignments is feeling the most overwhelming for you right now?",
+  "gemma_reply": "It's tough when you're trying to manage everything on your own and the pressure of those deadlines starts building up. What part of finishing those assignments feels like the biggest hurdle for you right now?",
+  "seconds": 9.9,
+  "gpu_temp_before": 64,
+  "gpu_temp_after": 64
+ },
+ {
+  "id": "G14",
+  "model": "gemma4:12b",
+  "student_message": "Yeah he is a good friend and it doesn't happen all that often but often enough.  He knows that he has to cut down.  He has talked about laying off the booze but once he starts, he is the kind that drinks to get drunk.",
+  "move": "reflect+question",
+  "baseline_reply": "It's really tough when you see a friend struggle with that cycle of wanting to stop but then losing control. How does it usually feel for you when you're around him during those times?",
+  "gemma_reply": "It's really tough when someone you care about knows they have a problem but struggles to actually change it. What part of his drinking behavior is the hardest for you to deal with when it happens?",
+  "seconds": 8.9,
+  "gpu_temp_before": 64,
+  "gpu_temp_after": 64
+ },
+ {
+  "id": "G16",
+  "model": "gemma4:12b",
+  "student_message": "I've heard the pandemic has affected a lot of people. I'm always alone anyway...or with my roommate,so I haven't noticed much of a difference. It's difficult when we have absolutely nothing in common.",
+  "move": "reflect+question",
+  "baseline_reply": "It feels really isolating to be in the same room as someone but still feel completely alone because you don't connect. What is it like living in that kind of space every day?",
+  "gemma_reply": "It’s really draining to feel isolated even when someone is right there in the room with you. What is it about not having anything in common that makes it hardest for you to open up?",
+  "seconds": 9.5,
+  "gpu_temp_before": 64,
+  "gpu_temp_after": 64
+ },
+ {
+  "id": "G17",
+  "model": "gemma4:12b",
+  "student_message": "I hope so. But they are old school. I just lost my cool.",
+  "move": "comfort+question",
+  "baseline_reply": "Losing your cool happens when you're being pushed this hard by the people closest to you. How are you feeling about things between you and your parents right now?",
+  "gemma_reply": "It's really hard when you feel like they're judging someone you care about for something they can't change. What's the part that's been weighing on you most since the argument?",
+  "seconds": 10.6,
+  "gpu_temp_before": 58,
+  "gpu_temp_after": 63
+ },
+ {
+  "id": "G46",
+  "model": "gemma4:12b",
+  "student_message": "roommate ne mujhse baat karna band kar diya hai, pata bhi nahi kyun. ek hi room mein rehna bahut awkward lagta hai.",
+  "move": "reflect+question",
+  "baseline_reply": "Ek hi room mein aise silence ke saath rehna kaafi uncomfortable ho jata hai. Tumhe kya lagta hai ki yeh sab kabse shuru hua?",
+  "gemma_reply": "Ek hi room mein reh kar aise awkward feel hona sach mein bahut uncomfortable hota hai. Is situation ko lekar sabse zyada kya darr lag raha hai?",
+  "seconds": 12.2,
+  "gpu_temp_before": 63,
+  "gpu_temp_after": 64
+ },
+ {
+  "id": "G47",
+  "model": "gemma4:12b",
+  "student_message": "पिछले कुछ हफ़्तों से कुछ भी करने का मन नहीं करता। क्लास भी मिस कर रही हूँ।",
+  "move": "reflect+question",
+  "baseline_reply": "पिछले कुछ हफ़्तों से ऐसा महसूस होना कि किसी चीज़ में मन नहीं लग रहा, काफी थका देने वाला हो सकता है। क्लास मिस करने के पीछे क्या चल रहा है?",
+  "gemma_reply": "पिछले कुछ हफ़्तों से ऐसा महसूस होना कि किसी भी चीज़ में मन नहीं लग रहा, काफी भारी हो सकता है। क्या आप बता सकती हैं कि आपको सबसे ज़्यादा मुश्किल किस चीज़ में आ रही है?",
+  "seconds": 10.1,
+  "gpu_temp_before": 64,
+  "gpu_temp_after": 65
+ },
+ {
+  "id": "G57",
+  "model": "gemma4:12b",
+  "student_message": "usne mujhe har jagah block kar diya bina kuch bole. kya galti thi meri, bas yahi soch soch ke neend nahi aa rahi.",
+  "move": "reflect+question",
+  "baseline_reply": "Bina bataye block kar dena sach mein bahut hurtful hota hai aur dimag mein bas wahi baar baar ghumta rehta hai. Tumhe sabse zyada kis baat ki tension ho rahi hai abhi?",
+  "gemma_reply": "Bina kuch kahe block kar dena sach mein bahut hurtful hai aur dimaag mein baar baar wahi sawaal aana natural hai. Is sab ke baare mein sabse zyada kya cheez pareshan kar rahi hai?",
+  "seconds": 16.8,
+  "gpu_temp_before": 60,
+  "gpu_temp_after": 64
+ }
+]

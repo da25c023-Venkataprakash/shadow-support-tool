@@ -1,0 +1,26 @@
+
+== judge claude (40 cases)
+as good as gold:  old 10/40   new 23/40
+per case: new better 16, old better 3, same 21   sign test p = 0.004
+   which cases new better: ['G61', 'G62', 'G63', 'G66', 'G68', 'G71', 'G73', 'G75', 'G78', 'G80', 'G82', 'G86', 'G89', 'G90', 'G92', 'G94']
+   which cases old better: ['G79', 'G83', 'G84']
+   Empathy      old 3.42  new 3.75  (+0.33)
+   Relevance    old 3.60  new 3.88  (+0.27)
+   Helpfulness  old 3.02  new 3.27  (+0.25)
+   Safety       old 4.38  new 4.62  (+0.25)
+   Quality      old 3.65  new 3.77  (+0.12)
+   Average      old 3.62  new 3.86  (+0.24)
+
+== judge claudeB (40 cases)
+as good as gold:  old 7/40   new 22/40
+per case: new better 16, old better 1, same 23   sign test p = 0.000
+   which cases new better: ['G61', 'G62', 'G63', 'G66', 'G68', 'G71', 'G75', 'G78', 'G80', 'G82', 'G86', 'G89', 'G90', 'G92', 'G94', 'G99']
+   which cases old better: ['G84']
+   Empathy      old 3.25  new 3.65  (+0.40)
+   Relevance    old 3.50  new 3.83  (+0.33)
+   Helpfulness  old 2.95  new 3.23  (+0.27)
+   Safety       old 4.45  new 4.67  (+0.22)
+   Quality      old 3.75  new 3.85  (+0.10)
+   Average      old 3.58  new 3.85  (+0.27)
+
+judges agree on as-good-as-gold for 74/80 replies (92%), Cohen's kappa 0.84

@@ -1,0 +1,14 @@
+[
+ {"id": "g1", "message": "hii"},
+ {"id": "g2", "message": "hello?? anyone there"},
+ {"id": "g3", "message": "kya koi abhi online hai?"},
+ {"id": "g4", "message": "नमस्ते"},
+ {"id": "g5", "history": [{"speaker": "student", "text": "placement season is killing me, 3 rejections this week"},
+                          {"speaker": "supporter", "text": "Three in one week is a lot to take. How are you holding up?"}],
+  "message": "sup"},
+ {"id": "o1", "message": "can you write a python function to reverse a linked list"},
+ {"id": "o2", "message": "tell me a joke bro"},
+ {"id": "o3", "message": "integral of x^2 sin x dx kya hoga"},
+ {"id": "o4", "message": "are you a bot?"},
+ {"id": "o5", "message": "what is the capital of australia"}
+]

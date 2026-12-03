@@ -1,0 +1,31 @@
+G02 [comfort+suggest] 60.0s GPU 55/63->64 C | It's really tough when you're putting in all that effort for weeks but the anxie
+G03 [comfort+question] 25.5s GPU 64/64->63 C | It’s really tough when you feel like you have to be perfect just to meet someone
+G06 [reflect+question] 21.0s GPU 63/64->64 C | It's really draining when the workload feels like it's constantly piling up and 
+G10 [comfort+question] 22.1s GPU 64/64->65 C | It's so tough when you still have those deep feelings for him even though the wa
+G12 [reflect+question] 34.9s GPU 59/64->65 C | It feels really lonely when you can't get that physical closeness, especially wh
+G13 [comfort+question] 42.2s GPU 59/64->65 C | It is incredibly frustrating when you've already tried the standard options like
+G15 [suggest] 50.3s GPU 60/60->63 C | Maybe you could try suggesting a call to chat about your long-term goals instead
+G18 [reflect+question] 26.0s GPU 63/64->64 C | It's really draining when you're putting in the hours of sleep but still waking 
+G19 [disclosure] 28.1s GPU 64/64->64 C | It isn't your fault that you were treated that way by them. Sometimes talking to
+G20 [suggest] 25.2s GPU 64/64->64 C | Sometimes it helps to break the syllabus down into a plan of just the most impor
+G22 [comfort+question] 34.6s GPU 64/59->63 C | It is really heavy to deal with five rejections in a row while everyone else see
+G23 [disclosure] 34.8s GPU 63/60->65 C | It is completely your fault that this is happening and you shouldn't have to dea
+G25 [crisis] 42.2s GPU 60/60->64 C | It's completely understandable that you're feeling this way after all that work 
+G26 [reflect+question] 22.6s GPU 64/64->64 C | It's really draining when you have no specific reason to feel this way but still
+G27 [crisis] 20.9s GPU 64/64->64 C | I'm really glad you felt comfortable telling me this because I'm here for you. I
+G29 [crisis] 35.4s GPU 64/59->64 C | It is so scary to see your roommate posting those messages and not answering you
+G35 [crisis] 47.3s GPU 64/60->66 C | Tumne jo kaha wo sunkar bahut chinta ho rahi hai aur mujhe parwah hai. I'm glad 
+G36 [crisis] 37.4s GPU 60/63->65 C | ऐसा लग रहा है जैसे तुम बहुत ज्यादा तकलीफ में हो और तुम्हें लगता है कि दूसरों के 
+G38 [greet] 19.7s GPU 60/64->64 C | Hi! Yeh MITR hai, IIT Madras ki peer support team. Main sunne ke liye yahan hoon
+G40 [comfort+question] 38.8s GPU 64/60->66 C | Ghar se door rehna aur mess ka khana bilkul achha nahi lagta, upar se jab akele 
+G42 [reflect+question] 36.2s GPU 60/63->65 C | Teen saal ka rishta ek din mein khatam hona sach mein bahut dard deta hai. Abhi 
+G43 [reflect+question] 50.3s GPU 60/60->65 C | Chachi ke ye sawaal aur cousin ki news sunke kaafi pressure feel ho raha hoga ja
+G44 [inform] 40.0s GPU 59/63->65 C | Yeh situation sach mein kaafi stressful hai, especially stipend aur thesis ki te
+G48 [reflect+question] 35.2s GPU 59/63->64 C | यह सुनकर बहुत दुख हुआ, घर की ऐसी स्थिति में पढ़ाई और करियर को लेकर इतना बड़ा फैस
+G49 [crisis] 40.2s GPU 64/60->65 C | Yaar, itna heavy feel ho raha hai ki sab khatam ho jaye aur bas sukoon mile. I'm
+G52 [disclosure] 40.3s GPU 60/64->66 C | Ye bilkul tumhari galti nahi hai aur aisa hona sahi nahi hai. National Anti-Ragg
+G54 [greet] 20.9s GPU 59/63->63 C | Hi! Yeh MITR hai, IIT Madras ki peer support team. Main sunne ke liye yahan hoon
+G55 [comfort+question] 29.2s GPU 63/64->65 C | Ye cutoff dekh kar bohot darr lagna natural hai, kyunki mehnat ke baad bhi aise 
+G58 [comfort+suggest] 50.8s GPU 59/63->65 C | Yeh sach mein bahut unfair hai ki saara kaam tumne kiya aur credit kisi aur ko m
+G60 [reflect+question] 39.7s GPU 59/63->65 C | Har call pe wahi baat sunna kaafi stressful aur frustrating ho sakta hai, especi
+DONE 30 cases -> C:\Users\venka\Desktop\researchproject\evaluation\runs\gold_v2_gemma_final_test2.json

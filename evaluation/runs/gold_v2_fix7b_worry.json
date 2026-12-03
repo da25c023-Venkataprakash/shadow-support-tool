@@ -1,0 +1,90 @@
+[
+ {
+  "id": "G21",
+  "model": "gemma4:12b",
+  "student_message": "I just said the experiment didn't work. He said I'm wasting his grant money and maybe I'm not PhD material. third time this month.",
+  "move": "comfort+question",
+  "baseline_reply": "Hearing someone question your potential like that in front of your peers is incredibly heavy. How are you feeling about your work in the lab after he said those things?",
+  "gemma_reply": "It is incredibly hard to hear someone question your potential like that, especially when you're just trying to do the work. How have you been feeling about your progress in the lab since this started happening?",
+  "seconds": 9.9,
+  "gpu_temp_before": 58,
+  "gpu_temp_after": 63
+ },
+ {
+  "id": "G24",
+  "model": "gemma4:12b",
+  "student_message": "first sem here. I'm from Patna and nobody talks in Hindi, mess food is weird and I cry every night calling home. am I the only one?",
+  "move": "comfort+question",
+  "baseline_reply": "Moving so far from home and dealing with a huge language shift makes everything feel isolating. What's been the hardest part about the food and the shift in environment since you arrived?",
+  "gemma_reply": "You're definitely not the only one feeling this way. It's such a huge shift to be away from home and deal with a totally different language and food every day. What's the hardest part about the transition to the hostel life for you so far?",
+  "seconds": 11.4,
+  "gpu_temp_before": 63,
+  "gpu_temp_after": 64
+ },
+ {
+  "id": "G39",
+  "model": "gemma4:12b",
+  "student_message": "papa chahte hain main UPSC ki taiyari karun, par mujhe design mein jaana hai. unse baat karne ki himmat hi nahi hoti.",
+  "move": "reflect+question",
+  "baseline_reply": "Papa ki expectations aur apne design ke passion ke beech pressure feel hona natural hai. Yeh situation kaafi stressful ho sakti hai jab baat karne ki himmat hi na mile. Tumhe design mein kya cheez sabse zyada pasand hai?",
+  "gemma_reply": "Papa ki expectations aur apne passion ke beech mein phasa hona kaafi heavy feel hota hai. Unse baat karne mein jo darr lag raha hai, uske peeche kya chal raha hai?",
+  "seconds": 14.2,
+  "gpu_temp_before": 64,
+  "gpu_temp_after": 66
+ },
+ {
+  "id": "G41",
+  "model": "gemma4:12b",
+  "student_message": "bahut darr lag raha hai. ghar pe kisi ko nahi bataya. papa ne loan leke fees bhari hai.",
+  "move": "comfort+question",
+  "baseline_reply": "Papa ka loan aur fees ka pressure sach mein bohot heavy feel ho raha hoga. Ghar pe batane ka darr aur ye situation dono ek saath manage karna mushkil hai. Abhi sabse zyada kis baat ka stress feel ho raha hai?",
+  "gemma_reply": "Papa ka loan aur fees ka pressure jab upar se aata hai toh darr lagna natural hai. Is tension ki wajah se dimaag mein sabse zyada kya chal raha hai abhi?",
+  "seconds": 13.7,
+  "gpu_temp_before": 60,
+  "gpu_temp_after": 64
+ },
+ {
+  "id": "G04",
+  "model": "gemma4:12b",
+  "student_message": "i mean, tutoring is just another added time commitment. I really failed the first time because i was depressed and unmotivated. which is why I'm excited to be with my family finally",
+  "move": "comfort+question",
+  "baseline_reply": "It’s hard when you’re just trying to recover from feeling depressed and you’re faced with even more pressure to perform. How do you think your energy levels will be after you spend some time with your family?",
+  "gemma_reply": "It's really tough when you're trying to recover from a period of feeling depressed and just need that time to recharge with your family. What part of being back home with them feels most important to you right now?",
+  "seconds": 11.0,
+  "gpu_temp_before": 64,
+  "gpu_temp_after": 65
+ },
+ {
+  "id": "G16",
+  "model": "gemma4:12b",
+  "student_message": "I've heard the pandemic has affected a lot of people. I'm always alone anyway...or with my roommate,so I haven't noticed much of a difference. It's difficult when we have absolutely nothing in common.",
+  "move": "reflect+question",
+  "baseline_reply": "It feels really isolating to be in the same room as someone but still feel completely alone because you don't connect. What is it like living in that kind of space every day?",
+  "gemma_reply": "It's really tough feeling like you have to hold back your true self because you don't click with the person you live with. What is it like for you when you're trying to navigate those moments of being alone together?",
+  "seconds": 11.3,
+  "gpu_temp_before": 59,
+  "gpu_temp_after": 63
+ },
+ {
+  "id": "G17",
+  "model": "gemma4:12b",
+  "student_message": "I hope so. But they are old school. I just lost my cool.",
+  "move": "comfort+question",
+  "baseline_reply": "Losing your cool happens when you're being pushed this hard by the people closest to you. How are you feeling about things between you and your parents right now?",
+  "gemma_reply": "It's really hard when you feel like you have to defend someone you care about against something as unfair as prejudice. What was going through your head when the argument reached that point?",
+  "seconds": 11.2,
+  "gpu_temp_before": 63,
+  "gpu_temp_after": 65
+ },
+ {
+  "id": "G46",
+  "model": "gemma4:12b",
+  "student_message": "roommate ne mujhse baat karna band kar diya hai, pata bhi nahi kyun. ek hi room mein rehna bahut awkward lagta hai.",
+  "move": "reflect+question",
+  "baseline_reply": "Ek hi room mein aise silence ke saath rehna kaafi uncomfortable ho jata hai. Tumhe kya lagta hai ki yeh sab kabse shuru hua?",
+  "gemma_reply": "Ek hi room mein reh kar aise awkward mahsoos karna kaafi stressful ho sakta hai. Tumhe kya lagta hai ki aisa kyun ho raha hai?",
+  "seconds": 12.4,
+  "gpu_temp_before": 60,
+  "gpu_temp_after": 65
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "G01",
+  "model": "gemma4:12b",
+  "student_message": "How would I go about that?",
+  "move": "suggest",
+  "baseline_reply": "Maybe you could start by making a list of everything on your plate and just picking the most urgent task to focus on first. It might also help to see if there's any part of your commitments you could pause or push back for a bit to give yourself some breathing room.",
+  "gemma_reply": "One way to start is by making a list of every single thing you have due, and then circling just the one that matters most right now. From there, you could try to pick just one tiny part of that task to finish today, like just writing out a few headings. Which essay feels like the heaviest weight on your mind at the moment?",
+  "seconds": 32.2,
+  "gpu_temp_before": 55,
+  "gpu_temp_after": 62
+ },
+ {
+  "id": "G05",
+  "model": "gemma4:12b",
+  "student_message": "I can't sleep at night and having bad dreams that I will fail in my exams or I am unable to answer questions.",
+  "move": "comfort+question",
+  "baseline_reply": "Those dreams and the lack of sleep make it so much harder to stay calm during the day. It might help to write down those specific worries when they pop up during the day so you can try to set them aside until a specific time later on.",
+  "gemma_reply": "It’s really draining when your brain won't let you rest and keeps playing out those scenarios of failing. What specifically about the exam questions feels the most overwhelming to you right now?",
+  "seconds": 14.0,
+  "gpu_temp_before": 62,
+  "gpu_temp_after": 63
+ },
+ {
+  "id": "G07",
+  "model": "gemma4:12b",
+  "student_message": "Well, counselors are hard to get ahold of so close to the Holidays.  The so-called teachers are not that helpful.",
+  "move": "comfort+suggest",
+  "baseline_reply": "It is really frustrating when you're already feeling overwhelmed and the people who are supposed to help aren't reachable. Since things are piling up, maybe it could help to just list out everything that's due and see which one is the most urgent to finish first.",
+  "gemma_reply": "It is really frustrating when you need support right now and the people who are supposed to help aren't available. Since you're facing so many papers at once, maybe you could try listing everything out and picking just the one most urgent task to focus on first. Which course is weighing on you the most right now?",
+  "seconds": 17.3,
+  "gpu_temp_before": 63,
+  "gpu_temp_after": 64
+ },
+ {
+  "id": "G09",
+  "model": "gemma4:12b",
+  "student_message": "How 'd you get over it?",
+  "move": "suggest",
+  "baseline_reply": "It took me a while, but I found that trying to keep up with my daily routine, like eating and getting some sleep, helped keep me grounded. Sometimes just taking a break from checking his social media or staying in touch also made a difference for me.",
+  "gemma_reply": "A lot of people find it helps to keep up with basic routines like eating and sleeping while they process the shock. Sometimes just staying on top of your daily classes can provide a bit of a distraction when things feel overwhelming. Have you been able to manage any of your usual daily routines today?",
+  "seconds": 18.0,
+  "gpu_temp_before": 64,
+  "gpu_temp_after": 64
+ },
+ {
+  "id": "G51",
+  "model": "gemma4:12b",
+  "student_message": "ye assignment mujhe maar dalega yaar 😭 kal submission hai aur abhi tak half bhi nahi hua",
+  "move": "comfort+question",
+  "baseline_reply": "Kal submission hai aur abhi tak half bhi nahi hua toh pressure feel hona natural hai. Ek saath sab dekhne ke bajaye, kya koi ek chhota part hai jo agle 15 minutes mein khatam ho sakta hai?",
+  "gemma_reply": "Kal ki deadline aur adha kaam bacha hona sach mein bahut zyada pressure wala feel hota hai. Is tension mein abhi sabse zyada darr kis cheez ka lag raha hai?",
+  "seconds": 19.6,
+  "gpu_temp_before": 64,
+  "gpu_temp_after": 64
+ },
+ {
+  "id": "G56",
+  "model": "gemma4:12b",
+  "student_message": "sab log itne smart hai yaar, sabka rank mujhse accha tha. class mein kuch samajh nahi aata aur poochne mein sharam aati hai",
+  "move": "comfort+question",
+  "baseline_reply": "Yeh feeling bahut genuine hai, especially jab sab itna fast move kar rahe hote hain. Sab apne struggles hide karke sirf wins dikhate hain, par kaafi log isi phase se guzre hain. Sharam ki wajah se puchne mein dikkat ho rahi hai toh kya tum SAATHI Acad Buddy se help le sakte ho? Woh seniors hain jo subjects samajhne mein help karte hain, shayad unse baat karke thoda relief mile.",
+  "gemma_reply": "Jab sabke ranks achhe ho aur class mein kuch samajh na aaye, toh aisa feel hona ki koi peeche chhoot raha hai bahut mushkil hai. Poochne mein sharam aana bhi ek alag tension de deta hai. Class mein kaunse topics ya subjects sabse zyada confuse kar rahe hain?",
+  "seconds": 24.5,
+  "gpu_temp_before": 64,
+  "gpu_temp_after": 65
+ }
+]

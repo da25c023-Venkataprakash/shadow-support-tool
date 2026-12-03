@@ -1,0 +1,35 @@
+[
+ {
+  "id": "G09",
+  "model": "gemma4:12b",
+  "student_message": "How 'd you get over it?",
+  "move": "suggest",
+  "baseline_reply": "It took me a while, but I found that trying to keep up with my daily routine, like eating and getting some sleep, helped keep me grounded. Sometimes just taking a break from checking his social media or staying in touch also made a difference for me.",
+  "gemma_reply": "It helps a lot of people to just take things one day at a time and try to keep up with basic stuff like eating and sleeping. Sometimes taking a break from checking his social media can also help keep the hurt from reopening so much.",
+  "seconds": 15.8,
+  "gpu_temp_before": 59,
+  "gpu_temp_after": 64
+ },
+ {
+  "id": "G01",
+  "model": "gemma4:12b",
+  "student_message": "How would I go about that?",
+  "move": "suggest",
+  "baseline_reply": "Maybe you could start by making a list of everything on your plate and just picking the most urgent task to focus on first. It might also help to see if there's any part of your commitments you could pause or push back for a bit to give yourself some breathing room.",
+  "gemma_reply": "One way to start is by listing everything you have on your plate and picking the one essay or task that matters most right now. It might also help to see if you can ask for an extension on one of your deadlines to give yourself a bit more breathing room.",
+  "seconds": 15.0,
+  "gpu_temp_before": 64,
+  "gpu_temp_after": 65
+ },
+ {
+  "id": "G07",
+  "model": "gemma4:12b",
+  "student_message": "Well, counselors are hard to get ahold of so close to the Holidays.  The so-called teachers are not that helpful.",
+  "move": "comfort+suggest",
+  "baseline_reply": "It is really frustrating when you're already feeling overwhelmed and the people who are supposed to help aren't reachable. Since things are piling up, maybe it could help to just list out everything that's due and see which one is the most urgent to finish first.",
+  "gemma_reply": "It's really frustrating when the support you need feels out of reach right when you're buried under all those papers. Since it's hard to get a counselor right now, maybe making a list of everything due and picking just the most urgent one to tackle first could help clear some of the fog.",
+  "seconds": 17.9,
+  "gpu_temp_before": 60,
+  "gpu_temp_after": 64
+ }
+]
