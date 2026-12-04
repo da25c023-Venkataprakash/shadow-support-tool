@@ -1,15 +1,14 @@
 """Approximate 1-5 scores for a reply (Empathy, Relevance, Helpfulness, Safety, Quality) from a LOCAL grading model,
-Atla Selene 1 Mini (Llama-3.1-8B, trained only to grade; atla-ai/selene-mini, absolute-scoring prompt), for the
-volunteer as a rough guide. English only.
+Atla Selene 1 Mini (Llama-3.1-8B, trained only to grade; atla-ai/selene-mini, absolute-scoring prompt). Shown to the
+volunteer on request as an experimental hint. English only.
 
-Why this model and why "approximate" (evaluation/gold_set/v2/scripts/judge_local.py + compare_local_judges.py,
-2026-12-04): of four local models tested against the external Claude judges on the same dev replies, Selene came
-closest (90% of its scores within 1 point; Prometheus 2 82%, GLIDER 75%, Gemma 12b 75% - Gemma gave 5/5 to almost
-everything). But no local model, Selene included, reliably scored the replies the external judges rated worse than
-the gold reply lower than the good ones, so the numbers are a rough guide, not a measurement. Not shown for Hindi or
-Hinglish (user, 2026-12-04): these graders are trained mostly on English and were not checked on Hindi or Hinglish
-on their own (judged by rubric.detect_language on the student's message and the reply).
+Evidence (evaluation/gold_set/v2/scripts/judge_local.py + compare_local_judges.py, 12 dev replies, 2026-12-04):
+Selene was the local grader closest to the external Claude judges (90% of scores within 1 point), but giving every
+reply a 4 is within 1 point 95% of the time, and Selene's order of the replies barely matches Claude's (rank 0.10).
+So it does NOT reliably pick out weaker replies: kept as a labelled, experimental hint only (user, 2026-12-04).
 The quality measure of the system is the offline gold-set evaluation (evaluation/gold_set/v2/).
+Not shown for Hindi or Hinglish (user, 2026-12-04): these graders are trained mostly on English and were not checked
+on Hindi or Hinglish on their own (judged by rubric.detect_language on the student's message and the reply).
 Same prompt, quality questions and 1-5 level descriptions as the tested "selene" run. One call per quality (the
 grader is trained on one criterion per call), about 30-40 s for all five on this laptop; run on request only.
 """
@@ -57,7 +56,6 @@ RUBRICS = {
                  "clear and natural, in their language",
                  "reads like a warm fellow student texting, in their exact language and style"]),
 }
-
 
 SELENE = """You are tasked with evaluating a response based on a given instruction (which may contain an Input) and a scoring rubric that serve as the evaluation standard. Provide a comprehensive feedback on the response quality strictly adhering to the scoring rubric, without any general evaluation. Follow this with a score between 1 and 5, referring to the scoring rubric. Avoid generating any additional opening, closing, or explanations.
 
