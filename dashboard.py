@@ -109,6 +109,8 @@ CSS = """
 [class*="st-key-pick_"] { position: absolute; inset: 0; z-index: 3; }
 [class*="st-key-pick_"] div, [class*="st-key-pick_"] button { width: 100%; height: 100%; }
 [class*="st-key-pick_"] button { opacity: 0; cursor: pointer; }
+/* the row's text must not catch the click (clicking a name or the last message did nothing: user, 2026-12-04) */
+[class*="st-key-row_"] [data-testid="stHtml"], .chatrow, .chatrow * { pointer-events: none; user-select: none; }
 .chatrow { display: flex; gap: 12px; align-items: center; padding: 8px 10px; border-radius: 12px; }
 [class*="st-key-row_"]:hover .chatrow { background: #F4F4F5; }
 .chatrow .mid { flex: 1; min-width: 0; }
@@ -462,7 +464,7 @@ def reply_box(item, name, several=False):
              help="For messages like 'ok' or 'thanks'.")
     key = f"approx_{item['id']}"
     if c.button("Approximate score", key=f"approxbtn_{item['id']}", width="stretch", disabled=not text.strip(),
-                help="Experimental: a rough 1-5 score from a small local grading model. English only. It does not "
+                help="Beta: a rough 1-5 score from a small local grading model. English only. It does not "
                      "reliably tell weak replies from good ones, so your own judgement comes first. About half a minute."):
         with st.spinner("Scoring the reply (about 30-40 seconds)..."):
             try:
@@ -483,7 +485,8 @@ def show_approx(result, text):
         st.caption(result["skipped"])
         return
     old = " (for an earlier version of the reply, press the button again)" if result["text"] != text else ""
-    st.caption("Approximate score (experimental, local grader, English only). A rough hint, not a measure" + old)
+    section("Score 1-5 (beta)")
+    st.caption("Approximate score from a small local grader, English only. A rough hint, not a measure" + old)
     st.html(" · ".join(f"{esc(q)} <b>{s if s else '?'}</b>/5" for q, s in result["scores"].items()))
     with st.expander("Why these scores"):
         for q, why in result["reasons"].items():
@@ -708,6 +711,8 @@ def my_feedback():
 
 def show_feedback(fb):
     """fb: the feedback dict, or its JSON text from the DB."""
+    # named apart from the "Score 1-5 (beta)" box so the two are not mixed up (user, 2026-12-04)
+    section("Checklist feedback (MITR guidelines)")
     if not fb:
         st.caption("No feedback yet.")
         return
@@ -721,16 +726,21 @@ def show_feedback(fb):
     missed = [k for k, v in answers.items() if v == 0]
     important = [k for k in missed if k in MUST]
     n = len(passed) + len(partly) + len(missed)
-    st.progress((len(passed) + len(partly) / 2) / max(1, n),
-                text=f"{len(passed)} of {n} checks met" + (f", {len(partly)} partly" if partly else ""))
     if important:
         st.error("Important to fix: " + "; ".join(LABELS.get(k, k) for k in important))
     for note in fb.get("notes", []):
         st.warning(note)
+    # the tip comes first and the checks are called basic: the yes/no checks are lenient (they passed "yo wassup"
+    # to a "hi" 6 of 6, user 2026-12-04; caught 21 of 36 real fails in the rubric test), the tip is the useful part
+    # (eval/rubric_sample20_my_verdicts.md)
+    if fb.get("tip"):
+        st.info(f"Main suggestion: {fb['tip']}")
     if fb.get("good"):
         st.success(f"Good: {fb['good']}")
-    if fb.get("tip"):
-        st.info(f"Try: {fb['tip']}")
+    st.progress((len(passed) + len(partly) / 2) / max(1, n),
+                text=f"Basic checks: {len(passed)} of {n} met" + (f", {len(partly)} partly" if partly else ""))
+    st.caption("Basic checks are minimum standards (nothing wrong or harmful). Meeting all of them does not mean "
+               "the reply is as good as it could be: read the suggestion above.")
     with st.expander("All checks"):
         st.write("\n".join([f"- Missed{' (important)' if k in MUST else ''}: {LABELS.get(k, k)}" for k in missed] +
                            [f"- Partly: {LABELS.get(k, k)}" for k in partly] +

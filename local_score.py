@@ -5,7 +5,7 @@ volunteer on request as an experimental hint. English only.
 Evidence (evaluation/gold_set/v2/scripts/judge_local.py + compare_local_judges.py, 12 dev replies, 2026-12-04):
 Selene was the local grader closest to the external Claude judges (90% of scores within 1 point), but giving every
 reply a 4 is within 1 point 95% of the time, and Selene's order of the replies barely matches Claude's (rank 0.10).
-So it does NOT reliably pick out weaker replies: kept as a labelled, experimental hint only (user, 2026-12-04).
+So it does NOT reliably pick out weaker replies: kept in the dashboard as a labelled beta hint only (user, 2026-12-04). Future: volunteers rate real replies (no real chats to online judges), to check it on real data.
 The quality measure of the system is the offline gold-set evaluation (evaluation/gold_set/v2/).
 Not shown for Hindi or Hinglish (user, 2026-12-04): these graders are trained mostly on English and were not checked
 on Hindi or Hinglish on their own (judged by rubric.detect_language on the student's message and the reply).
