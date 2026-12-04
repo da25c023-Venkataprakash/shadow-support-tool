@@ -26,7 +26,6 @@ import streamlit as st
 
 from channels import send, is_telegram, TELEGRAM_PREFIX
 from feedback import LABELS, score_pending, score_reply
-from local_score import approx_score
 from rubric import MUST
 from storage import (load_sent, mark_sent, mark_ignored, get_moods, save_mood, get_history_before, save_feedback,
                      list_students, get_thread, get_student, save_student_notes, save_outgoing, get_running_summary)
@@ -454,40 +453,12 @@ def reply_box(item, name, several=False):
     text = st.text_area("Reply", value=item["draft_reply"] or "", key=f"draft_{item['id']}", height=110,
                         label_visibility="collapsed", placeholder=f"Write your reply to {name}...",
                         help="The bot's draft. Change anything before sending.")
-    a, b, c, _ = st.columns([1.1, 1.4, 1.6, 0.9])
+    a, b, _ = st.columns([1.1, 1.4, 2.5])
     if a.button("Send", key=f"send_{item['id']}", type="primary", icon=":material/send:", width="stretch",
                 disabled=not text.strip()):
         send_reply(item, text)
     b.button("No reply needed", key=f"ignore_{item['id']}", width="stretch", on_click=done_ignore, args=(item,),
              help="For messages like 'ok' or 'thanks'.")
-    key = f"approx_{item['id']}"
-    if c.button("Approximate score", key=f"approxbtn_{item['id']}", width="stretch", disabled=not text.strip(),
-                help="A rough 1-5 score from a small local grading model. English only. Not exact: "
-                     "use it as a hint, your own judgement comes first. Takes about half a minute."):
-        with st.spinner("Scoring the reply (about 30-40 seconds)..."):
-            try:
-                result = approx_score(item["message"], text, get_history_before(item["sender_id"], item["id"]))
-            except Exception as e:
-                result = {"error": str(e)}
-        st.session_state[key] = {"text": text, **result}
-    if key in st.session_state:
-        show_approx(st.session_state[key], text)
-
-
-def show_approx(result, text):
-    """The local grader's 1-5 scores for the reply text they were made for (local_score.py)."""
-    if result.get("error"):
-        st.caption(f"Approximate score failed: {result['error']}")
-        return
-    if result.get("skipped"):
-        st.caption(result["skipped"])
-        return
-    old = " (for an earlier version of the reply, press the button again)" if result["text"] != text else ""
-    st.caption("Approximate score, local grader, English only, not exact" + old)
-    st.html(" · ".join(f"{esc(q)} <b>{s if s else '?'}</b>/5" for q, s in result["scores"].items()))
-    with st.expander("Why these scores"):
-        for q, why in result["reasons"].items():
-            st.markdown(f"**{q}:** {why}")
 
 
 def next_student(item):
