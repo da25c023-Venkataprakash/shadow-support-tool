@@ -17,7 +17,6 @@ import hashlib
 import html
 import json
 import random
-import threading
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -25,19 +24,21 @@ from pathlib import Path
 import streamlit as st
 
 from channels import send, is_telegram, TELEGRAM_PREFIX
-from feedback import LABELS, score_pending, score_reply
+from feedback import LABELS, score_reply
 from local_score import approx_score
 from rubric import MUST
 from storage import (load_sent, mark_sent, mark_ignored, get_moods, save_mood, get_history_before, save_feedback,
                      list_students, get_thread, get_student, save_student_notes, save_outgoing, get_running_summary)
 
 MOODS = ["very low", "low", "mixed", "okay", "good"]  # same list as mood.py (not imported: it loads the model code)
-MOOD_COLOR = {"very low": "#F97316", "low": "#FB923C", "mixed": "#A3A3A3", "okay": "#34D399", "good": "#10B981"}
+# one scale from warm (low) to blue-green (good); not red, which means risk (2026-12-04 redesign)
+MOOD_COLOR = {"very low": "#C4572A", "low": "#E08A4F", "mixed": "#98A2B3", "okay": "#5B9BB5", "good": "#2D7A5F"}
 IST = timezone(timedelta(hours=5, minutes=30))
 WAITING = ("drafting", "pending", "failed")
 LOGO = Path(__file__).parent / "assets" / "mitr_logo.png"
-AVATAR_COLORS = [("#F59E7A", "#E8618C"), ("#FBC46B", "#F28C4B"), ("#8FB4FF", "#5B6CF0"), ("#7FD8A6", "#2FAE85"),
-                 ("#6FD3E3", "#2A93C9"), ("#C4A2F7", "#8B5CF6"), ("#F7A6C9", "#D9468C")]
+# muted avatar colours that sit well with the blue accent (one per student, by id); was bright pinks and purples
+AVATAR_COLORS = [("#7A93C2", "#5B7DB1"), ("#A68BC4", "#8E6BAF"), ("#D9A45A", "#C98A2B"), ("#8DB596", "#6E9B76"),
+                 ("#D08CA0", "#C26D86"), ("#6FA9BD", "#3F8FA8"), ("#B8916E", "#A47551")]
 FLAG_TEXT = {
     "abuse_disclosure": "The student may be telling you about harassment or abuse.",
     "classifier_failed": "The bot couldn't check this message. Read it carefully.",
@@ -63,123 +64,140 @@ steps and tell the coordinator, whatever the draft says."""
 
 CSS = """
 <style>
-:root { --tg: #3B82F6; --grad: linear-gradient(120deg, #22A6E8 0%, #3B82F6 50%, #7C5CE6 100%);
-        --ink: #0F1419; --muted: #707579; --line: #E4E8EC; --risk: #E53935; --soft: #EEF1F5; }
-.stApp { background: var(--soft); }
-[data-testid="stHeader"] { background: transparent; }
+/* Look of the 2008-2012 web, so it does not read as an "AI site" (user, 2026-12-04): system fonts at 13px, crisp
+   1px borders, small corners, no soft shadows or glowing halos. A mix, not a copy of one site's colours:
+   - boxes with a grey title strip and blue bold names (early Facebook),
+   - a light-blue header with tabs: white active tab, grey inactive ones (early Reddit),
+   - chat bubbles, light blue for our replies, small square pictures (early Skype).
+   Red only for risk, yellow notice boxes for warnings. Same blue in .streamlit/config.toml. */
+:root { --accent: #2D5FAA; --accent-dark: #1F4787; --link: #2D5FAA; --head: #DCE8F6; --head-line: #9DB7D9;
+        --strip: #EEF1F6; --ink: #222; --muted: #6B7280; --line: #C5CEDC; --line-soft: #E1E6EE; --bg: #EEF0F4;
+        --card: #FFFFFF; --hover: #F2F5FA; --mine: #DDEEFB; --mine-line: #B3D3EE;
+        --risk: #C62828; --risk-soft: #FDECEC; --warn: #6B5300; --warn-soft: #FFF9D7; --warn-line: #E2C822;
+        --tg: var(--accent); --grad: var(--accent); }
+.stApp, .stApp button, .stApp input, .stApp textarea, .chatrow, .b, .brand, .sec, .who, .summary {
+  font-family: "Lucida Grande", Tahoma, Verdana, "Segoe UI", Arial, sans-serif; }
+.stApp { background: var(--bg); }
+.stApp p, .stApp li { font-size: 13.5px; }
+[data-testid="stHeader"] { display: none; }
 [data-testid="stToolbar"] { display: none; }
-[data-testid="stMainBlockContainer"] { padding-top: 1.2rem; padding-bottom: 1rem; max-width: 1560px; }
+[data-testid="stMainBlockContainer"] { padding-top: 0.6rem; padding-bottom: 1rem; max-width: 1500px; }
 
-/* top bar */
-.st-key-topbar { background: var(--grad); border-radius: 18px; padding: 12px 20px;
-                 box-shadow: 0 10px 28px rgba(59, 130, 246, .28); }
-.st-key-topbar p, .st-key-topbar span, .st-key-topbar div { color: #fff; }
-.brand { display: flex; align-items: center; gap: 12px; }
-.brand .t1 { font-size: 20px; font-weight: 750; color: #fff; line-height: 1.15; }
-.chip { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600;
-        background: rgba(255,255,255,.22); color: #fff; margin-right: 6px; }
-.chip.risk { background: #FFEBEE; color: #C62828; }
-.st-key-topbar [data-testid="stPageLink"] a { border-radius: 999px; padding: 7px 16px; justify-content: center;
-                                               background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.3); }
-.st-key-topbar [data-testid="stPageLink"] a:hover { background: rgba(255,255,255,.26); }
+/* header: light blue strip with tabs */
+.st-key-topbar { background: var(--head); border: 1px solid var(--head-line); border-radius: 3px; padding: 6px 12px 0; }
+.brand { display: flex; align-items: center; gap: 10px; padding-bottom: 6px; }
+.brand .t1 { font-size: 17px; font-weight: bold; color: #1D3557; }
+.brand .t1 b { color: var(--accent); }
+.chip { display: inline-block; padding: 0 6px; border-radius: 2px; font-size: 11px; font-weight: bold;
+        background: #fff; color: var(--accent); border: 1px solid var(--head-line); margin-right: 5px; }
+.chip.risk { background: var(--risk); color: #fff; border-color: var(--risk); }
+.st-key-topbar [data-testid="stPageLink"] a { border-radius: 3px 3px 0 0; padding: 5px 14px; justify-content: center;
+  background: #EEF3FA; border: 1px solid var(--head-line); border-bottom: none; margin-top: 4px; }
+.st-key-topbar [data-testid="stPageLink"] a * { color: var(--accent) !important; font-weight: bold; font-size: 13px; }
+.st-key-topbar [data-testid="stPageLink"] a:hover { background: #fff; }
 [class*="st-key-nav_on"] [data-testid="stPageLink"] a { background: #fff !important; }
-[class*="st-key-nav_on"] [data-testid="stPageLink"] a * { color: #3B5BDB !important; font-weight: 700; }
-.st-key-topbar button { background: rgba(255,255,255,.14) !important; border: 1px solid rgba(255,255,255,.35) !important;
-                        border-radius: 999px !important; color: #fff !important; }
-.testbar { background: #FEF3C7; color: #92400E; border-radius: 12px; padding: 8px 14px; font-size: 14px; margin-top: 8px; }
+[class*="st-key-nav_on"] [data-testid="stPageLink"] a * { color: #1D3557 !important; }
+.st-key-topbar button { white-space: nowrap; }
+.st-key-emergency button { background: linear-gradient(#E04B4B, #C62828) !important; border: 1px solid #9E1F1F !important;
+                           color: #fff !important; }
+.st-key-emergency button * { color: #fff !important; }
 
-/* panels */
-.st-key-panel_list, .st-key-panel_chat, .st-key-panel_info, .st-key-panel_page {
-  background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 12px 14px;
-  box-shadow: 0 2px 12px rgba(17, 24, 39, .05); }
-.sec { font-size: 11.5px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); font-weight: 700;
-       margin: 10px 2px 2px; }
-.empty { color: var(--muted); font-size: 14px; padding: 6px 2px; }
+/* boxes with a grey title strip */
+.st-key-panel_list, .st-key-panel_chat, .st-key-panel_info, .st-key-panel_page, [class*="st-key-fbcard_"] {
+  background: var(--card); border: 1px solid var(--line); border-radius: 3px; padding: 8px 10px; box-shadow: none; }
+.sec { font-size: 12px; font-weight: bold; color: #333; background: var(--strip); border: 1px solid var(--line-soft);
+       border-radius: 2px; padding: 4px 8px; margin: 10px 0 6px; }
+.empty { color: var(--muted); font-size: 13px; padding: 6px 2px; }
+.summary { font-size: 13px; color: var(--ink); line-height: 1.5; }
+[data-testid="stExpander"] details { border-radius: 3px !important; border-color: var(--line) !important; }
+[data-testid="stAlert"] { border-radius: 3px !important; }
 
-/* profile pictures */
-.dp { width: 34px; height: 34px; border-radius: 50%; flex: none; display: flex; align-items: center; justify-content: center;
-      color: #fff; font-weight: 600; font-size: 14px; overflow: hidden; }
-.dp.big { width: 50px; height: 50px; font-size: 19px; }
+/* pictures: small squares */
+.dp { width: 32px; height: 32px; border-radius: 3px; flex: none; display: flex; align-items: center; justify-content: center;
+      color: #fff; font-weight: bold; font-size: 13px; overflow: hidden; border: 1px solid rgba(0, 0, 0, .12); }
+.dp.big { width: 40px; height: 40px; font-size: 15px; }
 .dp.ghost { visibility: hidden; }
 .dp img { width: 100%; height: 100%; object-fit: cover; background: #fff; }
-.dp.mitr { background: var(--grad); }
+.dp.mitr { background: var(--accent); }
 
-/* chat list (messenger style); an invisible button lies over each row to open it */
+/* chat list; an invisible button lies over each row to open it */
 [class*="st-key-row_"] { position: relative; gap: 0; }
-[class*="st-key-pick_"] { position: absolute; inset: 0; z-index: 3; }
-[class*="st-key-pick_"] div, [class*="st-key-pick_"] button { width: 100%; height: 100%; }
+/* the button was only as wide as its hidden label, so only the picture opened the chat (user, 2026-12-04) */
+[class*="st-key-pick_"] { position: absolute; inset: 0; z-index: 3; width: 100% !important; }
+[class*="st-key-pick_"] div, [class*="st-key-pick_"] button { width: 100% !important; height: 100% !important; }
 [class*="st-key-pick_"] button { opacity: 0; cursor: pointer; }
 /* the row's text must not catch the click (clicking a name or the last message did nothing: user, 2026-12-04) */
 [class*="st-key-row_"] [data-testid="stHtml"], .chatrow, .chatrow * { pointer-events: none; user-select: none; }
-.chatrow { display: flex; gap: 12px; align-items: center; padding: 8px 10px; border-radius: 12px; }
-[class*="st-key-row_"]:hover .chatrow { background: #F4F4F5; }
+.chatrow { display: flex; gap: 10px; align-items: center; padding: 7px 6px; border-bottom: 1px solid var(--line-soft); }
+[class*="st-key-row_"]:hover .chatrow { background: var(--hover); }
+.chatrow.active, [class*="st-key-row_"]:hover .chatrow.active { background: #E3ECF8; box-shadow: inset 3px 0 0 var(--accent); }
 .chatrow .mid { flex: 1; min-width: 0; }
 .chatrow .top, .chatrow .bot { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
-.chatrow .name { font-weight: 600; font-size: 15px; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.chatrow .time { font-size: 12px; color: #8E9BA7; flex: none; }
-.chatrow .prev { font-size: 14px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.chatrow .risktxt { color: var(--risk); font-weight: 600; }
-.chatrow .badge { background: var(--tg); color: #fff; border-radius: 999px; min-width: 22px; height: 22px; font-size: 12.5px;
-                  font-weight: 600; display: flex; align-items: center; justify-content: center; padding: 0 6px; flex: none; }
+.chatrow .name { font-weight: bold; font-size: 13px; color: var(--link); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chatrow .time { font-size: 11px; color: var(--muted); flex: none; }
+.chatrow .prev { font-size: 12px; color: #555; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chatrow .risktxt { color: var(--risk); font-weight: bold; }
+.chatrow .badge { background: var(--accent); color: #fff; border-radius: 2px; min-width: 18px; height: 17px; font-size: 11px;
+                  font-weight: bold; display: flex; align-items: center; justify-content: center; padding: 0 4px; flex: none; }
 .chatrow.risk .badge { background: var(--risk); }
-.chatrow.active, [class*="st-key-row_"]:hover .chatrow.active { background: var(--grad); }
-.chatrow.active .name, .chatrow.active .time, .chatrow.active .prev, .chatrow.active .risktxt { color: #fff; }
-.chatrow.active .badge { background: #fff; color: var(--tg); }
 
-/* buttons */
-[data-testid="stBaseButton-primary"] { background: var(--grad) !important; border: none !important; color: #fff !important;
-                                       border-radius: 12px !important; font-weight: 650; }
-[data-testid="stBaseButton-primary"]:hover { filter: brightness(1.07); }
-[data-testid="stBaseButton-secondary"] { border-radius: 12px; }
+/* buttons: small, slightly glossy, 3px corners; pressed = pushed in */
+[data-testid^="stBaseButton"] { border-radius: 3px !important; font-weight: bold; font-size: 13px; min-height: 32px;
+                                box-shadow: none; transition: none; }
+[data-testid="stBaseButton-primary"], [data-testid="stBaseButton-primaryFormSubmit"] {
+  background: linear-gradient(#4A78C2, var(--accent)) !important; border: 1px solid var(--accent-dark) !important; color: #fff !important; }
+[data-testid="stBaseButton-primary"]:not(:disabled):hover, [data-testid="stBaseButton-primaryFormSubmit"]:not(:disabled):hover {
+  background: linear-gradient(#5584CC, #3468B6) !important; }
+[data-testid="stBaseButton-secondary"], [data-testid="stBaseButton-secondaryFormSubmit"] {
+  background: linear-gradient(#FFFFFF, #ECEFF4) !important; border: 1px solid #A9B4C6 !important; color: #333 !important; }
+[data-testid="stBaseButton-secondary"]:not(:disabled):hover, [data-testid="stBaseButton-secondaryFormSubmit"]:not(:disabled):hover {
+  background: linear-gradient(#FFFFFF, #E2E7EF) !important; border-color: #8C99AE !important; }
+[data-testid^="stBaseButton"]:not(:disabled):active { box-shadow: inset 0 1px 3px rgba(0, 0, 0, .25) !important; }
+.st-key-emergency button:hover { background: linear-gradient(#E85A5A, #B71C1C) !important; }
 
-/* chat */
-.who { display: flex; align-items: center; gap: 12px; padding: 2px 2px 10px; }
-.who .n { font-weight: 700; font-size: 17px; color: var(--ink); }
-.who .c { font-size: 13px; color: var(--muted); }
-.chatbox { height: 420px; overflow-y: auto; display: flex; flex-direction: column-reverse; gap: 3px; padding: 12px 14px;
-           border-radius: 14px; background-color: #E6ECF8;
-           background-image: radial-gradient(circle at 25% 25%, rgba(124, 92, 230, .10) 2px, transparent 2.5px),
-                             radial-gradient(circle at 75% 75%, rgba(34, 166, 232, .10) 2px, transparent 2.5px),
-                             linear-gradient(165deg, #EAF3FC 0%, #E7E9FA 55%, #EEE8FA 100%);
-           background-size: 28px 28px, 28px 28px, 100% 100%; }
+/* chat, messenger-window style */
+.who { display: flex; align-items: center; gap: 10px; padding: 4px 4px 8px; margin-bottom: 8px; border-bottom: 1px solid var(--line-soft); }
+.who .n { font-weight: bold; font-size: 15px; color: var(--link); }
+.who .c { font-size: 12px; color: var(--muted); }
+.chatbox { height: 420px; overflow-y: auto; display: flex; flex-direction: column-reverse; gap: 3px; padding: 10px 12px;
+           border-radius: 2px; background: #F7F9FC; border: 1px solid var(--line); }
 .chatbox.short { height: auto; max-height: 360px; }
 .row { display: flex; align-items: flex-end; gap: 8px; }
 .row.out { justify-content: flex-end; }
 .row.last { margin-bottom: 6px; }
-.b { max-width: 72%; padding: 6px 10px 7px 11px; border-radius: 15px; font-size: 15px; line-height: 1.4; color: #000;
-     background: #fff; box-shadow: 0 1px 1px rgba(16, 35, 47, .15); }
+.b { max-width: 72%; padding: 6px 10px 7px; border-radius: 6px; font-size: 13.5px; line-height: 1.45; color: var(--ink);
+     background: #fff; border: 1px solid var(--line); }
 .b::after { content: ""; display: block; clear: both; }
 .b .x { white-space: pre-wrap; word-wrap: break-word; }
-.b.out { background: linear-gradient(135deg, #DCEEFF 0%, #E6E1FF 100%); }
-.row.in.last .b { border-bottom-left-radius: 4px; }
-.row.out.last .b { border-bottom-right-radius: 4px; }
-.b.new { box-shadow: 0 0 0 2px var(--tg); }
-.b.risk { box-shadow: 0 0 0 2px var(--risk); }
-.t { float: right; margin: 7px -3px -4px 12px; font-size: 11.5px; color: #8E9BA7; white-space: nowrap; }
-.b.out .t { color: #5B6CF0; }
+.b.out { background: var(--mine); border-color: var(--mine-line); }
+.b.new { border: 1px solid var(--accent); box-shadow: inset 3px 0 0 var(--accent); }
+.b.risk { border: 1px solid var(--risk); box-shadow: inset 3px 0 0 var(--risk); }
+.t { float: right; margin: 6px -3px -4px 12px; font-size: 10.5px; color: var(--muted); white-space: nowrap; }
+.b.out .t { color: #4A6E92; }
 .tick { margin-left: 3px; letter-spacing: -2px; padding-right: 2px; font-style: normal; }
-.tag { font-size: 11.5px; font-weight: 600; color: var(--tg); margin-bottom: 2px; }
+.tag { font-size: 11px; font-weight: bold; color: var(--accent); margin-bottom: 2px; }
 .b.risk .tag { color: var(--risk); }
-.day { display: flex; justify-content: center; margin: 8px 0 6px; }
-.day span { background: rgba(91, 108, 240, .55); color: #fff; border-radius: 999px; font-size: 12.5px; font-weight: 500;
-            padding: 3px 11px; }
-.st-key-emergency button { background: var(--risk); border-color: var(--risk); color: #fff; }
-.riskbar { background: var(--risk); color: #fff; border-radius: 12px; padding: 10px 14px; font-weight: 600; margin: 8px 0 2px; }
-.flagbar { background: #FFF7ED; color: #9A3412; border: 1px solid #FDBA74; border-radius: 12px; padding: 9px 14px;
-           margin: 8px 0 2px; font-size: 14px; }
-.replyto { font-size: 13px; color: var(--muted); margin: 8px 0 2px; }
+.day { display: flex; justify-content: center; margin: 8px 0 6px; border-top: 1px solid var(--line-soft); }
+.day span { background: #F7F9FC; color: var(--muted); font-size: 11px; font-weight: bold; padding: 0 8px; margin-top: -8px; }
+.riskbar { background: var(--risk-soft); color: var(--risk); border: 1px solid #E8A5A5; border-radius: 2px;
+           padding: 8px 12px; font-weight: bold; font-size: 13px; margin: 8px 0 2px; }
+.flagbar { background: var(--warn-soft); color: var(--warn); border: 1px solid var(--warn-line); border-radius: 2px;
+           padding: 7px 12px; margin: 8px 0 2px; font-size: 13px; }
+.replyto { font-size: 12px; color: var(--muted); margin: 8px 0 2px; }
 .replyto b { color: var(--ink); }
-[data-testid="stTextArea"] textarea { border-radius: 14px; font-size: 15px; }
+[data-testid="stTextArea"] textarea { border-radius: 2px; font-size: 13.5px; }
+[data-testid="stTextArea"] [data-baseweb="textarea"], [data-testid="stTextInput"] [data-baseweb="input"] {
+  border: 1px solid #A9B4C6 !important; border-radius: 2px !important; background: #fff; }
 
 /* info panel */
-.moodpill { display: inline-block; padding: 5px 14px; border-radius: 999px; color: #fff; font-weight: 700; font-size: 15px; }
-.dots { display: flex; gap: 6px; margin: 8px 0 2px; }
-.dot { width: 22px; height: 22px; border-radius: 6px; }
-.dotlbl { display: flex; gap: 6px; font-size: 10px; color: var(--muted); }
-.dotlbl span { width: 22px; text-align: center; }
-.note { font-size: 13px; color: #9A3412; background: #FFF7ED; border-radius: 10px; padding: 6px 10px; margin-top: 6px; }
-.summary { font-size: 14px; color: var(--ink); line-height: 1.45; }
-[data-testid="stMetricValue"] { font-size: 26px; font-weight: 700; color: #3B5BDB; }
+.moodpill { display: inline-block; padding: 2px 10px; border-radius: 2px; color: #fff; font-weight: bold; font-size: 13px; }
+.dots { display: flex; gap: 5px; margin: 8px 0 2px; }
+.dot { width: 20px; height: 20px; border-radius: 2px; border: 1px solid rgba(0, 0, 0, .1); }
+.dotlbl { display: flex; gap: 5px; font-size: 10px; color: var(--muted); }
+.dotlbl span { width: 20px; text-align: center; }
+.note { font-size: 12px; color: var(--warn); background: var(--warn-soft); border: 1px solid var(--warn-line); border-radius: 2px;
+        padding: 5px 8px; margin-top: 6px; }
+[data-testid="stMetricValue"] { font-size: 22px; font-weight: bold; color: var(--accent); }
 </style>
 """
 
@@ -235,20 +253,16 @@ def label(s):
     return f"{s['name']} ({raw_id(s['sender_id'])})" if s["name"] else raw_id(s["sender_id"])
 
 
-def test_mode():
-    return st.session_state.get("test_mode", False)
-
-
 def esc(text):
     return html.escape(text or "")
 
 
 def dp(name, key, size=""):
-    """A round profile picture with the student's initials, in a colour that stays the same for each student."""
+    """A square profile picture with the student's initials, in a colour that stays the same for each student."""
     top, bottom = AVATAR_COLORS[int(hashlib.md5(key.encode()).hexdigest(), 16) % len(AVATAR_COLORS)]
     words = (name or "?").split()
     initials = (words[0][0] + (words[1][0] if len(words) > 1 else "")).upper()
-    return f'<div class="dp {size}" style="background:linear-gradient(180deg,{top},{bottom})">{esc(initials)}</div>'
+    return f'<div class="dp {size}" style="background:{bottom}">{esc(initials)}</div>'
 
 
 def mitr_dp(size=""):
@@ -325,8 +339,8 @@ def topbar(pages, current):
     chips = (f'<span class="chip">{waiting} waiting</span>'
              + (f'<span class="chip risk">{risk} at risk</span>' if risk else ""))
     with st.container(key="topbar"):
-        brand, nav, tools = st.columns([2.3, 3, 1.4], vertical_alignment="center")
-        brand.html(f'<div class="brand">{mitr_dp("big")}<div><div class="t1">MITR Volunteer Desk</div>'
+        brand, nav, tools = st.columns([2, 2.8, 2.4], vertical_alignment="center")  # tools was 1.4: labels cut off
+        brand.html(f'<div class="brand">{mitr_dp("big")}<div><div class="t1"><b>MITR</b> Volunteer Desk</div>'
                    f'<div>{chips}</div></div></div>')
         with nav:
             for col, p in zip(st.columns(len(pages)), pages):
@@ -338,12 +352,13 @@ def topbar(pages, current):
         with help_col.popover("Help", icon=":material/help:", width="stretch"):
             st.markdown(HELP)
         with set_col.popover("Settings", icon=":material/settings:", width="stretch"):
-            st.toggle("Test mode (don't send to the student)", key="test_mode",
-                      help="Send saves the reply as sent, but nothing goes to WhatsApp or Telegram.")
+            # "Test mode" removed 2026-12-04 (user): a reply saved in test mode showed in the chat as sent, but the
+            # student never got it, and the next drafts read it as said. Testing is done from our own Telegram.
+            st.toggle("Show beta score (experimental)", key="show_beta",
+                      help="Adds an 'Approximate score' button under each draft: a rough 1-5 score from a small "
+                           "local model, English only. Tested: not reliable enough to trust (see local_score.py).")
             st.toggle("Show test chats", key="show_tests",
                       help="Chats from test scripts (IDs starting with test_). Hidden, not deleted.")
-    if test_mode():
-        st.html('<div class="testbar">Test mode is on: replies are saved but not sent to students.</div>')
 
 
 # ---------------- Inbox ----------------
@@ -369,7 +384,7 @@ def chat_row(s):
         st.html(f'<div class="{cls}">{dp(name, sid, "big")}<div class="mid"><div class="top"><span class="name">'
                 f'{esc(name)}</span><span class="time">{list_time(s["last"])}</span></div><div class="bot">'
                 f'<span class="prev">{preview}</span>{badge}</div></div></div>')
-        st.button(f"Open {name}", key=f"pick_{sid}", on_click=pick, args=(sid,))
+        st.button(f"Open {name}", key=f"pick_{sid}", on_click=pick, args=(sid,), width="stretch")
 
 
 def student_list(waiting, replied):
@@ -427,7 +442,7 @@ def chat(sender_id):
             text = st.text_input("Write to this student", placeholder="Write a message, e.g. a check-in: 'Hey, how did the viva go?'",
                                  label_visibility="collapsed")
             if st.form_submit_button("Send", icon=":material/send:", type="primary") and text.strip():
-                result = {} if test_mode() else send(sender_id, text)
+                result = send(sender_id, text)
                 if "error" in result:
                     st.error(f"{channel(sender_id)} didn't send it: {result['error'].get('message')}")
                 else:
@@ -456,6 +471,7 @@ def reply_box(item, name, several=False):
     text = st.text_area("Reply", value=item["draft_reply"] or "", key=f"draft_{item['id']}", height=110,
                         label_visibility="collapsed", placeholder=f"Write your reply to {name}...",
                         help="The bot's draft. Change anything before sending.")
+    beta = st.session_state.get("show_beta", False)  # Settings switch, off by default
     a, b, c, _ = st.columns([1.1, 1.4, 1.6, 0.9])
     if a.button("Send", key=f"send_{item['id']}", type="primary", icon=":material/send:", width="stretch",
                 disabled=not text.strip()):
@@ -463,7 +479,7 @@ def reply_box(item, name, several=False):
     b.button("No reply needed", key=f"ignore_{item['id']}", width="stretch", on_click=done_ignore, args=(item,),
              help="For messages like 'ok' or 'thanks'.")
     key = f"approx_{item['id']}"
-    if c.button("Approximate score", key=f"approxbtn_{item['id']}", width="stretch", disabled=not text.strip(),
+    if beta and c.button("Approximate score", key=f"approxbtn_{item['id']}", width="stretch", disabled=not text.strip(),
                 help="Beta: a rough 1-5 score from a small local grading model. English only. It does not "
                      "reliably tell weak replies from good ones, so your own judgement comes first. About half a minute."):
         with st.spinner("Scoring the reply (about 30-40 seconds)..."):
@@ -472,7 +488,7 @@ def reply_box(item, name, several=False):
             except Exception as e:
                 result = {"error": str(e)}
         st.session_state[key] = {"text": text, **result}
-    if key in st.session_state:
+    if beta and key in st.session_state:
         show_approx(st.session_state[key], text)
 
 
@@ -507,8 +523,8 @@ def done_ignore(item):
 
 
 def send_reply(item, text, feedback=None):
-    """Sends (unless test mode), marks it sent, keeps the training feedback if there is one, opens the next student."""
-    result = {} if test_mode() else send(item["sender_id"], text)
+    """Sends, marks it sent, keeps the training feedback if there is one, opens the next student."""
+    result = send(item["sender_id"], text)
     if "error" in result:
         st.error(f"{channel(item['sender_id'])} didn't send it: {result['error'].get('message', result)}")
         return
@@ -517,7 +533,7 @@ def send_reply(item, text, feedback=None):
         save_feedback(item["id"], json.dumps(feedback, ensure_ascii=False))
     st.session_state.pop(f"check_{item['id']}", None)
     next_student(item)
-    st.toast("Reply sent" if not test_mode() else "Saved (test mode, not sent)", icon=":material/check_circle:")
+    st.toast("Reply sent", icon=":material/check_circle:")
     st.rerun()
 
 
@@ -621,76 +637,140 @@ def shown(m):
     return {"direction": m["direction"], "content": m["content"], "received_at": m["received_at"]}
 
 
+GOLD_FILE = Path(__file__).parent / "evaluation" / "gold_set" / "v2" / "gold_set_100.json"
+
+
+@st.cache_data
+def training_cases():
+    """The gold set: 100 student messages (ESConv or written for IIT Madras, no real students) with a checked
+    example reply - used here to train volunteers, never to change the bot."""
+    return json.loads(GOLD_FILE.read_text(encoding="utf-8"))
+
+
 def practice():
-    """Practice on past real messages: the bot's draft and what was actually sent stay hidden until the check."""
     with st.container(key="panel_page"):
-        section("Practice on past messages · nothing is sent")
-        past = [p for p in load_sent(limit=200) if p["draft_reply"]]
-        if not past:
-            st.html('<div class="empty">No past messages to practise on yet.</div>')
-            return
-        if "practice_id" not in st.session_state or all(p["id"] != st.session_state.practice_id for p in past):
-            st.session_state.practice_id = random.choice(past)["id"]
-        item = next(p for p in past if p["id"] == st.session_state.practice_id)
-        history = get_history_before(item["sender_id"], item["id"], limit=6)  # what the feedback model gets
-        earlier = [shown(m) for m in get_thread(item["sender_id"], limit=80) if m["id"] < item["id"]][-6:]
-        name = get_student(item["sender_id"])["name"] or "Student"
-        st.html(chat_html(earlier + [{"direction": "incoming", "content": item["message"], "status": "pending",
-                                      "received_at": item["received_at"], "note": "the message to answer"}],
-                          name, item["sender_id"], short=True))
-        key = f"practice_{item['id']}"
-        if key not in st.session_state:
-            own = st.text_area("What would you reply?", key=f"pown_{item['id']}", height=110, label_visibility="collapsed",
-                               placeholder="What would you reply? The bot's draft and the real reply are shown after the check.")
-            a, b, _ = st.columns([1.2, 1.2, 3])
-            if a.button("Check my reply", type="primary", disabled=not own.strip(), width="stretch"):
-                st.session_state[key] = check(item["message"], own, history, bool(item["flagged"]))
-                st.rerun()
+        source = st.segmented_control("Practise on", ["Training cases", "Past messages"], default="Training cases",
+                                      key="practice_source", label_visibility="collapsed")
+        if source == "Past messages":
+            practice_past()
         else:
-            fb = st.session_state[key]
-            mine, others = st.columns(2)
-            with mine:
-                section("Your reply")
-                st.write(fb["practice_reply"])
-                show_feedback(fb)
-            with others:
-                section("The bot's draft")
-                st.write(item["draft_reply"])
-                section("What the volunteer actually sent")
-                st.write(item["sent_reply"])
-            b = st.columns([1.2, 1.2, 3])[1]
-        if b.button("Next message", icon=":material/arrow_forward:", width="stretch"):
-            st.session_state.pop(key, None)
-            st.session_state.practice_id = random.choice(past)["id"]
+            practice_cases()
+
+
+def practice_cases():
+    """Practice on the gold set (user, 2026-12-04): write a reply, get feedback, then see the example reply."""
+    section("Training cases · made-up student messages with an example reply · nothing is sent")
+    cases = training_cases()
+    if st.session_state.get("case_id") not in {c["id"] for c in cases}:
+        st.session_state.case_id = random.choice(cases)["id"]
+    case = next(c for c in cases if c["id"] == st.session_state.case_id)
+    history = [{"direction": "incoming" if t["speaker"] == "student" else "outgoing", "content": t["text"]}
+               for t in case["history"]]
+    risky = case.get("risk", "none") not in ("none", "", None)
+    st.html(chat_html([dict(m, received_at=None) for m in history[-6:]]
+                      + [{"direction": "incoming", "content": case["student_message"], "status": "pending",
+                          "flagged": risky, "received_at": None, "note": "the message to answer"}],
+                      "Student", case["id"], short=True))
+    key = f"casefb_{case['id']}"
+    if key not in st.session_state:
+        own = st.text_area("What would you reply?", key=f"cown_{case['id']}", height=110, label_visibility="collapsed",
+                           placeholder="What would you reply? The example reply is shown after the check.")
+        a, b, _ = st.columns([1.2, 1.2, 3])
+        if a.button("Check my reply", type="primary", disabled=not own.strip(), width="stretch", key="case_check"):
+            st.session_state[key] = check(case["student_message"], own, history[-10:], risky)
             st.rerun()
+    else:
+        fb = st.session_state[key]
+        mine, example = st.columns(2)
+        with mine:
+            section("Your reply")
+            st.write(fb["practice_reply"])
+            show_feedback(fb)
+        with example:
+            section("Example reply")
+            st.write(case["gold_reply"])
+            st.caption("One good way to answer, checked by people - not the only right one.")
+        b = st.columns([1.2, 1.2, 3])[1]
+    if b.button("Next case", icon=":material/arrow_forward:", width="stretch", key="case_next"):
+        st.session_state.pop(key, None)
+        st.session_state.case_id = random.choice(cases)["id"]
+        st.rerun()
+
+
+def practice_past():
+    """Practice on past real messages: the bot's draft and what was actually sent stay hidden until the check."""
+    section("Past messages · nothing is sent")
+    past = [p for p in load_sent(limit=200) if p["draft_reply"]]
+    if not past:
+        st.html('<div class="empty">No past messages to practise on yet.</div>')
+        return
+    if "practice_id" not in st.session_state or all(p["id"] != st.session_state.practice_id for p in past):
+        st.session_state.practice_id = random.choice(past)["id"]
+    item = next(p for p in past if p["id"] == st.session_state.practice_id)
+    history = get_history_before(item["sender_id"], item["id"], limit=6)  # what the feedback model gets
+    earlier = [shown(m) for m in get_thread(item["sender_id"], limit=80) if m["id"] < item["id"]][-6:]
+    name = get_student(item["sender_id"])["name"] or "Student"
+    st.html(chat_html(earlier + [{"direction": "incoming", "content": item["message"], "status": "pending",
+                                  "received_at": item["received_at"], "note": "the message to answer"}],
+                      name, item["sender_id"], short=True))
+    key = f"practice_{item['id']}"
+    if key not in st.session_state:
+        own = st.text_area("What would you reply?", key=f"pown_{item['id']}", height=110, label_visibility="collapsed",
+                           placeholder="What would you reply? The bot's draft and the real reply are shown after the check.")
+        a, b, _ = st.columns([1.2, 1.2, 3])
+        if a.button("Check my reply", type="primary", disabled=not own.strip(), width="stretch"):
+            st.session_state[key] = check(item["message"], own, history, bool(item["flagged"]))
+            st.rerun()
+    else:
+        fb = st.session_state[key]
+        mine, others = st.columns(2)
+        with mine:
+            section("Your reply")
+            st.write(fb["practice_reply"])
+            show_feedback(fb)
+        with others:
+            section("The bot's draft")
+            st.write(item["draft_reply"])
+            section("What the volunteer actually sent")
+            st.write(item["sent_reply"])
+        b = st.columns([1.2, 1.2, 3])[1]
+    if b.button("Next message", icon=":material/arrow_forward:", width="stretch"):
+        st.session_state.pop(key, None)
+        st.session_state.practice_id = random.choice(past)["id"]
+        st.rerun()
 
 
 # ---------------- My feedback ----------------
-@st.fragment(run_every=10)  # feedback appears as each reply is scored
+def feedback_for(item):
+    """Checklist feedback for one sent reply, saved with it (the per-reply button on My feedback)."""
+    with st.spinner("Checking this reply (about 30 seconds)..."):
+        try:
+            fb = score_reply(item["message"], item["sent_reply"], get_history_before(item["sender_id"], item["id"]),
+                             bool(item["flagged"]))
+        except Exception as e:
+            fb = {"error": str(e)}
+    save_feedback(item["id"], json.dumps(fb, ensure_ascii=False))
+
+
 def my_feedback():
+    # one "Get feedback" button per reply (user, 2026-12-04); was one button that scored all unscored replies
     with st.container(key="panel_page"):
-        unscored = len(load_sent(limit=200, unscored_only=True))
-        top, button = st.columns([3, 1], vertical_alignment="center")
-        top.html('<div class="sec">My feedback</div><div class="summary">Your sent replies, checked against MITR\'s '
-                 'reply guidelines. A second opinion from the AI, not a grade.</div>')
-        if button.button(f"Get feedback ({unscored})", disabled=not unscored, type="primary", width="stretch",
-                         help="About 30 seconds per reply. New drafts are slower while this runs."):
-            threading.Thread(target=score_pending, daemon=True).start()
-            st.toast("Scoring in the background. Feedback appears below as each reply is done.")
+        st.html('<div class="sec">My feedback</div><div class="summary">Your sent replies, checked against MITR\'s '
+                'reply guidelines. A second opinion from the AI, not a grade. Press "Get feedback" on a reply to '
+                'check it (about 30 seconds).</div>')
         sent = load_sent(limit=20)
         scored = [f for f in (json.loads(s["feedback"]) for s in sent if s["feedback"]) if "answers" in f]
         if scored:
             missed = Counter(k for f in scored for k, v in f["answers"].items() if v == 0)
-            met = sum(v for f in scored for v in f["answers"].values() if v in (0, 0.5, 1))  # partly met = half
-            total = sum(v in (0, 0.5, 1) for f in scored for v in f["answers"].values())
             a, b = st.columns(2)
-            a.metric(f"Checks met (last {len(scored)} repl{'y' if len(scored) == 1 else 'ies'})",
-                     f"{round(100 * met / total)}%" if total else "-")
+            # was "Checks met: N%" - about 80% for almost any reply, since the checks are lenient (user, 2026-12-04)
+            fixes = sum(any(v == 0 and k in MUST for k, v in f["answers"].items()) for f in scored)
+            a.metric(f"Replies with an important fix (last {len(scored)})", f"{fixes} of {len(scored)}")
             b.metric("Most often missed", LABELS.get(missed.most_common(1)[0][0], "-") if missed else "Nothing")
         if not sent:
             st.html('<div class="empty">Nothing sent yet.</div>')
     for item in sent:
-        with st.container(border=True):
+        with st.container(key=f"fbcard_{item['id']}"):
             name = get_student(item["sender_id"])["name"] or raw_id(item["sender_id"])
             thread = get_thread(item["sender_id"], limit=80)
             reply = next((m for m in thread if m["direction"] == "outgoing" and m["id"] > item["id"]), None)
@@ -706,7 +786,11 @@ def my_feedback():
             if item["draft_reply"] and item["draft_reply"].strip() != item["sent_reply"].strip():
                 with st.expander("The bot's draft"):
                     st.write(item["draft_reply"])
-            show_feedback(fb)
+            if fb:
+                show_feedback(fb)
+            elif st.button("Get feedback", key=f"getfb_{item['id']}", type="primary", icon=":material/fact_check:"):
+                feedback_for(item)
+                st.rerun()
 
 
 def show_feedback(fb):
@@ -727,20 +811,19 @@ def show_feedback(fb):
     important = [k for k in missed if k in MUST]
     n = len(passed) + len(partly) + len(missed)
     if important:
-        st.error("Important to fix: " + "; ".join(LABELS.get(k, k) for k in important))
+        st.error("Important to fix: " + "; ".join(LABELS.get(k, k) for k in important), icon=":material/error:")
     for note in fb.get("notes", []):
         st.warning(note)
     # the tip comes first and the checks are called basic: the yes/no checks are lenient (they passed "yo wassup"
     # to a "hi" 6 of 6, user 2026-12-04; caught 21 of 36 real fails in the rubric test), the tip is the useful part
     # (eval/rubric_sample20_my_verdicts.md)
     if fb.get("tip"):
-        st.info(f"Main suggestion: {fb['tip']}")
+        st.warning(f"To improve: {fb['tip']}", icon=":material/lightbulb:")
     if fb.get("good"):
         st.success(f"Good: {fb['good']}")
-    st.progress((len(passed) + len(partly) / 2) / max(1, n),
-                text=f"Basic checks: {len(passed)} of {n} met" + (f", {len(partly)} partly" if partly else ""))
-    st.caption("Basic checks are minimum standards (nothing wrong or harmful). Meeting all of them does not mean "
-               "the reply is as good as it could be: read the suggestion above.")
+    # no progress bar: a full bar for a weak reply looked like a good grade (the checks are lenient)
+    st.caption(f"Basic checks: {len(passed)} of {n} met" + (f", {len(partly)} partly" if partly else "")
+               + ". These are minimum standards (nothing wrong or harmful), not a grade: read the suggestion above.")
     with st.expander("All checks"):
         st.write("\n".join([f"- Missed{' (important)' if k in MUST else ''}: {LABELS.get(k, k)}" for k in missed] +
                            [f"- Partly: {LABELS.get(k, k)}" for k in partly] +

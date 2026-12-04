@@ -1,0 +1,10 @@
+# Dashboard look: early-2010s web (boxes, tabs, small glossy buttons), one blue accent for everything clickable,
+# red only for risk, yellow only for warnings. Must match the colours at the top of the CSS in dashboard.py.
+[theme]
+base = "light"
+primaryColor = "#2D5FAA"
+backgroundColor = "#EEF0F4"
+secondaryBackgroundColor = "#EEF1F6"
+textColor = "#222222"
+borderColor = "#C5CEDC"
+showWidgetBorder = true

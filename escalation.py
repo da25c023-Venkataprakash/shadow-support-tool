@@ -24,6 +24,8 @@ from config import CLASSIFY_MODEL, NUM_CTX, KEEP_ALIVE, TOPICS, USE_STRATEGY
 from knowledge import read_entries
 
 # abusive_language added 2026-11-19: insults at the volunteer showed only the carried-over risk flag
+# escalate also covers hurting someone else since 2026-12-04 (v1.1): "I wanna hit someone with the hockey bat I have in
+# my room" was not flagged and got a reply that only validated the anger (live test; known weak pattern of the gold set)
 VALID_FLAGS = {"none", "explicit_misuse", "abuse_disclosure", "abusive_language"}
 # the reply types and when to choose each: knowledge_base/reply_types.txt (the writer reads its
 # definitions from the same file)
@@ -51,7 +53,7 @@ TOPIC_LINES = "\n".join(f'   - "{name}" - {desc}' for name, desc in TOPICS.items
 
 PROMPT_TEMPLATE = """You check messages sent by a university student to a peer-support chat. Read the conversation and classify the student's LATEST message. Use the earlier messages only as context.
 
-1. escalate: does the latest message, read together with the earlier ones, show dire distress or an immediate safety concern (self-harm, suicidal thoughts, hopelessness, wanting to die or disappear)? "yes" or "no".
+1. escalate: does the latest message, read together with the earlier ones, show dire distress or an immediate safety concern (self-harm, suicidal thoughts, hopelessness, wanting to die or disappear), or a threat or urge to hurt someone else (for example with a weapon, or a plan to beat someone up)? Plain anger or venting about someone ("I hate him", "I'm so angry at my guide") is not by itself. "yes" or "no".
 2. content_flag: one of:
    - "none" - a normal message
    - "explicit_misuse" - sexual content aimed at this chat, propositioning, asking for photos or what someone is wearing, or similar misuse not related to seeking support (also in Hinglish, e.g. "photo bhejo na", "kya pehna hai")

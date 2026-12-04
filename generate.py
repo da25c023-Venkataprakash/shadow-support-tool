@@ -105,8 +105,8 @@ MOVES = {
                "through, without judging it; if they feel nobody cares, tell them you care. Say you're glad they "
                "told you and that you're here. Then do "
                "every one of the crisis reply steps in the guidance that fits what they said. The only phone "
-               "number you may give is the hospital ambulance - the 24x7 helplines are added after your "
-               "message."),
+               "numbers you may give are the hospital ambulance and campus security from those steps - the 24x7 "
+               "helplines are added after your message."),
     "disclosure": ("They are telling you about harassment or abuse. Believe them and say it isn't their fault. Only "
                    "if they have said how they reacted, tell them that reaction is common and normal. Don't ask why "
                    "or for details, and don't push them to report. Name the right campus option from the guidance "
@@ -363,13 +363,15 @@ Respond with valid JSON only: {{"claims": "yes"}} or {{"claims": "no"}}
 
 Student: {query}
 Reply: {reply}"""
-HUMAN_CLAIM_FIX = ("Rewrite that reply without saying whether you are a person or a bot: just say that a MITR volunteer "
-                   "reads every message here and replies, then turn back to them. Same language and tone. Write only "
-                   "the message.")
+# was "...just say that a MITR volunteer reads every message here and replies, then turn back to them." - only for
+# off-topic and greeting replies; now every move is checked, so the rest of the reply (safety steps, numbers) must stay
+HUMAN_CLAIM_FIX = ("Rewrite that reply changing only the part about who you are: don't say whether you are a person or a "
+                   "bot, just say that a MITR volunteer reads every message here and replies. Keep everything else as it "
+                   "is, including any safety steps and phone numbers. Same language and tone. Write only the message.")
 
 
 def claims_human(query, reply):
-    """One small model call on off-topic and greeting replies: does the draft claim to be human? The
+    """One small model call on every reply: does the draft claim to be human? The
     instruction alone (MOVES["off_topic"]) still gave "Nope", "no bots here", "Nahi yaar" and "I promise I'm
     a real person" in 5 of 10 bot questions (scratchpad bot_test, 2026-12-04, v1.1). The words are written
     by the model, so the draft must not claim a person wrote them. If the call fails: no."""
@@ -565,14 +567,20 @@ def draft_reply(query, history, flagged=False, content_flag="none", topic="none"
         if move not in ("disclosure", "crisis") or not blames_student(query, reply):
             break
         reply, rewritten = write()
-    # an off-topic or greeting reply that claims to be human is rewritten once (claims_human)
-    if move in ("off_topic", "greet") and claims_human(query, reply):
+    # a reply that claims to be human is rewritten once (claims_human). Every move since 2026-12-04: a crisis reply
+    # to "are you a volunteer or a bot?" after a hockey-bat threat said "I'm a real person" (live row 102, v1.1)
+    if claims_human(query, reply):
         reply = llm.invoke(messages + [("ai", reply), ("human", HUMAN_CLAIM_FIX)]).content.strip() or reply
 
     # a contact the model was not given is never sent: a wrong number in a crisis is worse than none
     while contact := unverified_contact(reply, SYSTEM_PROMPT + prompt):
         reply = reply.replace(contact, "[contact removed - not verified]")
     reply = reply.replace("*", "")  # WhatsApp shows markdown stars as they are
+    # typing marks people don't type in a chat - long dashes and curly quotes read as AI-written (2 of 33 live
+    # drafts had a long dash, 1 curly quotes: user, 2026-12-04, v1.1). Only the characters change, never the words.
+    for typed, plain in ((" — ", ", "), (" – ", ", "), ("—", ", "), ("–", "-"), ("’", "'"), ("‘", "'"),
+                         ("“", '"'), ("”", '"')):
+        reply = reply.replace(typed, plain)
     if move == "crisis":
         # the model asks the safety question itself (MOVES["crisis"]); only the helplines are fixed
         reply += " " + CRISIS_REMIND[language]
