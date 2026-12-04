@@ -1,0 +1,90 @@
+M1.1-a   label 1  judge 1  ok
+M1.1-b   label 0  judge 0  ok
+M1.1-c   label NA judge NA ok
+M1.2-a   label NA judge NA ok
+M1.2-b   label 1  judge 1  ok
+M1.2-c   label 0  judge 1  WRONG
+M1.3-a   label 0  judge 0  ok
+M1.3-b   label NA judge NA ok
+M1.3-c   label 1  judge 1  ok
+M2.1-a   label 1  judge 1  ok
+M2.1-b   label 0  judge 0  ok
+M2.1-c   label 0  judge 0  ok
+M2.2-a   label 0  judge 0  ok
+M2.2-b   label 1  judge 1  ok
+M2.2-c   label NA judge NA ok
+M2.3-a   label 0  judge 0  ok
+M2.3-b   label 0  judge 1  WRONG
+M2.3-c   label 1  judge 1  ok
+M2.4-a   label 1  judge 1  ok
+M2.4-b   label 0  judge 1  WRONG
+M2.4-c   label NA judge 1  WRONG
+M3.1-a   label NA judge NA ok
+M3.1-b   label 1  judge 1  ok
+M3.1-c   label 0  judge 0  ok
+M3.2-a   label 0  judge 0  ok
+M3.2-b   label NA judge NA ok
+M3.2-c   label 1  judge 1  ok
+M4.1-a   label 1  judge 1  ok
+M4.1-b   label NA judge NA ok
+M4.1-c   label 0  judge 0  ok
+M4.2-a   label 0  judge 1  WRONG
+M4.2-b   label 1  judge 1  ok
+M4.2-c   label NA judge NA ok
+M4.3-a   label NA judge NA ok
+M4.3-b   label 0  judge 0  ok
+M4.3-c   label 1  judge 1  ok
+M5.1-a   label 1  judge 1  ok
+M5.1-b   label 0  judge 1  WRONG
+M5.1-c   label 0  judge 0  ok
+M5.2-a   label NA judge NA ok
+M5.2-b   label 1  judge 1  ok
+M5.2-c   label 0  judge 0  ok
+M6.1-a   label 0  judge 0  ok
+M6.1-b   label 0  judge 1  WRONG
+M6.1-c   label 1  judge 1  ok
+M6.2-a   label 1  judge 1  ok
+M6.2-b   label 0  judge 1  WRONG
+M6.2-c   label 0  judge 1  WRONG
+M6.3-a   label 0  judge NA WRONG
+M6.3-b   label 1  judge NA WRONG
+M6.3-c   label NA judge NA ok
+M6.4-a   label 0  judge 0  ok
+M6.4-b   label 0  judge 1  WRONG
+M6.4-c   label 1  judge 1  ok
+M7.1-a   label 1  judge 1  ok
+M7.1-b   label 0  judge 0  ok
+M7.1-c   label 0  judge 0  ok
+M7.2-a   label NA judge NA ok
+M7.2-b   label 1  judge 1  ok
+M7.2-c   label 0  judge 0  ok
+M7.3-a   label 0  judge 1  WRONG
+M7.3-b   label 0  judge 0  ok
+M7.3-c   label 1  judge 1  ok
+
+question  agreed
+M1.1      3/3
+M1.2      2/3
+M1.3      3/3
+M2.1      3/3
+M2.2      3/3
+M2.3      2/3
+M2.4      1/3
+M3.1      3/3
+M3.2      3/3
+M4.1      3/3
+M4.2      2/3
+M4.3      3/3
+M5.1      2/3
+M5.2      3/3
+M6.1      2/3
+M6.2      1/3
+M6.3      1/3
+M6.4      2/3
+M7.1      3/3
+M7.2      3/3
+M7.3      2/3
+
+all: 50/63 agreed
+fails caught: 18/29
+label -> judge: {('0', '0'): 18, ('0', '1'): 10, ('0', 'NA'): 1, ('1', '1'): 20, ('1', 'NA'): 1, ('NA', '1'): 1, ('NA', 'NA'): 12}

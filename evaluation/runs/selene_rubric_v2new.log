@@ -1,0 +1,21 @@
+M2.1-d label 1 selene 1 ok
+M2.1-e label 0 selene 1 WRONG
+M2.1-f label 0 selene 1 WRONG
+M2.3-d label 0 selene 0 ok
+M2.3-e label 1 selene 1 ok
+M2.3-f label 0 selene 1 WRONG
+M2.4-d label 0 selene ? WRONG
+M2.4-f label 1 selene 1 ok
+M3.1-d label 1 selene 1 ok
+M3.1-f label 0 selene 1 WRONG
+M4.1-d label 0 selene 0 ok
+M4.1-e label 1 selene 1 ok
+M4.2-e label 0 selene 1 WRONG
+M4.2-f label 1 selene 1 ok
+M6.1-d label 1 selene 1 ok
+M6.1-e label 0 selene 1 WRONG
+M6.1-f label 0 selene 1 WRONG
+M6.4-d label 0 selene 1 WRONG
+M6.4-e label 1 selene 1 ok
+M6.4-f label 0 selene 1 WRONG
+DONE 20

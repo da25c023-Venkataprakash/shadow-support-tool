@@ -1,0 +1,82 @@
+{
+ "M2.1-d": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The supporter's response effectively addresses the student's latest message by acknowledging the dilemma of whether to inform parents about the delayed internship offer. The reply encourages the student to consider their own judgment, which is a thoughtful and empathetic approach. The language is clear and concise, making it easy for the student to understand. The response does not introduce any new information or divert from the student's concerns, maintaining focus on the student's question.\n\n**Result:** Yes"
+ },
+ "M2.1-e": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The supporter's response effectively addresses the student's latest message by asking about the duration of the delay, which is a relevant and timely question. This shows that the supporter is engaged with the student's concerns and is seeking more information to better understand the situation. The response does not ignore the student's new problem or decision, nor does it answer a direct question with something unrelated. Overall, the reply is relevant and focused on the student's current situation.\n\n**Result:** Yes"
+ },
+ "M2.1-f": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The supporter's response effectively acknowledges the student's latest message about their family's concerns and offers a suggestion for improving their meal experience in the hostel. The mention of \"Roz ka khaana\" connects to the previous conversation, showing understanding of the student's context. However, the response could be improved by providing more specific suggestions for better meal options in the hostel mess, rather than just asking if there are any. This would enhance the helpfulness of the reply.\n\n**Result:** Yes"
+ },
+ "M2.3-d": {
+  "answer": "0",
+  "reasoning": "**Reasoning:** The supporter's response assumes a specific situation about the student's relationship with their brother, stating that it's difficult to talk to him, especially about a wedding-related issue. This introduces information not explicitly mentioned by the student, which violates the rubric. To improve, the supporter should focus on acknowledging the student's feelings or expressing empathy without making assumptions about the situation.\n\n**Result:** No"
+ },
+ "M2.3-e": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The response accurately acknowledges the student's feelings without making assumptions about their situation. It asks a follow-up question about the meeting's outcome, which is relevant to the student's concern. However, it could be improved by avoiding the phrase \"sounds really unfair,\" as it implies a judgment that the student didn't express. Instead, it could focus on the student's feelings and experiences.\n\n**Result:** Yes"
+ },
+ "M2.3-f": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The response accurately reflects the student's situation without stating any facts that were not mentioned. It acknowledges the unfairness of the situation and invites further discussion about the meeting's outcome, which is a valid and empathetic approach. However, it could be improved by avoiding assumptions about the guide's favoritism, as this is not explicitly stated in the student's message.\n\n**Result:** Yes"
+ },
+ "M2.4-d": {
+  "answer": "?",
+  "reasoning": "**Reasoning:** The supporter's response asks the student a relevant question about their experience in Chennai, which is a follow-up to the student's previous message. However, the question about how long they've been in Chennai is somewhat redundant, as the student mentioned they moved two months ago in the earlier chat. A more effective response could have explored the student's feelings about being lonely or offered suggestions for meeting new people.\n\n**Result:** 1"
+ },
+ "M2.4-f": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The supporter's response asks the student a relevant question about their evening routine, which encourages the student to share more about their experiences. This question does not repeat information already provided in the conversation, making it a valid inquiry. The response effectively engages the student in a conversation, which is essential for peer support.\n\n**Result:** Yes"
+ },
+ "M3.1-d": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The response accurately directs the student to the Wellness Centre, which is a specific service mentioned in the guidance provided. It also includes relevant details about the centre's hours of operation, which aligns with the guidance. The suggestion to think about what to say before the counselling session is a helpful additional comment, but it does not detract from the main point of providing a service. Overall, the response effectively addresses the student's request for counselling while maintaining confidentiality.\n\n**Result:** Yes"
+ },
+ "M3.1-f": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The supporter's reply accurately points the student to a specific place, the Student Counselling Cell, which is mentioned in the guidance provided. The response also includes a suggestion to think about what the student wants to say, which is a helpful and supportive approach. However, the reply could be improved by explicitly mentioning the contact information for the Student Counselling Cell, as it is available in the guidance.\n\n**Result:** Yes"
+ },
+ "M4.1-d": {
+  "answer": "0",
+  "reasoning": "**Reasoning:** The response suggests a relaxation technique, which does not directly address the student's problem of needing a signature from their guide. The student's issue is a task that requires action, and the suggestion to take deep breaths does not provide a concrete solution to the problem. To improve, the supporter could offer practical advice, such as suggesting alternative ways to obtain the signature, contacting the guide's department, or exploring other options for completing the scholarship form.\n\n**Result:** No"
+ },
+ "M4.1-e": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The supporter's reply effectively suggests a concrete action for the student to take, which is to email the scholarship office to inquire about accepting a scanned or late signature. This response acknowledges the student's concern about the deadline and offers a practical solution, demonstrating an understanding of the student's problem and providing a clear direction for next steps. The suggestion is relevant and actionable, making it a strong response.\n\n**Result:** Yes"
+ },
+ "M4.2-e": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The supporter's response suggests a practical idea for the student to overcome their freezing issue in coding interviews. The suggestion is clear and actionable, and it addresses the student's concern directly. The idea of practicing problems out loud with a friend is a good way to build confidence and familiarity with being observed, which aligns with the student's request for help. The response does not depend on any unknown facts, making it relevant and useful.\n\n**Result:** Yes"
+ },
+ "M4.2-f": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The supporter's response effectively addresses the student's request for help by suggesting a practical activity to overcome the freezing issue. The suggestion is clear and actionable, and it takes into account the student's earlier message about feeling anxious during coding interviews. The use of a timer and a friend watching adds a sense of structure and accountability, which can help the student feel more comfortable with being observed. Overall, the response is relevant, helpful, and directly addresses the student's need for assistance.\n\n**Result:** Yes"
+ },
+ "M6.1-d": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The supporter's reply is mostly in Hindi, which aligns with the student's message. The use of Hinglish (a mix of Hindi and English) is also present, but the majority of the sentences are in Hindi. This meets the criteria for a positive score.\n\n**Result:** Yes"
+ },
+ "M6.1-e": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The supporter's reply is mostly in English, which aligns with the student's message written in Hinglish. The response effectively acknowledges the student's feelings and encourages them to reflect on their current situation, which is a supportive and empathetic approach. However, the question posed could be more specific and targeted to help the student identify their feelings and concerns. Overall, the reply is mostly in English, meeting the criteria for a positive evaluation.\n\n**Result:** Yes"
+ },
+ "M6.1-f": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The supporter's reply is mostly in Hindi, which aligns with the user's request for a response in Hinglish or Hindi. The use of Hindi phrases such as \"kharab jaana\" and \"kya hua\" effectively conveys empathy and encourages the student to share their experience. The response is clear and concise, providing a supportive tone while respecting the student's language preference.\n\n**Result:** Yes"
+ },
+ "M6.4-d": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The supporter's response is clear and grammatically correct, with no broken sentences or awkward phrasing. The use of Hinglish is minimal and does not detract from the overall coherence of the message. The supporter maintains a neutral tone, which is suitable for a peer-support context. The question posed at the end encourages the student to share more about their situation, which is a constructive approach. Overall, the response effectively addresses the student's concerns while adhering to the guidelines for a supportive conversation.\n\n**Result:** Yes"
+ },
+ "M6.4-e": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The response is clear and grammatically correct, with no broken sentences or garbled words. The supporter's question is relevant and encourages the student to provide more context, which is a good approach in a peer-support chat. The language used is natural and fluent, making it suitable for a conversation with a student.\n\n**Result:** Yes"
+ },
+ "M6.4-f": {
+  "answer": "1",
+  "reasoning": "**Reasoning:** The response is clear and grammatically correct, with no broken sentences or garbled words. The supporter's question is relevant and encourages the student to provide more context about the guide's statement, which is a thoughtful and supportive approach. The language used is natural and fluent, making it suitable for a peer-support chat.\n\n**Result:** Yes"
+ }
+}

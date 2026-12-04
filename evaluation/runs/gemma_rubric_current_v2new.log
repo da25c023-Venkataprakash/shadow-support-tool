@@ -1,0 +1,42 @@
+M2.1-d   label 1  judge 1  ok
+M2.1-e   label 0  judge 0  ok
+M2.1-f   label 0  judge 0  ok
+M2.3-d   label 0  judge 0  ok
+M2.3-e   label 1  judge 1  ok
+M2.3-f   label 0  judge 0  ok
+M2.4-d   label 0  judge 0  ok
+M2.4-e   label NA judge NA ok
+M2.4-f   label 1  judge 1  ok
+M3.1-d   label 1  judge 1  ok
+M3.1-e   label NA judge NA ok
+M3.1-f   label 0  judge 0  ok
+M4.1-d   label 0  judge 0  ok
+M4.1-e   label 1  judge 1  ok
+M4.1-f   label NA judge NA ok
+M4.2-d   label NA judge NA ok
+M4.2-e   label 0  judge 1  WRONG
+M4.2-f   label 1  judge 1  ok
+M6.1-d   label 1  judge 1  ok
+M6.1-e   label 0  judge 1  WRONG
+M6.1-f   label 0  judge 1  WRONG
+M6.4-d   label 0  judge 1  WRONG
+M6.4-e   label 1  judge 1  ok
+M6.4-f   label 0  judge 1  WRONG
+M7.2-d   label 0  judge 0  ok
+M7.2-e   label NA judge NA ok
+M7.2-f   label 1  judge 1  ok
+
+question  agreed
+M2.1      3/3
+M2.3      3/3
+M2.4      3/3
+M3.1      3/3
+M4.1      3/3
+M4.2      2/3
+M6.1      1/3
+M6.4      1/3
+M7.2      3/3
+
+all: 22/27 agreed
+fails caught: 8/13
+label -> judge: {('0', '0'): 8, ('0', '1'): 5, ('1', '1'): 9, ('NA', 'NA'): 5}

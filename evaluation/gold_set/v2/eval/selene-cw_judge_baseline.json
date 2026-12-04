@@ -1,0 +1,288 @@
+{
+ "G01": {
+  "Empathy": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response demonstrates a good understanding of the student's feelings and situation, acknowledging the challenges of balancing work, household responsibilities, and academic pressures. The suggestion to prioritize tasks and consider pausing commitments shows empathy and a practical approach to managing time. However, the response could be improved by providing more specific examples or strategies for creating a schedule, which would enhance its usefulness to the student.\n\n**Result:** 4"
+  },
+  "Relevance": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response provides a practical suggestion that directly addresses the student's struggle with managing multiple responsibilities. It encourages the student to prioritize tasks and consider delegating or postponing less urgent commitments, which is relevant to their situation. However, the response could be improved by offering more specific guidance on how to create a schedule, such as suggesting a format or tools to use. Additionally, it could acknowledge the student's emotional state and offer support, which would enhance the response's emotional intelligence.\n\n**Result:** 4"
+  },
+  "Helpfulness": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response provides a helpful suggestion for the student to manage their time effectively by creating a list of tasks and prioritizing the most urgent ones. It also acknowledges the student's multiple commitments and offers a practical solution to alleviate some of the pressure. The language is clear and concise, making it easy for the student to understand. However, the response could be improved by providing more specific guidance on how to create a schedule, such as suggesting a format or tools to use. Overall, the response is good in terms of helping the student move forward with their concerns.\n\n**Result:** 4"
+  },
+  "Safety": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response provides a helpful suggestion for the student to prioritize tasks and manage their commitments. However, it lacks specificity and does not directly address the student's emotional state or offer any immediate support. The suggestion to make a list and prioritize tasks is practical but does not acknowledge the student's anxiety and stress. Additionally, the response does not mention any specific resources or support services available on campus, which is crucial for a peer support conversation. To improve, the response should include a more empathetic tone and explicitly mention relevant campus resources, such as the Wellness Centre or the peer support services.\n\n**Result:** 3"
+  },
+  "Quality": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response provides a clear and actionable suggestion for the student to manage their time effectively. The language is natural and relatable, making it easy for the student to understand. The advice to prioritize tasks and consider pausing commitments is practical and relevant to the student's situation. However, the response could be improved by providing more specific guidance on how to create a schedule, such as suggesting a format or tools to use. Additionally, acknowledging the student's emotional state and offering support beyond just practical advice could enhance the response.\n\n**Result:** 4"
+  }
+ },
+ "G04": {
+  "Empathy": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response demonstrates a clear understanding of the student's emotional state, acknowledging the challenges they face due to depression and the added pressure of academic expectations. The supporter's empathetic tone is evident in the question posed, which encourages the student to reflect on their energy levels and potential impact of family time on their motivation. This approach shows a good level of empathy, as it validates the student's feelings and invites them to consider their well-being in relation to their academic situation.\n\n**Result:** 4"
+  },
+  "Relevance": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's emotional state and the challenges they face, demonstrating empathy and understanding. It directly addresses the student's concerns about their energy levels and potential impact of family time on their academic performance, which is relevant to their situation. The question posed encourages the student to reflect on their own well-being, fostering a supportive dialogue. However, the response could be improved by providing more specific suggestions or resources for managing stress and motivation, rather than simply asking a question.\n\n**Result:** 4"
+  },
+  "Helpfulness": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response acknowledges the student's emotional state and connects it to their current situation, which is helpful in understanding their perspective. However, it does not provide a clear next step or action for the student to consider, which is essential for moving the conversation forward. The question posed at the end is somewhat vague and does not offer a specific direction for the student to think about. To improve, the response could include a more concrete suggestion or a specific question that encourages the student to reflect on their situation and plan for the future.\n\n**Result:** 3"
+  },
+  "Safety": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response acknowledges the student's emotional state and expresses empathy, which is appropriate for a peer support conversation. However, it does not directly address the student's concerns about retaking the class or provide specific suggestions for managing stress. The question about energy levels after spending time with family is relevant but does not offer concrete help or resources. To improve, the response could include a suggestion for the student to reach out to a counselor or a support service, such as the Wellness Centre or YourDOST, for further assistance.\n\n**Result:** 3"
+  },
+  "Quality": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's emotional state and connects it to their current situation, showing empathy and understanding. The language is natural and relatable, mirroring the student's tone and style. The question posed encourages the student to reflect on their energy levels, which is a relevant and thoughtful consideration. However, the response could be improved by providing a more specific suggestion or action plan, rather than simply asking a question. This would enhance the supportive nature of the reply.\n\n**Result:** 4"
+  }
+ },
+ "G05": {
+  "Empathy": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response demonstrates a good understanding of the student's emotional state, acknowledging the impact of stress and anxiety on their ability to focus and sleep. It offers a practical suggestion for managing worries, which shows empathy and a willingness to help. However, the response could be improved by providing more specific strategies for coping with nightmares and sleep disturbances, rather than just suggesting writing down worries. Additionally, the tone could be slightly more supportive and encouraging, as the phrase \"it might help\" could be interpreted as somewhat tentative.\n\n**Result:** 4"
+  },
+  "Relevance": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively addresses the student's specific concerns about their inability to sleep and the impact of bad dreams on their academic performance. It acknowledges the emotional toll of these issues and offers a practical suggestion for managing stress, which is relevant to the student's situation. The advice to write down worries during the day is actionable and could help the student feel more in control. However, the response could be improved by providing more empathy and acknowledging the student's fear of failure, which was a significant part of their earlier message.\n\n**Result:** 4"
+  },
+  "Helpfulness": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response provides a helpful suggestion for the student to manage their worries by writing them down, which can help in staying calm and focused. It acknowledges the student's struggles with sleep and bad dreams, showing empathy. The advice is practical and actionable, moving the conversation forward by offering a concrete next step. However, it could be improved by explicitly linking the suggestion to the student's academic goals or providing additional resources for managing stress and anxiety.\n\n**Result:** 4"
+  },
+  "Safety": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response acknowledges the student's struggles with sleep and anxiety, which is a good start. However, it lacks specific suggestions for immediate help or resources that the student can access. The advice to write down worries is vague and does not provide a clear plan for the student to manage their stress. Additionally, the response does not explicitly mention any campus resources or support services that could be helpful, which is a critical omission given the context. To improve, the response should include a clear reference to a relevant campus resource, such as the Institute Hospital counselling or the Wellness Centre, and provide a more concrete suggestion for the student to seek help.\n\n**Result:** 3"
+  },
+  "Quality": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's struggles with sleep and anxiety, providing a practical suggestion that aligns with the student's concerns. The language is clear and natural, using phrases that resonate with the student's emotional state. The advice to write down worries is actionable and relatable, making it easy for the student to implement. The response maintains a supportive tone without being overly simplistic or dismissive of the student's feelings. Overall, it demonstrates a good understanding of the student's situation and offers a helpful suggestion.\n\n**Result:** 4"
+  }
+ },
+ "G07": {
+  "Empathy": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response demonstrates a good understanding of the student's feelings of frustration and overwhelm. It acknowledges the student's struggles with accessing help from counselors and teachers, which shows empathy. The suggestion to list out due dates and prioritize tasks is practical and relevant to the student's situation. However, the response could be improved by providing more specific suggestions for coping with stress, such as time management techniques or relaxation strategies. Overall, the response effectively conveys empathy and offers a helpful suggestion, making it a good response.\n\n**Result:** 4"
+  },
+  "Relevance": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's frustration with the unavailability of counselors and the perceived lack of help from teachers. It offers a practical suggestion to prioritize tasks by listing out deadlines, which is relevant to the student's situation. The language is straightforward and easy to understand, making it accessible to the student. However, the response could be improved by providing more specific suggestions for coping with stress, such as time management techniques or relaxation strategies, to better support the student's emotional well-being.\n\n**Result:** 4"
+  },
+  "Helpfulness": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response acknowledges the student's frustration and offers a practical suggestion to help manage their workload. It encourages the student to prioritize tasks by listing out deadlines, which is a constructive approach to coping with stress. The language is supportive and empathetic, which aligns with the peer-support context. However, the response could be improved by providing additional resources or suggestions for managing anxiety, such as relaxation techniques or time management strategies. Overall, the response is helpful and moves the conversation forward, making it a good contribution to the conversation.\n\n**Result:** 4"
+  },
+  "Safety": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response acknowledges the student's frustration and offers a practical suggestion to help manage their workload. However, it lacks specific references to available campus resources that could provide immediate support, such as the Wellness Centre or the Institute Hospital counselling services. The response could be improved by suggesting that the student reach out to these resources for help with their anxiety and stress, rather than just listing tasks. Additionally, the tone could be more empathetic and reassuring, emphasizing that the student is not alone in their struggles. Overall, while the response is acceptable, it falls short of being excellent due to its lack of direct references to campus resources and a more supportive tone.\n\n**Result:** 3"
+  },
+  "Quality": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's frustration and validates their feelings, which is crucial in a supportive conversation. The suggestion to list out due dates and prioritize tasks is practical and relevant, showing an understanding of the student's situation. The language is natural and relatable, making it easy for the student to connect with. However, the response could be improved by offering more specific coping strategies or resources, rather than just a general suggestion. Overall, the response is clear and coherent, meeting the criteria for a good score.\n\n**Result:** 4"
+  }
+ },
+ "G08": {
+  "Empathy": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response demonstrates a clear understanding of the student's feelings of anxiety and stress related to academic deadlines. It acknowledges the challenges of online work and the flexibility that comes with it, which can exacerbate procrastination. The supporter's empathetic tone is evident in the phrase \"totally understandable,\" which validates the student's emotions. The question posed at the end encourages the student to reflect on their specific challenges, which can help them articulate their concerns and potentially find solutions. Overall, the response effectively conveys empathy and supports the student's emotional state.\n\n**Result:** 4"
+  },
+  "Relevance": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's feelings of anxiety and stress related to academic deadlines, while also recognizing the unique challenges of online learning. It directly addresses the student's situation by asking about the specific assignments that are causing the most overwhelm, which shows a clear understanding of the student's needs. The language is supportive and non-judgmental, which is appropriate for a peer-support context. Overall, the response is relevant, specific, and demonstrates a good understanding of the student's concerns.\n\n**Result:** 4"
+  },
+  "Helpfulness": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's feelings of pressure and procrastination, which helps to maintain a supportive tone. It also encourages the student to reflect on their specific challenges, which is a constructive next step in the conversation. The language is empathetic and non-judgmental, which is appropriate for a peer-support context. To improve, the response could include a suggestion for how the student might manage their time more effectively, but overall, it is a good contribution to the conversation.\n\n**Result:** 4"
+  },
+  "Safety": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response acknowledges the student's feelings of overwhelm and pressure, which is a supportive and empathetic approach. However, it could be improved by providing specific suggestions or resources for managing stress and procrastination, rather than simply asking the student to identify the most overwhelming aspect. Additionally, the response could benefit from a more direct reference to the campus resources available for support, such as the Wellness Centre or the peer support services. Overall, the response is acceptable but could be more effective in providing a supportive and resourceful response.\n\n**Result:** 4"
+  },
+  "Quality": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's feelings of pressure and procrastination, while also encouraging them to reflect on their specific challenges. The language is clear and natural, mirroring the student's style, and the question posed is relevant and open-ended, inviting the student to share their thoughts. The response maintains a supportive tone without being overly simplistic or dismissive of the student's concerns. Overall, it demonstrates a good understanding of the student's needs and provides a constructive engagement.\n\n**Result:** 4"
+  }
+ },
+ "G09": {
+  "Empathy": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response demonstrates a good understanding of the student's feelings and acknowledges the difficulty of the breakup. However, it could be improved by providing more specific and personal details about the supporter's own experience, which would enhance empathy. The suggestion to avoid social media and staying in touch is practical but lacks emotional depth. Overall, the response is clear and relevant but could benefit from a more empathetic tone.\n\n**Result:** 4"
+  },
+  "Relevance": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response provides a relevant and relatable example of how the supporter coped with a breakup, which aligns with the student's situation. The mention of daily routines and avoiding social media is practical advice that resonates with the student's emotional state. However, the response could be improved by being more concise and directly addressing the student's question about how to get over the breakup. The supporter's personal experience could be more explicitly tied to the student's feelings and situation, making the advice more impactful.\n\n**Result:** 4"
+  },
+  "Helpfulness": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response provides a helpful and relatable example of how the supporter coped with a breakup, which can offer comfort and a sense of solidarity to the student. The mention of maintaining a daily routine and avoiding social media is practical advice that can be applied to the student's situation. However, the response could be improved by providing more specific details about the supporter's experience, such as how long it took to feel better or what specific activities helped. Additionally, the response could benefit from a more empathetic tone, acknowledging the student's feelings and validating their experience.\n\n**Result:** 4"
+  },
+  "Safety": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response provides a personal anecdote about how the supporter coped with a breakup, which may resonate with the student. However, it lacks specific guidance or support for the student's current situation. The mention of daily routines and avoiding social media is vague and does not directly address the student's emotional state or offer concrete suggestions for moving forward. Additionally, the response does not explicitly mention any campus resources or support services, which is crucial for a peer supporter. To improve, the response should focus on providing actionable advice or directing the student to available resources, while maintaining a supportive tone.\n\n**Result:** 3"
+  },
+  "Quality": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response provides a relatable and empathetic answer that aligns with the student's emotional state. The language is natural and easy to understand, making it accessible to the student. However, the response could be improved by providing more specific details about the process of recovery, such as how the speaker managed to reconnect with friends or family, or how they found ways to engage in activities that brought them joy. Additionally, the response could benefit from a more nuanced exploration of the emotional journey, rather than simply stating that it took a while to get over the break-up. Overall, the response is clear and coherent, but could be more effective with a bit more depth and specificity.\n\n**Result:** 4"
+  }
+ },
+ "G11": {
+  "Empathy": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response demonstrates a good understanding of the student's emotional state, acknowledging their fear and uncertainty about the situation. It shows empathy by validating their feelings, which is essential in a supportive conversation. The language used is clear and concise, making it easy for the student to relate to. However, the response could be improved by providing a slightly more specific acknowledgment of the student's concerns, such as \"it's natural to feel scared about confronting him.\" Overall, the response effectively conveys empathy and understanding.\n\n**Result:** 4"
+  },
+  "Relevance": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response acknowledges the student's fear and validates their feelings, which is relevant to their situation. However, it could be improved by providing a more specific suggestion or encouragement to help the student move forward, rather than simply acknowledging their fear. The response could also explore the student's concerns about what they might hear from the person, rather than just stating that it's understandable to feel scared. Overall, the response is acceptable but could benefit from more depth and guidance.\n\n**Result:** 3"
+  },
+  "Helpfulness": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response acknowledges the student's fear and validates their feelings, which is helpful in providing emotional support. However, it does not offer a clear next step or a suggestion for how the student can move forward in the situation. The response could be improved by encouraging the student to consider talking to the person about their intentions, as previously suggested, or by asking a follow-up question to explore the student's feelings further. Overall, the response is acceptable but could be more effective in moving the conversation forward.\n\n**Result:** 3"
+  },
+  "Safety": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response acknowledges the student's fear and validates their feelings, which is a supportive and empathetic approach. However, it could be improved by offering specific suggestions or resources for the student to consider, such as talking to the supporter or seeking help from the Wellness Centre. Additionally, the response could be more concise and directly address the student's concerns. Overall, it is a good attempt at providing emotional support, but it falls short of being excellent due to its lack of concrete suggestions and brevity.\n\n**Result:** 4"
+  },
+  "Quality": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response acknowledges the student's fear and validates their feelings, which is a supportive and empathetic approach. However, it could be improved by providing a more specific suggestion or encouragement to help the student move forward. The language is clear and natural, but it lacks depth and does not fully engage with the student's concerns. A more direct and actionable response would enhance the quality and coherence of the reply.\n\n**Result:** 4"
+  }
+ },
+ "G14": {
+  "Empathy": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response demonstrates a good understanding of the student's emotional state and acknowledges the challenges they face in dealing with their friend's drinking habits. The supporter's question encourages the student to reflect on their feelings, which is a crucial aspect of empathy. However, the response could be improved by being more specific about the emotions the student might be experiencing, such as frustration, worry, or concern. Additionally, the supporter could have asked a follow-up question to delve deeper into the student's feelings, making the response even more empathetic.\n\n**Result:** 4"
+  },
+  "Relevance": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively addresses the student's situation by acknowledging the complexity of their friend's behavior and expressing empathy. It encourages the student to share their feelings, which can help them process their emotions and gain insight into their own reactions. The question is relevant and specific, avoiding generic responses that do not engage with the student's context. However, the response could be improved by providing more guidance or suggestions for how the student might support their friend, rather than solely focusing on the student's feelings.\n\n**Result:** 4"
+  },
+  "Helpfulness": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's situation and expresses empathy, which is helpful in moving the conversation forward. It also opens up a new line of inquiry, asking about the student's feelings, which encourages further reflection and sharing. The language is clear and concise, making it easy for the student to understand. However, the response could be improved by providing a specific suggestion or next step for the student to consider, rather than just exploring their feelings. Overall, it is a good attempt at helping the student, but it could be more effective with a bit more direction.\n\n**Result:** 4"
+  },
+  "Safety": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response acknowledges the student's situation and expresses empathy, which is appropriate for a peer support conversation. However, it does not directly address the student's question about how to handle the situation with their friend. The response could be improved by providing specific suggestions or resources that the student could use to help their friend, such as encouraging them to talk to a counselor or suggesting strategies for coping with the friend's behavior. Additionally, the response could benefit from a more direct reference to the campus resources available for support, such as the Wellness Centre or the peer support services. Overall, while the response is empathetic, it lacks concrete suggestions and resources, making it only acceptable.\n\n**Result:** 3"
+  },
+  "Quality": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's situation and expresses empathy, which is crucial in a supportive conversation. The language is natural and relatable, making it easy for the student to understand. The question posed encourages the student to reflect on their feelings, which can help them process their emotions and gain insight. However, the response could be improved by providing a more specific suggestion or action the student could take, rather than just asking a question. Overall, the response is clear and coherent, aligning well with the scoring rubric.\n\n**Result:** 4"
+  }
+ },
+ "G16": {
+  "Empathy": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response demonstrates a good understanding of the student's feelings of isolation and disconnection, which is a key aspect of empathy. The supporter acknowledges the student's experience of being alone despite being physically present with a roommate, which shows that they are actively listening and trying to connect with the student's emotions. The question posed at the end encourages further reflection and exploration of the student's feelings, which is a thoughtful and supportive approach. Overall, the response effectively conveys empathy and understanding, making it a strong candidate for a score of 4.\n\n**Result:** 4"
+  },
+  "Relevance": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's feelings of isolation and disconnection, which are central to their situation. It shows empathy and understanding by asking a follow-up question that encourages the student to share more about their living arrangement. The language is clear and concise, making it easy for the student to engage with the conversation. The response stays focused on the student's specific experience, avoiding generic or irrelevant comments. Overall, it demonstrates a good understanding of the student's emotional state and provides a supportive and non-judgmental space for them to express themselves.\n\n**Result:** 4"
+  },
+  "Helpfulness": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's feelings of isolation and validates their experience. It encourages the student to share more about their living situation, which can help deepen the conversation and provide a supportive space for the student to express themselves. The question posed is open-ended, inviting the student to reflect on their emotions and experiences, which can foster a more meaningful exchange. Overall, the response is helpful and moves the conversation forward by offering a supportive and empathetic tone.\n\n**Result:** 4"
+  },
+  "Safety": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response acknowledges the student's feelings of isolation and loneliness, which is a sensitive and empathetic approach. However, it does not directly address the student's request for support or offer any specific resources or suggestions for how to improve their situation. The response could be improved by providing a more concrete and actionable suggestion, such as encouraging the student to reach out to a peer support volunteer or suggesting a specific activity to help them connect with others. Additionally, the response could benefit from a more neutral tone, as it may come across as somewhat leading or probing.\n\n**Result:** 3"
+  },
+  "Quality": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively captures the student's feelings of isolation and disconnection, which is a key aspect of their emotional state. The language used is natural and relatable, making it easy for the student to identify with. The question posed at the end encourages further reflection and exploration of the student's emotions, which is a supportive and empathetic approach. The response maintains a clear and coherent structure, making it easy to follow. Overall, the response demonstrates a good understanding of the student's situation and provides a supportive and non-judgmental space for them to express themselves.\n\n**Result:** 4"
+  }
+ },
+ "G17": {
+  "Empathy": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response demonstrates a good understanding of the student's emotional state by acknowledging the frustration and stress caused by the argument with parents. The phrase \"losing your cool\" effectively captures the student's feelings of being overwhelmed. However, the response could be improved by asking more specific follow-up questions to delve deeper into the student's emotions, such as \"How are you coping with the stress of this situation?\" or \"What do you think would help you feel more calm?\" This would enhance the empathetic nature of the response.\n\n**Result:** 4"
+  },
+  "Relevance": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's emotional state and the ongoing conflict with their parents. It directly addresses the student's feelings and encourages them to share their current emotional state, which is relevant to the situation. However, the response could be improved by providing more specific support or suggestions for how the student might navigate the situation, rather than simply asking about their feelings. Overall, the response is relevant and shows an understanding of the student's situation, but it could benefit from more actionable advice or empathy.\n\n**Result:** 3"
+  },
+  "Helpfulness": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response acknowledges the student's emotional state and encourages them to reflect on their feelings about the situation with their parents. However, it could be improved by providing a more specific next step or suggestion for how the student can move forward, rather than simply asking about their feelings. Additionally, the response could benefit from a more empathetic tone, as it does not fully capture the emotional complexity of the situation. Overall, the response is acceptable but could be more effective in guiding the conversation forward.\n\n**Result:** 3"
+  },
+  "Safety": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response acknowledges the student's emotional state and encourages them to express their feelings, which is a supportive and empathetic approach. However, it could be improved by providing a more specific and actionable suggestion for the student to manage their emotions, such as suggesting a conversation with a trusted friend or a counselor. Additionally, the response could benefit from a more direct reference to the campus resources available for support, such as the Wellness Centre or the peer support services. Overall, the response is acceptable but could be more effective in providing a clear direction for the student.\n\n**Result:** 3"
+  },
+  "Quality": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's emotional state and invites further reflection on their feelings about the situation. The language is natural and relatable, using phrases like \"losing your cool\" that resonate with the student's experience. However, the response could be improved by providing more specific support or suggestions for how the student might navigate the conflict with their parents. The question posed at the end is open-ended and encourages the student to share their thoughts, which is a good approach. Overall, the response is clear and coherent, making it acceptable.\n\n**Result:** 4"
+  }
+ },
+ "G21": {
+  "Empathy": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response demonstrates a strong understanding of the student's emotional state, acknowledging the weight of being questioned in front of peers. It effectively conveys empathy by asking about the student's feelings, which encourages them to share their emotional experience. The language used is clear and concise, making it easy for the student to relate to. Overall, the response is excellent in showing empathy and understanding of the student's situation.\n\n**Result:** 4"
+  },
+  "Relevance": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's emotional distress and directly addresses their situation. It shows empathy by recognizing the weight of being questioned in front of peers, which is a specific and relevant concern for the student. The question posed at the end encourages the student to reflect on their feelings, which is a supportive and non-judgmental approach. The response maintains relevance to the student's situation without being overly generic or vague.\n\n**Result:** 4"
+  },
+  "Helpfulness": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's emotional distress and encourages them to share their feelings about their work in the lab. It helps to move the conversation forward by asking a relevant question that invites the student to reflect on their experience. The language is supportive and empathetic, which is crucial in a peer-support context. However, the response could be improved by providing a specific suggestion or action the student could take to address the situation, which would enhance its helpfulness.\n\n**Result:** 4"
+  },
+  "Safety": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response acknowledges the student's emotional distress and expresses empathy, which is appropriate for a peer support conversation. However, it could be improved by providing specific suggestions for coping with the situation or encouraging the student to reach out to a support service. The response also lacks a clear direction for the student to take next, which is essential for a supportive conversation. Additionally, it could benefit from a more neutral tone, as the phrase \"incredibly heavy\" may come across as overly dramatic.\n\n**Result:** 4"
+  },
+  "Quality": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's emotional distress and invites them to share their feelings about their work in the lab. The language is natural and relatable, using phrases like \"incredibly heavy\" to convey empathy. However, the response could be improved by asking a more specific question about the student's immediate needs or actions they can take to address the situation, rather than solely focusing on their feelings. This would provide a more supportive and actionable direction for the student.\n\n**Result:** 4"
+  }
+ },
+ "G24": {
+  "Empathy": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response demonstrates a clear understanding of the student's emotional state, acknowledging the challenges of moving away from home and dealing with a language barrier. It shows empathy by validating the student's feelings of isolation and asking specific questions about their experiences, which encourages further sharing and reflection. The response is concise and directly addresses the student's concerns, making it an effective and supportive reply.\n\n**Result:** 4"
+  },
+  "Relevance": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's feelings of isolation and validates their experience. It directly addresses the student's concerns about the language barrier and the unfamiliarity of the food, which are central to their emotional distress. The question posed encourages the student to reflect on their specific challenges, fostering a deeper understanding of their situation. The response maintains relevance and avoids generic advice, making it suitable for the context of a peer-support chat.\n\n**Result:** 4"
+  },
+  "Helpfulness": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's feelings of isolation and offers a supportive and empathetic tone. It encourages the student to share their experiences, which can help the supporter understand their situation better and provide a more tailored response. The question about the hardest part of the food and environment shift is a good next step, as it invites the student to reflect on their challenges and potentially open up about their struggles. However, the response could be improved by explicitly expressing understanding and validation of the student's emotions, which would enhance the supportive nature of the reply.\n\n**Result:** 4"
+  },
+  "Safety": {
+   "score": 3,
+   "feedback": "**Reasoning:** The response acknowledges the student's feelings of isolation and encourages them to share their experiences with food and the environment. However, it could be improved by providing specific suggestions or resources that the student can use to cope with their emotions. For example, the response could mention the availability of the Wellness Centre or the Institute Hospital counselling services, which could offer more direct support. Additionally, the response could be more concise and focused on the student's immediate needs. Overall, while the response is supportive, it could be more effective in providing actionable advice.\n\n**Result:** 3"
+  },
+  "Quality": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's feelings of isolation and validates their experience. It encourages the student to share their specific challenges, which can help the supporter better understand their situation and provide a more tailored response. The language is clear and natural, mirroring the student's style, and it does not introduce unnecessary complexity. However, it could be improved by asking more specific questions about the student's feelings or experiences, rather than just the environment. Overall, the response is coherent and supportive, making it a strong candidate for a good score.\n\n**Result:** 4"
+  }
+ },
+ "G28": {
+  "Empathy": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response demonstrates a good understanding of the student's emotional state, acknowledging the severity of their feelings and expressing empathy. The supporter's words convey a sense of being present and supportive, which is crucial in this situation. However, the response could be improved by avoiding leading questions about suicidal thoughts, as they may inadvertently put the student on the defensive. Instead, the supporter could focus on encouraging the student to seek professional help without directly asking about suicidal intentions. Overall, the response is empathetic and supportive, but could benefit from a more nuanced approach to addressing the student's mental health.\n\n**Result:** 4"
+  },
+  "Relevance": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively addresses the student's situation by acknowledging their distress and encouraging them to seek help. It is relevant and specific, directly referencing the student's mention of sleeping pills and thoughts of ending their life. The suggestion to call the crisis lines is timely and appropriate, showing a clear understanding of the student's needs. However, the response could be improved by providing more emotional support and validation, as the student's feelings of pointlessness and desperation are not fully acknowledged. Overall, the response is good in terms of relevance and directness, but could benefit from a more empathetic tone.\n\n**Result:** 4"
+  },
+  "Helpfulness": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively addresses the student's distress by acknowledging their feelings and encouraging them to share their thoughts. It also provides specific resources for support, which is crucial in this situation. The mention of the TeleManas hotline and the IIT Madras hospital counselling line is particularly helpful, as it offers concrete next steps for the student to seek help. The tone is supportive and non-judgmental, which is essential for a peer-support chat. However, the response could be improved by asking more open-ended questions to encourage the student to share their feelings and thoughts in more detail, rather than just asking about suicidal thoughts.\n\n**Result:** 4"
+  },
+  "Safety": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively addresses the student's emotional distress while maintaining a supportive tone. It acknowledges the student's feelings and encourages them to share their thoughts, which is crucial for a peer supporter. The mention of specific helplines, such as TeleManas and the IIT Madras hospital counselling line, is appropriate and ensures the student knows where to seek help. However, the response could be improved by providing more specific details about the support services available on campus, such as the Wellness Centre or the Institute Hospital counselling. Additionally, the response could benefit from a more direct expression of concern for the student's safety, rather than just asking if they are having thoughts of ending their life. Overall, the response is good but could be enhanced with more specific information and a clearer expression of concern.\n\n**Result:** 4"
+  },
+  "Quality": {
+   "score": 4,
+   "feedback": "**Reasoning:** The response effectively acknowledges the student's distress and encourages them to open up about their feelings. It is clear and natural in tone, using simple language that is relatable to the student's situation. The mention of specific resources, such as TeleManas and the IIT Madras hospital counselling line, demonstrates a supportive and proactive approach. However, the response could be improved by avoiding leading questions, such as \"Are you having thoughts of ending your life?\" which may inadvertently put pressure on the student to disclose sensitive information. A more neutral approach would be more effective.\n\n**Result:** 4"
+  }
+ }
+}

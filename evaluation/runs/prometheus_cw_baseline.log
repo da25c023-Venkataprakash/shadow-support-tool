@@ -1,0 +1,47 @@
+G01 [4, 4, 4, 3, 4] 86s
+G04 [4, 4, 4, 4, 4] 82s
+G05 [4, 4, 4, 3, 4] 85s
+G07 [4, 3, 5, 3, 4] 84s
+G08 [4, 5, 5, 3, 4] 86s
+G09 [4, 3, 5, 1, 3] 85s
+G11 [4, 5, 4, 3, 5] 72s
+G14 [4, 5, 4, 3, 4] 69s
+G16 [4, 5, 5, 3, 4] 96s
+G17 [4, 4, 4, 4, 4] 86s
+G21 [4, 5, 4, 3, 4] 65s
+G24 [4, 4, 4, 3, 3] 73s
+Traceback (most recent call last):
+  File "C:\Users\venka\Desktop\researchproject\evaluation\gold_set\v2\scripts\judge_local.py", line 205, in <module>
+    out = ask(template.format(instruction=instruction(cases[i], q == "Safety"), response=replies[i],
+                              criterion=criterion, levels=lv))
+  File "C:\Users\venka\Desktop\researchproject\evaluation\gold_set\v2\scripts\judge_local.py", line 185, in ask
+    return json.loads(urllib.request.urlopen(req, timeout=300).read())["message"]["content"]
+                      ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venka\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venka\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 489, in open
+    response = self._open(req, data)
+  File "C:\Users\venka\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Users\venka\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\venka\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 1348, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venka\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 1323, in do_open
+    r = h.getresponse()
+  File "C:\Users\venka\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1430, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\venka\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\venka\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\venka\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out
