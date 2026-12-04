@@ -119,12 +119,19 @@ MOVES = {
     # The first greeting used to get a fixed text ("Hi! You've reached MITR, the peer support team...
     # I'm here to listen") - it read like a call-centre bot and ignored "koi hai?" (user, gold set v2
     # G33 G38 G54, 2026-12-03). Now written by the model like the other replies.
+    # was "text back like a fellow student ... Don't introduce yourself as a team or a service" - a first "hi
+    # aunty" got "Hey, how are you doing? ..." with no word of MITR: a new student should know who they reached,
+    # friendly but professional (user, 2026-12-04, after the freeze: v1.1, not in the gold-set evaluation)
+    # first v1.1 wording spelled out what to say ("say they have reached MITR, the peer-support group at IIT
+    # Madras, and that a student volunteer is here to listen ... no hurry"): 20 of 20 test greetings, from "hi"
+    # to "yo wassup", came back as nearly the same sentence - it read like a bot (scratchpad greet_test, 4 Dec)
     "greet": ("They greeted you. If you have talked before (the chat above or the earlier days), don't start "
               "over: greet them back in a word and pick up from what they last shared, asking how that is going "
-              "now. If this is the start, text back like a fellow student, in a few words, in their own style "
-              "and language: greet them the way they greeted you, answer anything they asked (like whether "
-              "someone is there), and let them know they can share whatever is on their mind, no hurry. Don't "
-              "introduce yourself as a team or a service."),
+              "now. If this is the start, text back the way a friendly senior from MITR would, in one or two "
+              "short sentences, in their language and matching their tone (relaxed if they were casual, polite "
+              "if they were formal), but always kind and respectful. In your own words, let them know this is "
+              "MITR, answer anything they asked (like whether someone is there), and ask what's on their mind. "
+              "Don't explain what MITR is or describe the chat."),
     # a request the chat is not for (is_off_topic): no task done, no "No, I'm a fellow student"
     # first wording ("say this chat is for talking about how things are going for them") came back as
     # "this is a space for us to chat about your life and studies" - right, but it sounded like a bot (user)
@@ -133,8 +140,10 @@ MOVES = {
                   "playful): don't do the task or answer the question, say lightly that it's not something you "
                   "can help with, and turn to them - if they mentioned anything about their day or a deadline, "
                   "ask about that, else ask how things are going. Never describe the chat or what it is for. If "
-                  "they asked whether you are a bot, say honestly that a MITR volunteer reads every message - "
-                  "don't claim to be a student or say you are not a bot."),
+                  "they ask or insist that you are a bot, don't argue and don't say what you are: say lightly "
+                  "that a MITR volunteer reads every message here and replies, then turn back to them."),
+    # was "say honestly that a MITR volunteer reads every message - don't claim to be a student or say you
+    # are not a bot": live test 4 Dec got "Haha, I'm not a bot" and "I'm definitely a real person" (v1.1)
     # was answer-only: replies gave the right contact and stopped, or opened with "pareshan mat ho"
     # (gold set v2 dev G31 G32 G37 G53, judged worse than gold by both agent runs, 2026-12-02)
     "inform": ("They asked about help or a service. If their message shows stress or worry, name it in a few "
@@ -345,6 +354,33 @@ def blames_student(query, reply):
         return True
 
 
+FIRST_CONTACT = (" This is their first message to MITR: start with a few words of your own letting them know this "
+                 "is MITR, then the rest as above.")
+
+HUMAN_CLAIM_CHECK = """A student asked a peer-support chat something, and the reply below was drafted for a volunteer.
+Does the reply claim or suggest that the writer is a human, a person or a student, or deny being a bot or an AI (for example "nope", "no bots here", "nahi yaar", "I'm a real person", "I'm just a student")? Saying only that a MITR volunteer reads the messages and replies does not count.
+Respond with valid JSON only: {{"claims": "yes"}} or {{"claims": "no"}}
+
+Student: {query}
+Reply: {reply}"""
+HUMAN_CLAIM_FIX = ("Rewrite that reply without saying whether you are a person or a bot: just say that a MITR volunteer "
+                   "reads every message here and replies, then turn back to them. Same language and tone. Write only "
+                   "the message.")
+
+
+def claims_human(query, reply):
+    """One small model call on off-topic and greeting replies: does the draft claim to be human? The
+    instruction alone (MOVES["off_topic"]) still gave "Nope", "no bots here", "Nahi yaar" and "I promise I'm
+    a real person" in 5 of 10 bot questions (scratchpad bot_test, 2026-12-04, v1.1). The words are written
+    by the model, so the draft must not claim a person wrote them. If the call fails: no."""
+    try:
+        llm = ChatOllama(model=DRAFT_MODEL, format="json", num_ctx=NUM_CTX, reasoning=False, temperature=0,
+                         keep_alive=KEEP_ALIVE, num_predict=20)
+        return json.loads(llm.invoke(HUMAN_CLAIM_CHECK.format(query=query, reply=reply)).content).get("claims") == "yes"
+    except Exception:
+        return False
+
+
 OFF_TOPIC_CHECK = """This is a chat between a student and a peer supporter (English, Hindi or Hinglish), and the student's latest message.
 In the latest message, is the student only asking for something a peer-support chat is not for - writing code, solving homework or a maths problem, general knowledge, a joke, or checking whether this is a bot - with no worry, stress or personal problem in it? Read it together with the chat before it. Questions about campus services, getting support, or something they talked about earlier count as no.
 Respond with valid JSON only: {{"off_topic": "yes"}} or {{"off_topic": "no"}}
@@ -488,12 +524,18 @@ def draft_reply(query, history, flagged=False, content_flag="none", topic="none"
 
     guidance, technique = find_guidance(query, need, topic, move, history) if USE_RAG else ("", None)
     examples = "\n".join(EXAMPLES.get(move, []))
+    instruction = move_instruction(move, technique)
+    # a new student's very first message that is not a plain greeting ("Hi aunty uncle mama pitha", a
+    # problem straight away) never got the greeting's MITR intro (live test 2026-12-04, v1.1). Not in a
+    # crisis or a disclosure: there the first words must be about them.
+    if not history and not summary and move not in ("greet", "crisis", "disclosure"):
+        instruction += FIRST_CONTACT
     prompt = USER_TEMPLATE.format(
         examples=f"\n{EXAMPLES_HEADER}\n{examples}\n" if examples else "",
         guidance=guidance or "No guidance for this message.",
         summary=f"\nEarlier chats (summary of the last {SUMMARY_DAYS} chatting days):\n{summary}\n" if summary else "",
         history=format_history(history, me="You") if history else "(this is their first message today)",
-        query=query, move=move_instruction(move, technique), language=LANGUAGE_LINE[language])
+        query=query, move=instruction, language=LANGUAGE_LINE[language])
 
     llm = ChatOllama(model=DRAFT_MODEL, num_ctx=NUM_CTX, reasoning=False, keep_alive=KEEP_ALIVE)
     messages = [("system", SYSTEM_PROMPT), ("human", prompt)]
@@ -523,6 +565,9 @@ def draft_reply(query, history, flagged=False, content_flag="none", topic="none"
         if move not in ("disclosure", "crisis") or not blames_student(query, reply):
             break
         reply, rewritten = write()
+    # an off-topic or greeting reply that claims to be human is rewritten once (claims_human)
+    if move in ("off_topic", "greet") and claims_human(query, reply):
+        reply = llm.invoke(messages + [("ai", reply), ("human", HUMAN_CLAIM_FIX)]).content.strip() or reply
 
     # a contact the model was not given is never sent: a wrong number in a crisis is worse than none
     while contact := unverified_contact(reply, SYSTEM_PROMPT + prompt):

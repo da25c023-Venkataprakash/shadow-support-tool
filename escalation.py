@@ -94,6 +94,33 @@ JSON_WITH_STRATEGY = ('{"escalate": "no", "content_flag": "none", "topic": "none
 DEVANAGARI = re.compile(r"[ऀ-ॿ]")
 
 
+LANGUAGE_CHECK = """What language is the student's LATEST message written in: "english", or "hinglish" (Hindi written in Roman letters, alone or mixed with English)?
+A few non-English words or names in an English sentence are still "english". Only if the latest message is too short to tell (like "ok", "haan", "hmm"), go by their earlier messages. If the student said they don't understand Hindi or asked for English, answer "english".
+Respond with valid JSON only: {{"language": "english"}} or {{"language": "hinglish"}}
+
+Student's earlier messages (only for a message too short to tell):
+{messages}
+
+Student's latest message: {latest}"""
+
+
+def student_language(message, history_text, fallback):
+    """English or Hinglish from the student's OWN messages only (last 3 + this one). In the main
+    classification the bot's Hinglish replies in the history pulled English messages to Hinglish: "Too bored,
+    so want someone to chat bu hahahaha" got a Hinglish reply and the student wrote "I don't know that
+    language" - still Hinglish when the prompt said to ignore the replies (live test + scratchpad lang_test,
+    2026-12-04, v1.1). One small call; if it fails, the main classifier's label."""
+    said = [l[len("Student:"):].strip() for l in history_text.splitlines() if l.startswith("Student:")][-3:]
+    try:
+        llm = ChatOllama(model=CLASSIFY_MODEL, format="json", num_ctx=NUM_CTX, reasoning=False, temperature=0,
+                         keep_alive=KEEP_ALIVE, num_predict=20)
+        answer = json.loads(llm.invoke(LANGUAGE_CHECK.format(
+            messages="\n".join(f"- {m}" for m in said) or "(none)", latest=message)).content).get("language")
+    except Exception:
+        answer = fallback
+    return "hinglish" if answer in ("hinglish", "hindi") else "english"
+
+
 def classify_message(message, history_text="(none)", number=1):
     """history_text: earlier messages as lines ("Student: ..." / "Volunteer [reflect]: ...").
     number: which student message of today this is. Without the strategy part
@@ -118,7 +145,7 @@ def classify_message(message, history_text="(none)", number=1):
     if DEVANAGARI.search(message):
         language = "hindi"
     else:
-        language = "hinglish" if result.get("language") in ("hinglish", "hindi") else "english"
+        language = student_language(message, history_text, result.get("language"))
     # one reply type, or a pair in the allowed order (first a warm move, then a question or suggestion);
     # anything else keeps only its first valid part
     parts = [s.strip() for s in str(strategy or "").split("+") if s.strip()]

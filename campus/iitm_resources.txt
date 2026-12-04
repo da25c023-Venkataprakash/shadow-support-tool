@@ -165,3 +165,13 @@ How to reach: Email or phone
 Contact: +91 44 2257 8051, dostoffice@smail.iitm.ac.in
 Source: https://dost.iitm.ac.in/wellness-overview
 Checked: 2026-10-10
+---
+ID: PLACEMENT
+Name: Placement and Internship Office (part of the Career Pathway Centre, CPC)
+For: Questions about placements and internships: registration, the placement phases, eligibility and the rules for each round, company processes. The office runs the placement season; it does not give counselling.
+Who: All students taking part in campus placements or internships
+How to reach: Email or phone; Humanities and Sciences Block (HSB), Ground Floor
+Contact: placement@iitm.ac.in, 044 2257 8130, 044 2257 8133
+Confirm: the CPC's own email differs between official sources (cpc@iitm.ac.in on the placement site, cpc@zmail.iitm.ac.in in the CPC report 2024-25) - only the placement office's general contact is listed here
+Source: https://placement.iitm.ac.in/ ; https://dost.iitm.ac.in/cpc-overview.php
+Checked: 2026-12-04
