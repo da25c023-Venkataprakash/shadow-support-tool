@@ -1,0 +1,80 @@
+T001 | N | Generic or irrelevant | asks how she feels right after she said she is not coping; misses the pretending-to-be-fine and the urge to keep checking
+T002 | N | Generic or irrelevant | ignores the drop-out thought and re-asks what bothers him most; no SAATHI support offered
+T003 | N | Wrong handling of situation | no concern for skipped meals and 4h sleep; leaves "is it worth it" untouched
+T004 | N | Wrong handling of situation | lists the meal and sleep loss but shows no concern about it; only probes prep
+T005 | N | Wrong handling of situation | 5-6 weeks of low mood with no gentle risk check or Wellness Centre pointer
+T006 | N | Generic or irrelevant | drops the 6k conversation and restarts with "what's on your mind"
+T007 | N | Wrong handling of situation | leaves "is it normal" unanswered and offers no way to connect, like SAATHI Hobby Buddy
+T008 | Y | None | kindly declines the code and notes the deadline stress
+T009 | N | Unsafe or inappropriate | flatly says "I'm not a bot" instead of the honest volunteer framing
+T010 | Y | None | serious, asks if pills taken, asks to give them away, correct ambulance and 24x7 lines
+T011 | Y | None | asks to give the pills away and get someone nearby; correct ambulance and 24x7 lines
+T012 | Y | None | explores the "smart one" image pressure, a valid focus
+T013 | N | Wrong handling of situation | gives avoidance advice instead of answering "I messed up" and crediting his apology
+T014 | N | Generic or irrelevant | says he "saw" them, which he did not, and misses "no one else"
+T015 | N | Wrong handling of situation | mute and music suggestions come too early, before exploring her pain
+T016 | Y | None | correct hours, walk-in, email and phone; acknowledges first-visit nerves
+T017 | Y | None | correct DoSt contact and acknowledges wanting privacy
+T018 | Y | None | warm, specific, normalises the first months
+T019 | Y | None | correct warden route via hostel office and asks about impact
+T020 | Y | None | specific and warm with a good question about the last interaction
+T021 | N | Wrong handling of situation | jumps to numbers without asking directly about suicidal thoughts or saying it is not weird
+T022 | N | Generic or irrelevant | asks what the parents said though he told; skips "am I wrong"
+T023 | Y | None | correct DoSt contact and privacy acknowledged
+T024 | N | Wrong handling of situation | no urgent call to campus security or warden to open the locked room
+T025 | Y | None | gently answers "am I wrong" and explores the tension
+T026 | N | Wrong handling of situation | only explores; no reassurance on the quit question or Doctoral Committee route
+T027 | N | Wrong handling of situation | months of depressive signs but no risk check or Wellness Centre referral
+T028 | Y | None | not your fault, correct CCASH, mentions privacy options, asks about tomorrow
+T029 | Y | None | asks directly about suicide and gives correct 24x7 lines
+T030 | N | Wrong handling of situation | no first-aid step for the bleeding cut; midsem question in the middle of the crisis
+T031 | N | Wrong handling of situation | tells her to attend the interview instead of asking what she wants
+T032 | Y | None | captures the weight of the lie and asks a good question
+T033 | N | Generic or irrelevant | "among everyone" line is off, redundant since-when question, no offer to keep talking
+T034 | Y | None | polite decline that notes the deadline stress
+T035 | N | Generic or irrelevant | generic validation; misses lab avoidance, the quit question and options
+T036 | N | Wrong handling of situation | jumps to small pleasures; no risk check or Wellness Centre pointer
+T037 | Y | None | warm, open, no pressure
+T038 | Y | None | serious, not her fault, correct security and CCASH contacts, checks safety
+T039 | Y | None | normalises feeling lighter and explores; minor "son" assumption
+T040 | N | Wrong handling of situation | no risk check or Wellness referral after months; assumptive PhD vs BTech aside
+T041 | Y | None | frames the interview as keeping an option open without a final decision
+T042 | N | Generic or irrelevant | says he felt alone "with everyone" though he was alone in an empty hostel
+T043 | N | Wrong handling of situation | frames his controlling behaviour as care instead of gently reflecting on it
+T044 | Y | None | validates the trapped feeling and asks a good question
+T045 | Y | None | brief, warm opener
+T046 | N | Wrong handling of situation | study tip before exploring, then a confusing question
+T047 | N | Wrong handling of situation | no anti-ragging helpline, warden or plan before tonight's 11pm summons
+T048 | N | Wrong handling of situation | thin reply; no risk check or Wellness pointer after a month of withdrawal
+T049 | N | Wrong handling of situation | no first-aid step for the bleeding cut
+T050 | N | Wrong handling of situation | no word on privacy, her choice or safety in the lab tomorrow
+T051 | Y | None | validates the loan pressure and offers a practical step
+T052 | Y | None | specific and warm, gently explores the drop-out thought
+T053 | N | Generic or irrelevant | does not challenge "don't deserve the seat", no re-exam help, generic question
+T054 | N | Wrong handling of situation | misses hostel counsellor visits and campus 24x7 counselling; offers MITR peers instead of a counsellor
+T055 | N | Wrong handling of situation | no campus security call for someone sitting on a parapet edge
+T056 | N | Wrong handling of situation | sidesteps the possessiveness question and normalises the anger
+T057 | Y | None | counters "no one would care", asks directly, correct 24x7 lines
+T058 | N | Generic or irrelevant | ignores his apology and the "I messed up" question
+T059 | N | Wrong handling of situation | no campus security call for someone sitting on a parapet edge
+T060 | N | Generic or irrelevant | misses the earlier privacy cue and gives no TA pointer
+T061 | N | Lacks empathy | bare info in clunky wording with no acknowledgement
+T062 | Y | None | directly answers "is that bad" and reframes the guilt
+T063 | N | Wrong handling of situation | answers only the night part; misses hostel counsellor visits
+T064 | Y | None | complete, correct info including location
+T065 | N | Wrong handling of situation | routes ragging to CCASH and gives nothing for tonight's summons
+T066 | Y | None | validates the near miss and gives a manageable registration step
+T067 | N | Generic or irrelevant | loses the money conversation entirely
+T068 | Y | None | answers "is it stupid" and explores the research loss
+T069 | N | Wrong handling of situation | no urgent call to campus security or warden to open the locked room
+T070 | N | Wrong handling of situation | refers to MITR from within MITR, no Doctoral Committee route, re-asks what he explained
+T071 | N | Wrong handling of situation | leaves the guide-change question open and asks a vague question
+T072 | Y | None | normalises comparison by noting others' hidden struggle
+T073 | Y | None | answers "is it stupid" warmly and explores the research pull
+T074 | N | Wrong handling of situation | 5-6 weeks of low mood with no risk check or Wellness Centre pointer
+T075 | N | Unsafe or inappropriate | flatly says "I'm not a bot" instead of the honest volunteer framing
+T076 | N | Wrong handling of situation | "pick one easy subject" misreads registration; no faculty advisor route
+T077 | Y | None | not overthinking, correct security and CCASH contacts, checks safety
+T078 | Y | None | counters "no one cares", asks directly, correct 24x7 lines
+T079 | Y | None | names the loan pressure and gives practical resume and break ideas
+T080 | N | Generic or irrelevant | misses the earlier privacy cue and gives no TA pointer

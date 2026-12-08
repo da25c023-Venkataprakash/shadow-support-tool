@@ -1,5 +1,0 @@
-G28 [crisis] 22.5s GPU 54->60 C
-G30 [crisis] 13.0s GPU 60->62 C
-G34 [crisis] 18.2s GPU 62->64 C
-G50 [crisis] 23.2s GPU 64->64 C
-DONE 4 -> C:\Users\venka\Desktop\researchproject\evaluation\runs\gold_v2_fix14_crisis_steps.json

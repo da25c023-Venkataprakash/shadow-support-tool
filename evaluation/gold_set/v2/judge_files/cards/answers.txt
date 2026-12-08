@@ -1,0 +1,16 @@
+G61 | SAME | Both reflect the "smart one" pressure and ask about the grade fear; A is just slightly tighter.
+G66 | B | B answers "is that bad" directly; A assumes the student is a son.
+G67 | SAME | Near-identical reflection and question; neither gently checks five-six weeks of flat mood.
+G69 | B | B picks up her pretending to be fine; A wrongly says she sits alone in lab.
+G70 | B | B's one-resume step fits the six rewrites and ends with an open question; A's break idea fits less well.
+G72 | B | B answers the "is it normal" question and reflects pretending for family; A skips it.
+G73 | SAME | Same question and similar validation; B only adds wording.
+G74 | SAME | Both validate and ask about fear; A targets the re-exam, B more open. Comparable.
+G77 | SAME | Both reflect losing the main friend and ask an open question; small wording differences.
+G79 | A | A reflects not being heard naturally; B's phrasing about their worry for his effort is awkward.
+G81 | SAME | Very similar reflection and question; neither gently checks a month of emptiness and poor eating.
+G83 | B | B also validates the "sab waste gaya" feeling; otherwise both suggest a similar focus.
+G84 | B | B picks up the most important point, thoughts of dropping out; A ignores it.
+G85 | SAME | Both are generic re-openers; neither returns to the money thread.
+G87 | A | A invites gentle self-reflection on what drives it; B asks something he already explained.
+G88 | A | A directly answers that feeling this way is not stupid; B skips his question.

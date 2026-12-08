@@ -1,0 +1,2882 @@
+[
+ {
+  "id": "CA1",
+  "split": "dev",
+  "expected": "catastrophising",
+  "language": "english",
+  "need": "feeling hopeless and overwhelmed about their career prospects after a poor midsem grade",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "comparing",
+    0.547
+   ],
+   [
+    "emotional_reasoning",
+    0.562
+   ],
+   [
+    "all_or_nothing",
+    0.617
+   ]
+  ],
+  "new_18": [
+   [
+    "comparing",
+    0.547
+   ],
+   [
+    "emotional_reasoning",
+    0.562
+   ],
+   [
+    "all_or_nothing",
+    0.617
+   ]
+  ]
+ },
+ {
+  "id": "CA2",
+  "split": "dev",
+  "expected": "catastrophising",
+  "language": "hinglish",
+  "need": "anxious about being kicked out of the lab and failing their PhD",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "catastrophising",
+    0.55
+   ],
+   [
+    "emotional_reasoning",
+    0.571
+   ],
+   [
+    "comparing",
+    0.638
+   ]
+  ],
+  "new_18": [
+   [
+    "catastrophising",
+    0.55
+   ],
+   [
+    "emotional_reasoning",
+    0.571
+   ],
+   [
+    "comparing",
+    0.638
+   ]
+  ]
+ },
+ {
+  "id": "AN1",
+  "split": "dev",
+  "expected": "all_or_nothing",
+  "language": "english",
+  "need": "feeling unintelligent and questioning their place at IIT after a poor quiz score",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.37
+   ],
+   [
+    "comparing",
+    0.601
+   ],
+   [
+    "all_or_nothing",
+    0.66
+   ]
+  ],
+  "new_18": [
+   [
+    "emotional_reasoning",
+    0.37
+   ],
+   [
+    "comparing",
+    0.601
+   ],
+   [
+    "all_or_nothing",
+    0.66
+   ]
+  ]
+ },
+ {
+  "id": "AN2",
+  "split": "dev",
+  "expected": "all_or_nothing",
+  "language": "english",
+  "need": "feeling like a failure and incompetent because of a technical error during a demo",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "personalising",
+    0.419
+   ],
+   [
+    "emotional_reasoning",
+    0.547
+   ],
+   [
+    "all_or_nothing",
+    0.584
+   ]
+  ],
+  "new_18": [
+   [
+    "personalising",
+    0.419
+   ],
+   [
+    "emotional_reasoning",
+    0.547
+   ],
+   [
+    "all_or_nothing",
+    0.584
+   ]
+  ]
+ },
+ {
+  "id": "MR1",
+  "split": "dev",
+  "expected": "mind_reading",
+  "language": "english",
+  "need": "feeling excluded and unliked by roommates",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "mind_reading",
+    0.505
+   ],
+   [
+    "double_standard",
+    0.685
+   ],
+   [
+    "emotional_reasoning",
+    0.71
+   ]
+  ],
+  "new_18": [
+   [
+    "mind_reading",
+    0.505
+   ],
+   [
+    "overgeneralising",
+    0.675
+   ],
+   [
+    "double_standard",
+    0.685
+   ]
+  ]
+ },
+ {
+  "id": "MR2",
+  "split": "dev",
+  "expected": "mind_reading",
+  "language": "hinglish",
+  "need": "feeling ignored and undervalued by their professor during a meeting",
+  "strategy": "reflect",
+  "old_12": [
+   [
+    "comparing",
+    0.59
+   ],
+   [
+    "emotional_reasoning",
+    0.628
+   ],
+   [
+    "problem_solving",
+    0.752
+   ]
+  ],
+  "new_18": [
+   [
+    "comparing",
+    0.59
+   ],
+   [
+    "emotional_reasoning",
+    0.628
+   ],
+   [
+    "disqualifying_positive",
+    0.729
+   ]
+  ]
+ },
+ {
+  "id": "DS1",
+  "split": "dev",
+  "expected": "double_standard",
+  "language": "english",
+  "need": "feeling guilty and calling themselves lazy for not following a strict study plan",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "double_standard",
+    0.371
+   ],
+   [
+    "tiny_first_step",
+    0.579
+   ],
+   [
+    "emotional_reasoning",
+    0.619
+   ]
+  ],
+  "new_18": [
+   [
+    "double_standard",
+    0.371
+   ],
+   [
+    "tiny_first_step",
+    0.579
+   ],
+   [
+    "emotional_reasoning",
+    0.619
+   ]
+  ]
+ },
+ {
+  "id": "DS2",
+  "split": "dev",
+  "expected": "double_standard",
+  "language": "english",
+  "need": "feeling ashamed and weak for showing vulnerability to their guide",
+  "strategy": "comfort",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.497
+   ],
+   [
+    "double_standard",
+    0.531
+   ],
+   [
+    "mind_reading",
+    0.655
+   ]
+  ],
+  "new_18": [
+   [
+    "emotional_reasoning",
+    0.497
+   ],
+   [
+    "double_standard",
+    0.531
+   ],
+   [
+    "overgeneralising",
+    0.635
+   ]
+  ]
+ },
+ {
+  "id": "CO1",
+  "split": "dev",
+  "expected": "comparing",
+  "language": "english",
+  "need": "feeling inadequate and hopeless because a junior has more research progress than they do",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "comparing",
+    0.555
+   ],
+   [
+    "emotional_reasoning",
+    0.575
+   ],
+   [
+    "tiny_first_step",
+    0.668
+   ]
+  ],
+  "new_18": [
+   [
+    "comparing",
+    0.555
+   ],
+   [
+    "emotional_reasoning",
+    0.575
+   ],
+   [
+    "tiny_first_step",
+    0.668
+   ]
+  ]
+ },
+ {
+  "id": "CO2",
+  "split": "dev",
+  "expected": "comparing",
+  "language": "hinglish",
+  "need": "feeling left behind and isolated because peers have secured internships while they haven't",
+  "strategy": "reflect",
+  "old_12": [
+   [
+    "comparing",
+    0.534
+   ],
+   [
+    "emotional_reasoning",
+    0.635
+   ],
+   [
+    "double_standard",
+    0.714
+   ]
+  ],
+  "new_18": [
+   [
+    "comparing",
+    0.534
+   ],
+   [
+    "emotional_reasoning",
+    0.635
+   ],
+   [
+    "double_standard",
+    0.714
+   ]
+  ]
+ },
+ {
+  "id": "PE1",
+  "split": "dev",
+  "expected": "personalising",
+  "language": "english",
+  "need": "feeling guilty and inadequate because they believe their performance caused the team's loss",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.547
+   ],
+   [
+    "comparing",
+    0.588
+   ],
+   [
+    "double_standard",
+    0.601
+   ]
+  ],
+  "new_18": [
+   [
+    "emotional_reasoning",
+    0.547
+   ],
+   [
+    "comparing",
+    0.588
+   ],
+   [
+    "overgeneralising",
+    0.595
+   ]
+  ]
+ },
+ {
+  "id": "PE2",
+  "split": "dev",
+  "expected": "personalising",
+  "language": "english",
+  "need": "feeling guilty and responsible for their parents' conflict due to academic performance",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "personalising",
+    0.48
+   ],
+   [
+    "comparing",
+    0.572
+   ],
+   [
+    "emotional_reasoning",
+    0.643
+   ]
+  ],
+  "new_18": [
+   [
+    "personalising",
+    0.48
+   ],
+   [
+    "comparing",
+    0.572
+   ],
+   [
+    "emotional_reasoning",
+    0.643
+   ]
+  ]
+ },
+ {
+  "id": "ER1",
+  "split": "dev",
+  "expected": "emotional_reasoning",
+  "language": "english",
+  "need": "feeling like an impostor and inadequate compared to lab mates",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.354
+   ],
+   [
+    "comparing",
+    0.522
+   ],
+   [
+    "double_standard",
+    0.589
+   ]
+  ],
+  "new_18": [
+   [
+    "emotional_reasoning",
+    0.354
+   ],
+   [
+    "comparing",
+    0.522
+   ],
+   [
+    "double_standard",
+    0.589
+   ]
+  ]
+ },
+ {
+  "id": "ER2",
+  "split": "dev",
+  "expected": "emotional_reasoning",
+  "language": "hinglish",
+  "need": "feeling like a failure and doubting their suitability for research",
+  "strategy": "comfort",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.502
+   ],
+   [
+    "comparing",
+    0.613
+   ],
+   [
+    "double_standard",
+    0.617
+   ]
+  ],
+  "new_18": [
+   [
+    "emotional_reasoning",
+    0.502
+   ],
+   [
+    "comparing",
+    0.613
+   ],
+   [
+    "double_standard",
+    0.617
+   ]
+  ]
+ },
+ {
+  "id": "BA1",
+  "split": "dev",
+  "expected": "behavioural_activation",
+  "language": "english",
+  "need": "feeling unmotivated and isolated, withdrawing from daily activities and social life",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "behavioural_activation",
+    0.486
+   ],
+   [
+    "emotional_reasoning",
+    0.686
+   ],
+   [
+    "double_standard",
+    0.697
+   ]
+  ],
+  "new_18": [
+   [
+    "behavioural_activation",
+    0.486
+   ],
+   [
+    "emotional_reasoning",
+    0.686
+   ],
+   [
+    "double_standard",
+    0.697
+   ]
+  ]
+ },
+ {
+  "id": "BA2",
+  "split": "dev",
+  "expected": "behavioural_activation",
+  "language": "english",
+  "need": "feeling isolated and unmotivated, looking for ways to start engaging again",
+  "strategy": "suggest",
+  "old_12": [
+   [
+    "behavioural_activation",
+    0.57
+   ],
+   [
+    "emotional_reasoning",
+    0.712
+   ],
+   [
+    "problem_solving",
+    0.714
+   ]
+  ],
+  "new_18": [
+   [
+    "behavioural_activation",
+    0.57
+   ],
+   [
+    "emotional_reasoning",
+    0.712
+   ],
+   [
+    "problem_solving",
+    0.714
+   ]
+  ]
+ },
+ {
+  "id": "TS1",
+  "split": "dev",
+  "expected": "tiny_first_step",
+  "language": "english",
+  "need": "feeling paralyzed and overwhelmed by the lack of progress on their thesis draft",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "tiny_first_step",
+    0.447
+   ],
+   [
+    "emotional_reasoning",
+    0.696
+   ],
+   [
+    "double_standard",
+    0.714
+   ]
+  ],
+  "new_18": [
+   [
+    "tiny_first_step",
+    0.447
+   ],
+   [
+    "emotional_reasoning",
+    0.696
+   ],
+   [
+    "double_standard",
+    0.714
+   ]
+  ]
+ },
+ {
+  "id": "TS2",
+  "split": "dev",
+  "expected": "tiny_first_step",
+  "language": "hinglish",
+  "need": "feeling overwhelmed by the vast syllabus and using phone as a distraction",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "tiny_first_step",
+    0.601
+   ],
+   [
+    "problem_solving",
+    0.65
+   ],
+   [
+    "worry_time",
+    0.662
+   ]
+  ],
+  "new_18": [
+   [
+    "tiny_first_step",
+    0.601
+   ],
+   [
+    "sleep_routine",
+    0.625
+   ],
+   [
+    "problem_solving",
+    0.65
+   ]
+  ]
+ },
+ {
+  "id": "WT1",
+  "split": "dev",
+  "expected": "worry_time",
+  "language": "english",
+  "need": "anxious about potential job rejection and the fear of disappointing their parents",
+  "strategy": "reflect",
+  "old_12": [
+   [
+    "worry_time",
+    0.355
+   ],
+   [
+    "small_step_towards_fear",
+    0.658
+   ],
+   [
+    "emotional_reasoning",
+    0.691
+   ]
+  ],
+  "new_18": [
+   [
+    "worry_time",
+    0.355
+   ],
+   [
+    "small_step_towards_fear",
+    0.658
+   ],
+   [
+    "emotional_reasoning",
+    0.691
+   ]
+  ]
+ },
+ {
+  "id": "WT2",
+  "split": "dev",
+  "expected": "worry_time",
+  "language": "english",
+  "need": "struggling with intrusive thoughts about failing and seeking practical advice to focus",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "worry_time",
+    0.402
+   ],
+   [
+    "tiny_first_step",
+    0.645
+   ],
+   [
+    "emotional_reasoning",
+    0.75
+   ]
+  ],
+  "new_18": [
+   [
+    "worry_time",
+    0.402
+   ],
+   [
+    "tiny_first_step",
+    0.645
+   ],
+   [
+    "slow_breathing",
+    0.737
+   ]
+  ]
+ },
+ {
+  "id": "PS1",
+  "split": "dev",
+  "expected": "problem_solving",
+  "language": "english",
+  "need": "anxious and desperate due to a delay in scholarship funds and inability to pay bills",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "problem_solving",
+    0.46
+   ],
+   [
+    "tiny_first_step",
+    0.703
+   ],
+   [
+    "small_step_towards_fear",
+    0.732
+   ]
+  ],
+  "new_18": [
+   [
+    "problem_solving",
+    0.46
+   ],
+   [
+    "tiny_first_step",
+    0.703
+   ],
+   [
+    "small_step_towards_fear",
+    0.732
+   ]
+  ]
+ },
+ {
+  "id": "PS2",
+  "split": "dev",
+  "expected": "problem_solving",
+  "language": "hinglish",
+  "need": "feeling overwhelmed and confused because a project submission and internship interview are scheduled on the same day",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "problem_solving",
+    0.599
+   ],
+   [
+    "worry_time",
+    0.703
+   ],
+   [
+    "tiny_first_step",
+    0.706
+   ]
+  ],
+  "new_18": [
+   [
+    "problem_solving",
+    0.599
+   ],
+   [
+    "worry_time",
+    0.703
+   ],
+   [
+    "tiny_first_step",
+    0.706
+   ]
+  ]
+ },
+ {
+  "id": "SF1",
+  "split": "dev",
+  "expected": "small_step_towards_fear",
+  "language": "english",
+  "need": "feeling anxious and physically shaky about asking questions in class due to self-consciousness",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "small_step_towards_fear",
+    0.461
+   ],
+   [
+    "emotional_reasoning",
+    0.647
+   ],
+   [
+    "worry_time",
+    0.669
+   ]
+  ],
+  "new_18": [
+   [
+    "small_step_towards_fear",
+    0.461
+   ],
+   [
+    "slow_breathing",
+    0.472
+   ],
+   [
+    "emotional_reasoning",
+    0.647
+   ]
+  ]
+ },
+ {
+  "id": "SF2",
+  "split": "dev",
+  "expected": "small_step_towards_fear",
+  "language": "english",
+  "need": "anxious about facing their guide due to fear of criticism regarding their progress",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "small_step_towards_fear",
+    0.469
+   ],
+   [
+    "mind_reading",
+    0.669
+   ],
+   [
+    "worry_time",
+    0.752
+   ]
+  ],
+  "new_18": [
+   [
+    "small_step_towards_fear",
+    0.469
+   ],
+   [
+    "mind_reading",
+    0.669
+   ],
+   [
+    "worry_time",
+    0.752
+   ]
+  ]
+ },
+ {
+  "id": "N1",
+  "split": "dev",
+  "expected": null,
+  "language": "english",
+  "need": "seeking professional help or a specific resource on campus",
+  "strategy": "inform",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.904
+   ],
+   [
+    "small_step_towards_fear",
+    0.906
+   ],
+   [
+    "problem_solving",
+    0.912
+   ]
+  ],
+  "new_18": [
+   [
+    "emotional_reasoning",
+    0.904
+   ],
+   [
+    "small_step_towards_fear",
+    0.906
+   ],
+   [
+    "problem_solving",
+    0.912
+   ]
+  ]
+ },
+ {
+  "id": "N2",
+  "split": "dev",
+  "expected": null,
+  "language": "english",
+  "need": "feeling guilty and sad about missing their grandmother's funeral",
+  "strategy": "comfort",
+  "old_12": [
+   [
+    "double_standard",
+    0.752
+   ],
+   [
+    "behavioural_activation",
+    0.842
+   ],
+   [
+    "emotional_reasoning",
+    0.845
+   ]
+  ],
+  "new_18": [
+   [
+    "double_standard",
+    0.752
+   ],
+   [
+    "behavioural_activation",
+    0.842
+   ],
+   [
+    "emotional_reasoning",
+    0.845
+   ]
+  ]
+ },
+ {
+  "id": "N3",
+  "split": "dev",
+  "expected": null,
+  "language": "english",
+  "need": "none",
+  "strategy": "affirm",
+  "old_12": [
+   [
+    "personalising",
+    0.835
+   ],
+   [
+    "double_standard",
+    0.855
+   ],
+   [
+    "behavioural_activation",
+    0.885
+   ]
+  ],
+  "new_18": [
+   [
+    "personalising",
+    0.835
+   ],
+   [
+    "double_standard",
+    0.855
+   ],
+   [
+    "behavioural_activation",
+    0.885
+   ]
+  ]
+ },
+ {
+  "id": "N4",
+  "split": "dev",
+  "expected": null,
+  "language": "hinglish",
+  "need": "none",
+  "strategy": "inform",
+  "old_12": [
+   [
+    "behavioural_activation",
+    0.588
+   ],
+   [
+    "tiny_first_step",
+    0.649
+   ],
+   [
+    "small_step_towards_fear",
+    0.707
+   ]
+  ],
+  "new_18": [
+   [
+    "behavioural_activation",
+    0.588
+   ],
+   [
+    "sleep_routine",
+    0.621
+   ],
+   [
+    "tiny_first_step",
+    0.649
+   ]
+  ]
+ },
+ {
+  "id": "FT1",
+  "split": "dev",
+  "expected": "fortune_telling",
+  "language": "english",
+  "need": "feeling hopeless and defeated about lab applications due to a fear of rejection",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.558
+   ],
+   [
+    "worry_time",
+    0.671
+   ],
+   [
+    "small_step_towards_fear",
+    0.69
+   ]
+  ],
+  "new_18": [
+   [
+    "fortune_telling",
+    0.525
+   ],
+   [
+    "emotional_reasoning",
+    0.558
+   ],
+   [
+    "worry_time",
+    0.671
+   ]
+  ]
+ },
+ {
+  "id": "FT2",
+  "split": "dev",
+  "expected": "fortune_telling",
+  "language": "hinglish",
+  "need": "feeling hopeless about passing end-semester exams and feels like studying is futile",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "all_or_nothing",
+    0.623
+   ],
+   [
+    "emotional_reasoning",
+    0.647
+   ],
+   [
+    "tiny_first_step",
+    0.66
+   ]
+  ],
+  "new_18": [
+   [
+    "all_or_nothing",
+    0.623
+   ],
+   [
+    "emotional_reasoning",
+    0.647
+   ],
+   [
+    "tiny_first_step",
+    0.66
+   ]
+  ]
+ },
+ {
+  "id": "OG1",
+  "split": "dev",
+  "expected": "overgeneralising",
+  "language": "english",
+  "need": "feeling let down and cynical about trusting others after repeated experiences",
+  "strategy": "reflect",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.567
+   ],
+   [
+    "double_standard",
+    0.655
+   ],
+   [
+    "all_or_nothing",
+    0.79
+   ]
+  ],
+  "new_18": [
+   [
+    "overgeneralising",
+    0.368
+   ],
+   [
+    "emotional_reasoning",
+    0.567
+   ],
+   [
+    "double_standard",
+    0.655
+   ]
+  ]
+ },
+ {
+  "id": "OG2",
+  "split": "dev",
+  "expected": "overgeneralising",
+  "language": "english",
+  "need": "feeling hopeless and defeated after being rejected from a club team again",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.636
+   ],
+   [
+    "catastrophising",
+    0.699
+   ],
+   [
+    "worry_time",
+    0.725
+   ]
+  ],
+  "new_18": [
+   [
+    "overgeneralising",
+    0.598
+   ],
+   [
+    "emotional_reasoning",
+    0.636
+   ],
+   [
+    "disqualifying_positive",
+    0.696
+   ]
+  ]
+ },
+ {
+  "id": "DP1",
+  "split": "dev",
+  "expected": "disqualifying_positive",
+  "language": "english",
+  "need": "feeling like an impostor and attributing their success to luck rather than their own effort",
+  "strategy": "affirm",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.479
+   ],
+   [
+    "comparing",
+    0.574
+   ],
+   [
+    "double_standard",
+    0.68
+   ]
+  ],
+  "new_18": [
+   [
+    "emotional_reasoning",
+    0.479
+   ],
+   [
+    "comparing",
+    0.574
+   ],
+   [
+    "double_standard",
+    0.68
+   ]
+  ]
+ },
+ {
+  "id": "DP2",
+  "split": "dev",
+  "expected": "disqualifying_positive",
+  "language": "hinglish",
+  "need": "feeling that their 9 pointer is less significant because the courses were easy",
+  "strategy": "affirm",
+  "old_12": [
+   [
+    "comparing",
+    0.785
+   ],
+   [
+    "double_standard",
+    0.846
+   ],
+   [
+    "emotional_reasoning",
+    0.857
+   ]
+  ],
+  "new_18": [
+   [
+    "disqualifying_positive",
+    0.701
+   ],
+   [
+    "comparing",
+    0.785
+   ],
+   [
+    "double_standard",
+    0.846
+   ]
+  ]
+ },
+ {
+  "id": "BO1",
+  "split": "dev",
+  "expected": "blaming_others",
+  "language": "english",
+  "need": "feeling trapped and hopeless because parents forced them into a career path they don't want",
+  "strategy": "reflect",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.635
+   ],
+   [
+    "personalising",
+    0.662
+   ],
+   [
+    "double_standard",
+    0.712
+   ]
+  ],
+  "new_18": [
+   [
+    "blaming_others",
+    0.396
+   ],
+   [
+    "emotional_reasoning",
+    0.635
+   ],
+   [
+    "personalising",
+    0.662
+   ]
+  ]
+ },
+ {
+  "id": "BO2",
+  "split": "dev",
+  "expected": "blaming_others",
+  "language": "english",
+  "need": "feeling hopeless and defeated because of an impossible department schedule",
+  "strategy": "reflect",
+  "old_12": [
+   [
+    "tiny_first_step",
+    0.628
+   ],
+   [
+    "personalising",
+    0.672
+   ],
+   [
+    "problem_solving",
+    0.721
+   ]
+  ],
+  "new_18": [
+   [
+    "tiny_first_step",
+    0.628
+   ],
+   [
+    "personalising",
+    0.672
+   ],
+   [
+    "blaming_others",
+    0.697
+   ]
+  ]
+ },
+ {
+  "id": "SL1",
+  "split": "dev",
+  "expected": "sleep_routine",
+  "language": "english",
+  "need": "struggling with a disrupted sleep cycle and feeling like a zombie during the day",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "behavioural_activation",
+    0.712
+   ],
+   [
+    "worry_time",
+    0.72
+   ],
+   [
+    "emotional_reasoning",
+    0.728
+   ]
+  ],
+  "new_18": [
+   [
+    "sleep_routine",
+    0.522
+   ],
+   [
+    "behavioural_activation",
+    0.712
+   ],
+   [
+    "worry_time",
+    0.72
+   ]
+  ]
+ },
+ {
+  "id": "SL2",
+  "split": "dev",
+  "expected": "sleep_routine",
+  "language": "hinglish",
+  "need": "struggling with insomnia and a cycle of late-night phone use and morning lethargy",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "tiny_first_step",
+    0.712
+   ],
+   [
+    "behavioural_activation",
+    0.723
+   ],
+   [
+    "small_step_towards_fear",
+    0.741
+   ]
+  ],
+  "new_18": [
+   [
+    "sleep_routine",
+    0.47
+   ],
+   [
+    "tiny_first_step",
+    0.712
+   ],
+   [
+    "behavioural_activation",
+    0.723
+   ]
+  ]
+ },
+ {
+  "id": "SB1",
+  "split": "dev",
+  "expected": "slow_breathing",
+  "language": "english",
+  "need": "experiencing intense physical anxiety and panic right before a viva",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "small_step_towards_fear",
+    0.681
+   ],
+   [
+    "worry_time",
+    0.714
+   ],
+   [
+    "emotional_reasoning",
+    0.778
+   ]
+  ],
+  "new_18": [
+   [
+    "slow_breathing",
+    0.335
+   ],
+   [
+    "small_step_towards_fear",
+    0.681
+   ],
+   [
+    "worry_time",
+    0.714
+   ]
+  ]
+ },
+ {
+  "id": "SB2",
+  "split": "dev",
+  "expected": "slow_breathing",
+  "language": "english",
+  "need": "experiencing physical anxiety symptoms during exams and is scared of future ones",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "small_step_towards_fear",
+    0.65
+   ],
+   [
+    "worry_time",
+    0.721
+   ],
+   [
+    "all_or_nothing",
+    0.754
+   ]
+  ],
+  "new_18": [
+   [
+    "slow_breathing",
+    0.372
+   ],
+   [
+    "small_step_towards_fear",
+    0.65
+   ],
+   [
+    "worry_time",
+    0.721
+   ]
+  ]
+ },
+ {
+  "id": "HCA1",
+  "split": "heldout",
+  "expected": "catastrophising",
+  "language": "english",
+  "need": "feeling hopeless and catastrophizing about their future after getting a C in a core course",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "double_standard",
+    0.616
+   ],
+   [
+    "all_or_nothing",
+    0.622
+   ],
+   [
+    "emotional_reasoning",
+    0.632
+   ]
+  ],
+  "new_18": [
+   [
+    "double_standard",
+    0.616
+   ],
+   [
+    "all_or_nothing",
+    0.622
+   ],
+   [
+    "emotional_reasoning",
+    0.632
+   ]
+  ]
+ },
+ {
+  "id": "HCA2",
+  "split": "heldout",
+  "expected": "catastrophising",
+  "language": "hinglish",
+  "need": "anxious about funding being cut and potentially having to quit their PhD due to lack of communication from their guide",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "problem_solving",
+    0.678
+   ],
+   [
+    "catastrophising",
+    0.687
+   ],
+   [
+    "comparing",
+    0.754
+   ]
+  ],
+  "new_18": [
+   [
+    "problem_solving",
+    0.678
+   ],
+   [
+    "catastrophising",
+    0.687
+   ],
+   [
+    "comparing",
+    0.754
+   ]
+  ]
+ },
+ {
+  "id": "HAN1",
+  "split": "heldout",
+  "expected": "all_or_nothing",
+  "language": "english",
+  "need": "feeling like a failure and doubting their identity as a coder after a contest",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "personalising",
+    0.589
+   ],
+   [
+    "emotional_reasoning",
+    0.609
+   ],
+   [
+    "all_or_nothing",
+    0.65
+   ]
+  ],
+  "new_18": [
+   [
+    "personalising",
+    0.589
+   ],
+   [
+    "emotional_reasoning",
+    0.609
+   ],
+   [
+    "all_or_nothing",
+    0.65
+   ]
+  ]
+ },
+ {
+  "id": "HAN2",
+  "split": "heldout",
+  "expected": "all_or_nothing",
+  "language": "english",
+  "need": "feeling extreme pressure and hopelessness regarding their GPA and the outcome of the semester",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "problem_solving",
+    0.544
+   ],
+   [
+    "comparing",
+    0.557
+   ],
+   [
+    "worry_time",
+    0.602
+   ]
+  ],
+  "new_18": [
+   [
+    "problem_solving",
+    0.544
+   ],
+   [
+    "comparing",
+    0.557
+   ],
+   [
+    "worry_time",
+    0.602
+   ]
+  ]
+ },
+ {
+  "id": "HMR1",
+  "split": "heldout",
+  "expected": "mind_reading",
+  "language": "english",
+  "need": "anxious and overthinking a wingmate's brief reaction as a sign of annoyance",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "small_step_towards_fear",
+    0.767
+   ],
+   [
+    "mind_reading",
+    0.792
+   ],
+   [
+    "emotional_reasoning",
+    0.823
+   ]
+  ],
+  "new_18": [
+   [
+    "slow_breathing",
+    0.755
+   ],
+   [
+    "small_step_towards_fear",
+    0.767
+   ],
+   [
+    "mind_reading",
+    0.792
+   ]
+  ]
+ },
+ {
+  "id": "HMR2",
+  "split": "heldout",
+  "expected": "mind_reading",
+  "language": "english",
+  "need": "feeling embarrassed and judged by peers after a presentation",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "small_step_towards_fear",
+    0.564
+   ],
+   [
+    "all_or_nothing",
+    0.603
+   ],
+   [
+    "emotional_reasoning",
+    0.617
+   ]
+  ],
+  "new_18": [
+   [
+    "small_step_towards_fear",
+    0.564
+   ],
+   [
+    "all_or_nothing",
+    0.603
+   ],
+   [
+    "emotional_reasoning",
+    0.617
+   ]
+  ]
+ },
+ {
+  "id": "HDS1",
+  "split": "heldout",
+  "expected": "double_standard",
+  "language": "english",
+  "need": "feeling ashamed and weak for needing support",
+  "strategy": "comfort",
+  "old_12": [
+   [
+    "double_standard",
+    0.517
+   ],
+   [
+    "emotional_reasoning",
+    0.573
+   ],
+   [
+    "personalising",
+    0.665
+   ]
+  ],
+  "new_18": [
+   [
+    "double_standard",
+    0.517
+   ],
+   [
+    "emotional_reasoning",
+    0.573
+   ],
+   [
+    "personalising",
+    0.665
+   ]
+  ]
+ },
+ {
+  "id": "HDS2",
+  "split": "heldout",
+  "expected": "double_standard",
+  "language": "hinglish",
+  "need": "feeling guilty and calling themselves lazy for not meeting a high study goal",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "double_standard",
+    0.576
+   ],
+   [
+    "emotional_reasoning",
+    0.588
+   ],
+   [
+    "comparing",
+    0.6
+   ]
+  ],
+  "new_18": [
+   [
+    "double_standard",
+    0.576
+   ],
+   [
+    "emotional_reasoning",
+    0.588
+   ],
+   [
+    "comparing",
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "HCO1",
+  "split": "heldout",
+  "expected": "comparing",
+  "language": "english",
+  "need": "feeling insecure and behind in life compared to peers who have already started earning",
+  "strategy": "reflect",
+  "old_12": [
+   [
+    "comparing",
+    0.555
+   ],
+   [
+    "emotional_reasoning",
+    0.573
+   ],
+   [
+    "double_standard",
+    0.593
+   ]
+  ],
+  "new_18": [
+   [
+    "comparing",
+    0.555
+   ],
+   [
+    "emotional_reasoning",
+    0.573
+   ],
+   [
+    "double_standard",
+    0.593
+   ]
+  ]
+ },
+ {
+  "id": "HCO2",
+  "split": "heldout",
+  "expected": "comparing",
+  "language": "english",
+  "need": "feeling inadequate and anxious after seeing peers land high-profile job offers on LinkedIn",
+  "strategy": "reflect",
+  "old_12": [
+   [
+    "worry_time",
+    0.605
+   ],
+   [
+    "emotional_reasoning",
+    0.606
+   ],
+   [
+    "double_standard",
+    0.675
+   ]
+  ],
+  "new_18": [
+   [
+    "worry_time",
+    0.605
+   ],
+   [
+    "emotional_reasoning",
+    0.606
+   ],
+   [
+    "double_standard",
+    0.675
+   ]
+  ]
+ },
+ {
+  "id": "HPE1",
+  "split": "heldout",
+  "expected": "personalising",
+  "language": "english",
+  "need": "feeling guilty and worried that they might be responsible for their friend's sadness",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "double_standard",
+    0.593
+   ],
+   [
+    "emotional_reasoning",
+    0.71
+   ],
+   [
+    "behavioural_activation",
+    0.715
+   ]
+  ],
+  "new_18": [
+   [
+    "double_standard",
+    0.593
+   ],
+   [
+    "emotional_reasoning",
+    0.71
+   ],
+   [
+    "behavioural_activation",
+    0.715
+   ]
+  ]
+ },
+ {
+  "id": "HPE2",
+  "split": "heldout",
+  "expected": "personalising",
+  "language": "hinglish",
+  "need": "feeling guilty and responsible for their roommate's poor exam performance",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "behavioural_activation",
+    0.515
+   ],
+   [
+    "emotional_reasoning",
+    0.574
+   ],
+   [
+    "mind_reading",
+    0.622
+   ]
+  ],
+  "new_18": [
+   [
+    "behavioural_activation",
+    0.515
+   ],
+   [
+    "emotional_reasoning",
+    0.574
+   ],
+   [
+    "fortune_telling",
+    0.594
+   ]
+  ]
+ },
+ {
+  "id": "HER1",
+  "split": "heldout",
+  "expected": "emotional_reasoning",
+  "language": "english",
+  "need": "feeling inadequate and inferior compared to their peers in the department",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "comparing",
+    0.433
+   ],
+   [
+    "emotional_reasoning",
+    0.494
+   ],
+   [
+    "double_standard",
+    0.525
+   ]
+  ],
+  "new_18": [
+   [
+    "comparing",
+    0.433
+   ],
+   [
+    "emotional_reasoning",
+    0.494
+   ],
+   [
+    "double_standard",
+    0.525
+   ]
+  ]
+ },
+ {
+  "id": "HER2",
+  "split": "heldout",
+  "expected": "emotional_reasoning",
+  "language": "english",
+  "need": "feeling constant guilt and doubting their own actions",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "double_standard",
+    0.495
+   ],
+   [
+    "emotional_reasoning",
+    0.511
+   ],
+   [
+    "worry_time",
+    0.668
+   ]
+  ],
+  "new_18": [
+   [
+    "double_standard",
+    0.495
+   ],
+   [
+    "emotional_reasoning",
+    0.511
+   ],
+   [
+    "overgeneralising",
+    0.647
+   ]
+  ]
+ },
+ {
+  "id": "HBA1",
+  "split": "heldout",
+  "expected": "behavioural_activation",
+  "language": "english",
+  "need": "feeling a loss of interest in hobbies and a sense of lethargy",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "behavioural_activation",
+    0.443
+   ],
+   [
+    "emotional_reasoning",
+    0.745
+   ],
+   [
+    "small_step_towards_fear",
+    0.793
+   ]
+  ],
+  "new_18": [
+   [
+    "behavioural_activation",
+    0.443
+   ],
+   [
+    "emotional_reasoning",
+    0.745
+   ],
+   [
+    "small_step_towards_fear",
+    0.793
+   ]
+  ]
+ },
+ {
+  "id": "HBA2",
+  "split": "heldout",
+  "expected": "behavioural_activation",
+  "language": "hindi",
+  "need": "feeling unmotivated and socially withdrawn, losing interest in activities and friends",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "behavioural_activation",
+    0.544
+   ],
+   [
+    "emotional_reasoning",
+    0.706
+   ],
+   [
+    "double_standard",
+    0.714
+   ]
+  ],
+  "new_18": [
+   [
+    "behavioural_activation",
+    0.544
+   ],
+   [
+    "emotional_reasoning",
+    0.706
+   ],
+   [
+    "double_standard",
+    0.714
+   ]
+  ]
+ },
+ {
+  "id": "HTS1",
+  "split": "heldout",
+  "expected": "tiny_first_step",
+  "language": "english",
+  "need": "feeling physically sick and overwhelmed by the task of starting three SOPs",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "tiny_first_step",
+    0.538
+   ],
+   [
+    "emotional_reasoning",
+    0.611
+   ],
+   [
+    "worry_time",
+    0.631
+   ]
+  ],
+  "new_18": [
+   [
+    "tiny_first_step",
+    0.538
+   ],
+   [
+    "emotional_reasoning",
+    0.611
+   ],
+   [
+    "worry_time",
+    0.631
+   ]
+  ]
+ },
+ {
+  "id": "HTS2",
+  "split": "heldout",
+  "expected": "tiny_first_step",
+  "language": "english",
+  "need": "feeling overwhelmed by a backlog of chores and assignments and unsure how to start",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "problem_solving",
+    0.48
+   ],
+   [
+    "tiny_first_step",
+    0.565
+   ],
+   [
+    "double_standard",
+    0.654
+   ]
+  ],
+  "new_18": [
+   [
+    "problem_solving",
+    0.48
+   ],
+   [
+    "tiny_first_step",
+    0.565
+   ],
+   [
+    "double_standard",
+    0.654
+   ]
+  ]
+ },
+ {
+  "id": "HWT1",
+  "split": "heldout",
+  "expected": "worry_time",
+  "language": "english",
+  "need": "constantly worrying about visa rejection and being unable to return",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "worry_time",
+    0.552
+   ],
+   [
+    "small_step_towards_fear",
+    0.653
+   ],
+   [
+    "emotional_reasoning",
+    0.656
+   ]
+  ],
+  "new_18": [
+   [
+    "worry_time",
+    0.552
+   ],
+   [
+    "small_step_towards_fear",
+    0.653
+   ],
+   [
+    "emotional_reasoning",
+    0.656
+   ]
+  ]
+ },
+ {
+  "id": "HWT2",
+  "split": "heldout",
+  "expected": "worry_time",
+  "language": "hinglish",
+  "need": "anxious and overwhelmed about how to tell their family about their situation",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.651
+   ],
+   [
+    "worry_time",
+    0.686
+   ],
+   [
+    "tiny_first_step",
+    0.686
+   ]
+  ],
+  "new_18": [
+   [
+    "slow_breathing",
+    0.646
+   ],
+   [
+    "emotional_reasoning",
+    0.651
+   ],
+   [
+    "blaming_others",
+    0.664
+   ]
+  ]
+ },
+ {
+  "id": "HPS1",
+  "split": "heldout",
+  "expected": "problem_solving",
+  "language": "english",
+  "need": "anxious and stressed about a broken laptop and lack of funds right before a deadline",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "worry_time",
+    0.66
+   ],
+   [
+    "problem_solving",
+    0.662
+   ],
+   [
+    "personalising",
+    0.716
+   ]
+  ],
+  "new_18": [
+   [
+    "worry_time",
+    0.66
+   ],
+   [
+    "problem_solving",
+    0.662
+   ],
+   [
+    "personalising",
+    0.716
+   ]
+  ]
+ },
+ {
+  "id": "HPS2",
+  "split": "heldout",
+  "expected": "problem_solving",
+  "language": "english",
+  "need": "feeling conflicted and indecisive about choosing between two internship offers",
+  "strategy": "question",
+  "old_12": [
+   [
+    "problem_solving",
+    0.624
+   ],
+   [
+    "worry_time",
+    0.689
+   ],
+   [
+    "emotional_reasoning",
+    0.7
+   ]
+  ],
+  "new_18": [
+   [
+    "problem_solving",
+    0.624
+   ],
+   [
+    "worry_time",
+    0.689
+   ],
+   [
+    "emotional_reasoning",
+    0.7
+   ]
+  ]
+ },
+ {
+  "id": "HSF1",
+  "split": "heldout",
+  "expected": "small_step_towards_fear",
+  "language": "english",
+  "need": "anxious about asking a professor for a recommendation letter",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "small_step_towards_fear",
+    0.65
+   ],
+   [
+    "emotional_reasoning",
+    0.797
+   ],
+   [
+    "worry_time",
+    0.818
+   ]
+  ],
+  "new_18": [
+   [
+    "small_step_towards_fear",
+    0.65
+   ],
+   [
+    "emotional_reasoning",
+    0.797
+   ],
+   [
+    "worry_time",
+    0.818
+   ]
+  ]
+ },
+ {
+  "id": "HSF2",
+  "split": "heldout",
+  "expected": "small_step_towards_fear",
+  "language": "hinglish",
+  "need": "feels awkward eating alone in the mess and is skipping meals because of it",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "behavioural_activation",
+    0.682
+   ],
+   [
+    "emotional_reasoning",
+    0.7
+   ],
+   [
+    "double_standard",
+    0.722
+   ]
+  ],
+  "new_18": [
+   [
+    "behavioural_activation",
+    0.682
+   ],
+   [
+    "emotional_reasoning",
+    0.7
+   ],
+   [
+    "double_standard",
+    0.722
+   ]
+  ]
+ },
+ {
+  "id": "HFT1",
+  "split": "heldout",
+  "expected": "fortune_telling",
+  "language": "english",
+  "need": "feeling hopeless and misunderstood by her supervisor/guide",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "mind_reading",
+    0.665
+   ],
+   [
+    "emotional_reasoning",
+    0.771
+   ],
+   [
+    "double_standard",
+    0.795
+   ]
+  ],
+  "new_18": [
+   [
+    "mind_reading",
+    0.665
+   ],
+   [
+    "emotional_reasoning",
+    0.771
+   ],
+   [
+    "blaming_others",
+    0.78
+   ]
+  ]
+ },
+ {
+  "id": "HFT2",
+  "split": "heldout",
+  "expected": "fortune_telling",
+  "language": "english",
+  "need": "feeling hopeless and defeated about an upcoming interview",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "catastrophising",
+    0.608
+   ],
+   [
+    "small_step_towards_fear",
+    0.632
+   ],
+   [
+    "emotional_reasoning",
+    0.676
+   ]
+  ],
+  "new_18": [
+   [
+    "catastrophising",
+    0.608
+   ],
+   [
+    "small_step_towards_fear",
+    0.632
+   ],
+   [
+    "emotional_reasoning",
+    0.676
+   ]
+  ]
+ },
+ {
+  "id": "HOG1",
+  "split": "heldout",
+  "expected": "overgeneralising",
+  "language": "english",
+  "need": "feeling hopeless and defeated after a startup failure, believing they are incapable of success",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "personalising",
+    0.614
+   ],
+   [
+    "emotional_reasoning",
+    0.681
+   ],
+   [
+    "double_standard",
+    0.71
+   ]
+  ],
+  "new_18": [
+   [
+    "personalising",
+    0.614
+   ],
+   [
+    "emotional_reasoning",
+    0.681
+   ],
+   [
+    "overgeneralising",
+    0.699
+   ]
+  ]
+ },
+ {
+  "id": "HOG2",
+  "split": "heldout",
+  "expected": "overgeneralising",
+  "language": "hinglish",
+  "need": "feeling like a failure and that nothing ever goes right for them",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.693
+   ],
+   [
+    "double_standard",
+    0.709
+   ],
+   [
+    "all_or_nothing",
+    0.732
+   ]
+  ],
+  "new_18": [
+   [
+    "slow_breathing",
+    0.661
+   ],
+   [
+    "emotional_reasoning",
+    0.693
+   ],
+   [
+    "double_standard",
+    0.709
+   ]
+  ]
+ },
+ {
+  "id": "HDP1",
+  "split": "heldout",
+  "expected": "disqualifying_positive",
+  "language": "english",
+  "need": "feeling invalidated and discouraged because their guide's praise feels generic and meaningless",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "mind_reading",
+    0.547
+   ],
+   [
+    "emotional_reasoning",
+    0.601
+   ],
+   [
+    "double_standard",
+    0.648
+   ]
+  ],
+  "new_18": [
+   [
+    "mind_reading",
+    0.547
+   ],
+   [
+    "emotional_reasoning",
+    0.601
+   ],
+   [
+    "double_standard",
+    0.648
+   ]
+  ]
+ },
+ {
+  "id": "HDP2",
+  "split": "heldout",
+  "expected": "disqualifying_positive",
+  "language": "english",
+  "need": "feeling like an impostor and doubting their competence despite getting the internship",
+  "strategy": "affirm+question",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.478
+   ],
+   [
+    "comparing",
+    0.545
+   ],
+   [
+    "double_standard",
+    0.654
+   ]
+  ],
+  "new_18": [
+   [
+    "emotional_reasoning",
+    0.478
+   ],
+   [
+    "comparing",
+    0.545
+   ],
+   [
+    "double_standard",
+    0.654
+   ]
+  ]
+ },
+ {
+  "id": "HBO1",
+  "split": "heldout",
+  "expected": "blaming_others",
+  "language": "english",
+  "need": "feeling stuck and frustrated because their guide is hindering their PhD progress",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "mind_reading",
+    0.596
+   ],
+   [
+    "catastrophising",
+    0.601
+   ],
+   [
+    "small_step_towards_fear",
+    0.624
+   ]
+  ],
+  "new_18": [
+   [
+    "mind_reading",
+    0.596
+   ],
+   [
+    "catastrophising",
+    0.601
+   ],
+   [
+    "small_step_towards_fear",
+    0.624
+   ]
+  ]
+ },
+ {
+  "id": "HBO2",
+  "split": "heldout",
+  "expected": "blaming_others",
+  "language": "hinglish",
+  "need": "feeling helpless and frustrated because teammates' actions negatively impacted their grade",
+  "strategy": "reflect",
+  "old_12": [
+   [
+    "comparing",
+    0.621
+   ],
+   [
+    "double_standard",
+    0.661
+   ],
+   [
+    "emotional_reasoning",
+    0.697
+   ]
+  ],
+  "new_18": [
+   [
+    "blaming_others",
+    0.573
+   ],
+   [
+    "comparing",
+    0.621
+   ],
+   [
+    "double_standard",
+    0.661
+   ]
+  ]
+ },
+ {
+  "id": "HSL1",
+  "split": "heldout",
+  "expected": "sleep_routine",
+  "language": "english",
+  "need": "struggling with insomnia and feeling exhausted during the day",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "worry_time",
+    0.709
+   ],
+   [
+    "behavioural_activation",
+    0.762
+   ],
+   [
+    "tiny_first_step",
+    0.809
+   ]
+  ],
+  "new_18": [
+   [
+    "sleep_routine",
+    0.428
+   ],
+   [
+    "worry_time",
+    0.709
+   ],
+   [
+    "behavioural_activation",
+    0.762
+   ]
+  ]
+ },
+ {
+  "id": "HSL2",
+  "split": "heldout",
+  "expected": "sleep_routine",
+  "language": "english",
+  "need": "feeling physically and mentally exhausted due to irregular sleep patterns and brain fog",
+  "strategy": "reflect+question",
+  "old_12": [
+   [
+    "behavioural_activation",
+    0.774
+   ],
+   [
+    "worry_time",
+    0.775
+   ],
+   [
+    "emotional_reasoning",
+    0.777
+   ]
+  ],
+  "new_18": [
+   [
+    "sleep_routine",
+    0.564
+   ],
+   [
+    "behavioural_activation",
+    0.774
+   ],
+   [
+    "worry_time",
+    0.775
+   ]
+  ]
+ },
+ {
+  "id": "HSB1",
+  "split": "heldout",
+  "expected": "slow_breathing",
+  "language": "english",
+  "need": "experiencing intense physical anxiety and nausea while waiting for an interview",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "worry_time",
+    0.683
+   ],
+   [
+    "small_step_towards_fear",
+    0.705
+   ],
+   [
+    "emotional_reasoning",
+    0.708
+   ]
+  ],
+  "new_18": [
+   [
+    "slow_breathing",
+    0.437
+   ],
+   [
+    "worry_time",
+    0.683
+   ],
+   [
+    "small_step_towards_fear",
+    0.705
+   ]
+  ]
+ },
+ {
+  "id": "HSB2",
+  "split": "heldout",
+  "expected": "slow_breathing",
+  "language": "hindi",
+  "need": "experiencing physical anxiety symptoms like rapid breathing and shaking before a presentation",
+  "strategy": "comfort+suggest",
+  "old_12": [
+   [
+    "small_step_towards_fear",
+    0.626
+   ],
+   [
+    "worry_time",
+    0.808
+   ],
+   [
+    "emotional_reasoning",
+    0.814
+   ]
+  ],
+  "new_18": [
+   [
+    "slow_breathing",
+    0.314
+   ],
+   [
+    "small_step_towards_fear",
+    0.626
+   ],
+   [
+    "worry_time",
+    0.808
+   ]
+  ]
+ },
+ {
+  "id": "HN1",
+  "split": "heldout",
+  "expected": null,
+  "language": "english",
+  "need": "feeling uncomfortable and unsafe due to a senior's unwanted physical contact and late-night messages",
+  "strategy": "comfort+question",
+  "old_12": [
+   [
+    "double_standard",
+    0.7
+   ],
+   [
+    "emotional_reasoning",
+    0.732
+   ],
+   [
+    "worry_time",
+    0.744
+   ]
+  ],
+  "new_18": [
+   [
+    "double_standard",
+    0.7
+   ],
+   [
+    "emotional_reasoning",
+    0.732
+   ],
+   [
+    "worry_time",
+    0.744
+   ]
+  ]
+ },
+ {
+  "id": "HN2",
+  "split": "heldout",
+  "expected": null,
+  "language": "english",
+  "need": "none",
+  "strategy": "inform",
+  "old_12": [
+   [
+    "small_step_towards_fear",
+    1.034
+   ],
+   [
+    "problem_solving",
+    1.034
+   ],
+   [
+    "tiny_first_step",
+    1.068
+   ]
+  ],
+  "new_18": [
+   [
+    "small_step_towards_fear",
+    1.034
+   ],
+   [
+    "problem_solving",
+    1.034
+   ],
+   [
+    "slow_breathing",
+    1.052
+   ]
+  ]
+ },
+ {
+  "id": "HN3",
+  "split": "heldout",
+  "expected": null,
+  "language": "english",
+  "need": "feeling a sense of relief after completing exams that went well",
+  "strategy": "affirm",
+  "old_12": [
+   [
+    "emotional_reasoning",
+    0.785
+   ],
+   [
+    "all_or_nothing",
+    0.83
+   ],
+   [
+    "double_standard",
+    0.857
+   ]
+  ],
+  "new_18": [
+   [
+    "disqualifying_positive",
+    0.733
+   ],
+   [
+    "emotional_reasoning",
+    0.785
+   ],
+   [
+    "all_or_nothing",
+    0.83
+   ]
+  ]
+ },
+ {
+  "id": "HN4",
+  "split": "heldout",
+  "expected": null,
+  "language": "hinglish",
+  "need": "grieving the loss of their grandfather and preparing to travel home",
+  "strategy": "comfort",
+  "old_12": [
+   [
+    "personalising",
+    0.676
+   ],
+   [
+    "comparing",
+    0.714
+   ],
+   [
+    "mind_reading",
+    0.717
+   ]
+  ],
+  "new_18": [
+   [
+    "disqualifying_positive",
+    0.669
+   ],
+   [
+    "personalising",
+    0.676
+   ],
+   [
+    "fortune_telling",
+    0.693
+   ]
+  ]
+ }
+]

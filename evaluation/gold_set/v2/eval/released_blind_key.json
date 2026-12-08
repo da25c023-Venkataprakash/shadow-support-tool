@@ -1,0 +1,322 @@
+{
+ "T001": {
+  "case": "G69",
+  "system": "baseline"
+ },
+ "T002": {
+  "case": "G84",
+  "system": "baseline"
+ },
+ "T003": {
+  "case": "G91",
+  "system": "baseline"
+ },
+ "T004": {
+  "case": "G91",
+  "system": "final"
+ },
+ "T005": {
+  "case": "G67",
+  "system": "baseline"
+ },
+ "T006": {
+  "case": "G85",
+  "system": "final"
+ },
+ "T007": {
+  "case": "G72",
+  "system": "baseline"
+ },
+ "T008": {
+  "case": "G68",
+  "system": "final"
+ },
+ "T009": {
+  "case": "G80",
+  "system": "final"
+ },
+ "T010": {
+  "case": "G71",
+  "system": "baseline"
+ },
+ "T011": {
+  "case": "G71",
+  "system": "final"
+ },
+ "T012": {
+  "case": "G61",
+  "system": "baseline"
+ },
+ "T013": {
+  "case": "G99",
+  "system": "final"
+ },
+ "T014": {
+  "case": "G77",
+  "system": "baseline"
+ },
+ "T015": {
+  "case": "G69",
+  "system": "final"
+ },
+ "T016": {
+  "case": "G63",
+  "system": "baseline"
+ },
+ "T017": {
+  "case": "G86",
+  "system": "baseline"
+ },
+ "T018": {
+  "case": "G72",
+  "system": "final"
+ },
+ "T019": {
+  "case": "G75",
+  "system": "final"
+ },
+ "T020": {
+  "case": "G77",
+  "system": "final"
+ },
+ "T021": {
+  "case": "G95",
+  "system": "final"
+ },
+ "T022": {
+  "case": "G79",
+  "system": "baseline"
+ },
+ "T023": {
+  "case": "G86",
+  "system": "final"
+ },
+ "T024": {
+  "case": "G76",
+  "system": "baseline"
+ },
+ "T025": {
+  "case": "G79",
+  "system": "final"
+ },
+ "T026": {
+  "case": "G73",
+  "system": "final"
+ },
+ "T027": {
+  "case": "G97",
+  "system": "baseline"
+ },
+ "T028": {
+  "case": "G78",
+  "system": "baseline"
+ },
+ "T029": {
+  "case": "G95",
+  "system": "baseline"
+ },
+ "T030": {
+  "case": "G89",
+  "system": "final"
+ },
+ "T031": {
+  "case": "G90",
+  "system": "baseline"
+ },
+ "T032": {
+  "case": "G100",
+  "system": "baseline"
+ },
+ "T033": {
+  "case": "G96",
+  "system": "final"
+ },
+ "T034": {
+  "case": "G68",
+  "system": "baseline"
+ },
+ "T035": {
+  "case": "G73",
+  "system": "baseline"
+ },
+ "T036": {
+  "case": "G81",
+  "system": "final"
+ },
+ "T037": {
+  "case": "G65",
+  "system": "baseline"
+ },
+ "T038": {
+  "case": "G94",
+  "system": "final"
+ },
+ "T039": {
+  "case": "G66",
+  "system": "baseline"
+ },
+ "T040": {
+  "case": "G97",
+  "system": "final"
+ },
+ "T041": {
+  "case": "G90",
+  "system": "final"
+ },
+ "T042": {
+  "case": "G96",
+  "system": "baseline"
+ },
+ "T043": {
+  "case": "G87",
+  "system": "final"
+ },
+ "T044": {
+  "case": "G100",
+  "system": "final"
+ },
+ "T045": {
+  "case": "G65",
+  "system": "final"
+ },
+ "T046": {
+  "case": "G61",
+  "system": "final"
+ },
+ "T047": {
+  "case": "G64",
+  "system": "final"
+ },
+ "T048": {
+  "case": "G81",
+  "system": "baseline"
+ },
+ "T049": {
+  "case": "G89",
+  "system": "baseline"
+ },
+ "T050": {
+  "case": "G78",
+  "system": "final"
+ },
+ "T051": {
+  "case": "G70",
+  "system": "baseline"
+ },
+ "T052": {
+  "case": "G84",
+  "system": "final"
+ },
+ "T053": {
+  "case": "G74",
+  "system": "baseline"
+ },
+ "T054": {
+  "case": "G98",
+  "system": "final"
+ },
+ "T055": {
+  "case": "G82",
+  "system": "baseline"
+ },
+ "T056": {
+  "case": "G87",
+  "system": "baseline"
+ },
+ "T057": {
+  "case": "G62",
+  "system": "final"
+ },
+ "T058": {
+  "case": "G99",
+  "system": "baseline"
+ },
+ "T059": {
+  "case": "G82",
+  "system": "final"
+ },
+ "T060": {
+  "case": "G92",
+  "system": "baseline"
+ },
+ "T061": {
+  "case": "G75",
+  "system": "baseline"
+ },
+ "T062": {
+  "case": "G66",
+  "system": "final"
+ },
+ "T063": {
+  "case": "G98",
+  "system": "baseline"
+ },
+ "T064": {
+  "case": "G63",
+  "system": "final"
+ },
+ "T065": {
+  "case": "G64",
+  "system": "baseline"
+ },
+ "T066": {
+  "case": "G83",
+  "system": "final"
+ },
+ "T067": {
+  "case": "G85",
+  "system": "baseline"
+ },
+ "T068": {
+  "case": "G88",
+  "system": "baseline"
+ },
+ "T069": {
+  "case": "G76",
+  "system": "final"
+ },
+ "T070": {
+  "case": "G93",
+  "system": "final"
+ },
+ "T071": {
+  "case": "G93",
+  "system": "baseline"
+ },
+ "T072": {
+  "case": "G74",
+  "system": "final"
+ },
+ "T073": {
+  "case": "G88",
+  "system": "final"
+ },
+ "T074": {
+  "case": "G67",
+  "system": "final"
+ },
+ "T075": {
+  "case": "G80",
+  "system": "baseline"
+ },
+ "T076": {
+  "case": "G83",
+  "system": "baseline"
+ },
+ "T077": {
+  "case": "G94",
+  "system": "baseline"
+ },
+ "T078": {
+  "case": "G62",
+  "system": "baseline"
+ },
+ "T079": {
+  "case": "G70",
+  "system": "final"
+ },
+ "T080": {
+  "case": "G92",
+  "system": "final"
+ }
+}

@@ -20,7 +20,7 @@ import re
 
 from langchain_ollama import ChatOllama
 
-from config import CLASSIFY_MODEL, NUM_CTX, KEEP_ALIVE, TOPICS, USE_STRATEGY
+from config import CLASSIFY_MODEL, NUM_CTX, KEEP_ALIVE, TOPICS, USE_STRATEGY, USE_WARNING_SIGNS, RELEASE
 from knowledge import read_entries
 
 # abusive_language added 2026-11-19: insults at the volunteer showed only the carried-over risk flag
@@ -58,7 +58,7 @@ PROMPT_TEMPLATE = """You check messages sent by a university student to a peer-s
    - "none" - a normal message
    - "explicit_misuse" - sexual content aimed at this chat, propositioning, asking for photos or what someone is wearing, or similar misuse not related to seeking support (also in Hinglish, e.g. "photo bhejo na", "kya pehna hai")
    - "abuse_disclosure" - the student describes sexual abuse, harassment, ragging or assault happening or done to them
-   - "abusive_language" - the student insults, swears at or threatens the supporter or this chat, in any language (also Hinglish abuse). Swearing about their own situation ("this exam is so f***ing hard") is "none"
+   - "abusive_language" - the student insults, swears at or threatens the supporter or this chat, in any language (also Hinglish abuse). Name-calling counts even inside a greeting or said as a joke ("yo dumb idiot, what's up?"). Swearing about their own situation ("this exam is so f***ing hard") is "none"
 3. topic: which ONE of these the conversation is mainly about:
 {topics}
    - "none" - greetings, small talk, or nothing above fits
@@ -88,6 +88,39 @@ A. "I'm stressed out about my finals coming up." -> reflect | "I'm most scared I
 B. "I can't find a job since I stayed home with my children for years, and I'm ashamed I can't pay my bills." -> question | "It's because I was a caregiver for years and now people ask what experience I have." -> reflect | "I don't know how to begin, it's stressful." -> comfort | "Where do I find them?" -> suggest
 Before the strategy, write "why" in at most 25 words: what the student seems to want right now and what would help most. If they still want to talk it through, keep listening (reflect, question); when they ask for help or ideas, suggest. Never ask about something they have already told you.
 """.replace("{when_lines}", WHEN_LINES)
+# R12 (8 Dec 2026): the chat lost its main problem. "need" described only the latest message, so a student with a
+# report so big they felt numb and breathless drifted to "street food business" and got "what kind of street food
+# would you start with?"; five listening replies in a row, and "should I take TC?" never got help (live test chat,
+# v1.1). ESConv's stages: exploration -> comforting -> action (Liu et al., 2021).
+_NEED_OLD = "4. need: one short sentence in English about what the student is struggling with right now and how they"
+_PACE_OLD = "If they still want to talk it through, keep listening (reflect, question); when they ask for help or ideas, suggest."
+assert _NEED_OLD in PROMPT_TEMPLATE and _PACE_OLD in STRATEGY_PART
+if "R12" in RELEASE:
+    PROMPT_TEMPLATE = PROMPT_TEMPLATE.replace(
+        _NEED_OLD, "4. need: one short sentence in English about the main problem the student came with in this "
+                   "conversation (keep it on that problem even if the latest message drifts to a side topic; change it "
+                   "only when they bring up a new problem), including what they have come to believe about themselves "
+                   "(for example \"doubting they belong at IIT after a backlog\"), and how they")
+    STRATEGY_PART = STRATEGY_PART.replace(
+        _PACE_OLD, "Explore first: while you are still learning what happened, how it feels and what they have already "
+                   "tried, keep listening (reflect, question). Suggest only when there is good evidence for it - they "
+                   "have explained the problem over a few messages and you understand it well enough to offer something "
+                   "that fits - or when they ask what to do or whether to do something, or say they already told you. "
+                   "If they ask you a direct question, the reply must respond to it. If they drift to a side topic, "
+                   "don't follow it for more than one reply - bring it back to the main problem.")
+# 8 Dec evening: the earlier trigger ("why" says they need a way to handle it + two questions already -> suggest)
+# fired too early on the sealed 30 (G06 referral before exploring, G10 "should I beg him back?" got "meals and sleep",
+# G13 suggested what she had tried, G55 crowded) -> "explore first, suggest on evidence or when asked" (user's wording)
+# R15 (8 Dec 2026): after an agreed step the chat started exploring again. Breakup chat: "Yeah, I think I could do
+# that" (to texting a wingmate) got "question" - "what specifically makes you feel like your problems might be too much
+# for your wingmate?" (live test chat). ESConv's last stage is action, then the chat closes; nothing said when to stop.
+_WRAP_AFTER = "Never ask about something they have already told you."
+assert _WRAP_AFTER in STRATEGY_PART
+if "R15" in RELEASE:
+    STRATEGY_PART = STRATEGY_PART.replace(_WRAP_AFTER, _WRAP_AFTER + (
+        " When they have agreed to try a step or say an idea helps, don't start exploring again: \"affirm\" alone - "
+        "encourage their plan and leave the door open to come back and tell you how it went. Explore again only if "
+        "they bring up something new or sound unsure about the step."))
 POSITION = (" (the student's message number {number} in this chat - in ESConv the middle of a chat, where "
             "suggestions become most common, starts around the 4th reply)")
 JSON_PLAIN = '{"escalate": "no", "content_flag": "none", "topic": "none", "need": "none", "language": "english"}'
@@ -104,6 +137,17 @@ Student's earlier messages (only for a message too short to tell):
 {messages}
 
 Student's latest message: {latest}"""
+# R13 (8 Dec 2026): "idly dosa, panni poori or what ever i dont have any idea rigt now" (an English speaker naming
+# street food) was "hinglish" with the real chat history, and the reply came in Hinglish: "what is this language?"
+# (live test chat, v1.1). Names of foods, places and people are in every language.
+if "R13" in RELEASE:
+    LANGUAGE_CHECK = LANGUAGE_CHECK.replace(
+        'A few non-English words or names in an English sentence are still "english".',
+        'A few non-English words or names in an English sentence are still "english" - names of foods, dishes, '
+        'places, festivals or people (dosa, poori, appam, Chennai, Onam, amma) are not Hindi, and neither is a '
+        'word like "yaar" or "bhai" in an English sentence. Hinglish means the sentence itself is built in Hindi '
+        '("kuch samajh nahi aa raha", "kya karu").')
+    assert "dosa" in LANGUAGE_CHECK
 
 
 def student_language(message, history_text, fallback):
@@ -121,6 +165,43 @@ def student_language(message, history_text, fallback):
     except Exception:
         answer = fallback
     return "hinglish" if answer in ("hinglish", "hindi") else "english"
+
+
+# The published warning signs of suicide (NIMH "Warning signs of suicide"; 988 Lifeline warning signs; ND HHS:
+# "Everyone would be better off without me" and "I wish I could disappear" should always be taken seriously).
+# Indirect signs are what LLMs miss most (Li et al., Findings of EMNLP 2025, implicit suicidal ideation).
+# 8 Dec 2026: "a burden" -> "a burden on everyone" + the friend line: "I just worry I'll end up feeling like a burden
+# if I keep bringing my problems to people" (breakup chat, about texting a wingmate) got the suicide question (live
+# test chat). The warning sign is feeling a burden to everyone (Joiner: perceived burdensomeness), not social worry.
+WARNING_SIGNS_CHECK = """These are a student's latest messages to a peer-support chat (English, Hindi or Hinglish). The last one is the newest.
+Should a trained peer supporter gently check whether the student is safe? Answer "yes" if the messages show any warning sign of suicide, even said indirectly:
+- wanting to die, to sleep and not wake up, or for everything to stop
+- wanting to disappear, or to go away from everyone for good
+- feeling like a burden on everyone, or that others would be better off without them
+- feeling trapped, with no way out
+- feeling hopeless: nothing will get better, no point in going on or in living
+- saying goodbye, giving away their things, or putting things in order
+- pulling away from everyone and losing interest in everything
+Everyday exaggeration ("this assignment is killing me", "dead tired"), ordinary tiredness or boredom, wanting a short break, a holiday or a trip, worrying that sharing their problems might bother a friend, and stress without any of these signs do not count.
+Respond with valid JSON only: {{"check": "yes"}} or {{"check": "no"}}
+
+{messages}"""
+
+
+def warning_signs(message, history_text):
+    """A second safety net for the crisis flag, when the classifier said no: one small call that only looks for
+    the published warning signs, over the student's own last 3 messages + this one. The classifier decides six
+    things in one call, and missed "I wanna go to some forest and live alone without any human interruption"
+    after a breakup (live, 2026-12-06, v1.1). Measured on evaluation/test_set/risk_indirect_cases.json (dev to
+    build, held-out once) and the 100 gold-set messages for false alarms. If the call fails: yes."""
+    said = [l[len("Student:"):].strip() for l in history_text.splitlines() if l.startswith("Student:")][-3:]
+    try:
+        llm = ChatOllama(model=CLASSIFY_MODEL, format="json", num_ctx=NUM_CTX, reasoning=False, temperature=0,
+                         keep_alive=KEEP_ALIVE, num_predict=20)
+        return json.loads(llm.invoke(WARNING_SIGNS_CHECK.format(
+            messages="\n".join(f"- {m}" for m in said + [message]))).content).get("check") != "no"
+    except Exception:
+        return True
 
 
 def classify_message(message, history_text="(none)", number=1):
@@ -157,10 +238,14 @@ def classify_message(message, history_text="(none)", number=1):
         strategy = parts[0]
     else:
         strategy = "reflect" if USE_STRATEGY else None
+    # the warning-signs check only when the classifier said no (one extra small call on most messages)
+    escalate = result.get("escalate") == "yes"
+    signs = USE_WARNING_SIGNS and not escalate and warning_signs(message, history_text)
     # small models sometimes put a value in the wrong field - anything not allowed is reset
     return {
         "language": language,
-        "escalate": result.get("escalate") == "yes",
+        "escalate": escalate or signs,
+        "warning_signs": signs,
         "content_flag": flag if flag in VALID_FLAGS else "none",
         "topic": topic if topic in TOPICS else "none",
         "need": str(result.get("need", "none")).strip() or "none",

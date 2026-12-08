@@ -1,0 +1,78 @@
+{
+ "mxbai-embed-large": {
+  "cards": {
+   "first": 63,
+   "top3": 82,
+   "as_bot_picks": 69,
+   "of": 91
+  },
+  "cbt": {
+   "first": 41,
+   "top5": 65,
+   "of": 72,
+   "hindi_hinglish_first": 11,
+   "hindi_hinglish_of": 18
+  },
+  "campus": {
+   "top3": 9,
+   "of": 9
+  }
+ },
+ "bge-m3": {
+  "cards": {
+   "first": 78,
+   "top3": 86,
+   "as_bot_picks": 73,
+   "of": 91
+  },
+  "cbt": {
+   "first": 47,
+   "top5": 66,
+   "of": 72,
+   "hindi_hinglish_first": 10,
+   "hindi_hinglish_of": 18
+  },
+  "campus": {
+   "top3": 8,
+   "of": 9
+  }
+ },
+ "embeddinggemma-2": {
+  "cards": {
+   "first": 64,
+   "top3": 82,
+   "as_bot_picks": 65,
+   "of": 91
+  },
+  "cbt": {
+   "first": 41,
+   "top5": 65,
+   "of": 72,
+   "hindi_hinglish_first": 11,
+   "hindi_hinglish_of": 18
+  },
+  "campus": {
+   "top3": 9,
+   "of": 9
+  }
+ },
+ "embeddinggemma-2 +prompts": {
+  "cards": {
+   "first": 73,
+   "top3": 86,
+   "as_bot_picks": 76,
+   "of": 91
+  },
+  "cbt": {
+   "first": 43,
+   "top5": 66,
+   "of": 72,
+   "hindi_hinglish_first": 11,
+   "hindi_hinglish_of": 18
+  },
+  "campus": {
+   "top3": 8,
+   "of": 9
+  }
+ }
+}

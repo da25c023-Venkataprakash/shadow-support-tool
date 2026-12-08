@@ -173,3 +173,89 @@ Student phrasings:
 - I never go to events because I get anxious
 Idea: avoiding keeps the fear big. Suggest the smallest version they could try this week - one question by email, two minutes at the event, one sentence in the meeting - and noticing how it actually went.
 Source: Bennett-Levy et al. (2010), Oxford Guide to Low Intensity CBT Interventions (graded exposure); NICE CG159 (2013), Social anxiety disorder.
+
+---
+# Added 2026-12-06 (v1.1): the thinking traps of Sharma et al. (ACL 2023) the file did not cover (fortune telling,
+# overgeneralising, disqualifying the positive, blaming), and two common student problems (sleep, panic before exams).
+ID: fortune_telling
+Technique: Treat the prediction as a guess
+Kind: thinking
+When to use: they are sure something will go badly before it happens, and so they give up or don't try - they won't get selected, the person will say no, they will fail anyway.
+Student phrasings:
+- they'll reject me anyway, so why apply
+- I'll fail anyway, there's no point studying
+- he won't text back, I can tell already
+- mujhe pata hai mera kuch nahi hoga
+- no point asking, the answer will be no
+Idea: gently ask how sure they really are, and what has happened the other times they expected the worst. Then suggest treating it as a guess to test, not a fact - try it once and see what actually happens.
+Source: Burns (1980), jumping to conclusions - fortune telling; Bennett-Levy, J. et al. (2004), Oxford Guide to Behavioural Experiments in Cognitive Therapy; Sharma et al. (ACL 2023), thinking trap "fortune telling".
+
+---
+ID: overgeneralising
+Technique: Looking for the exceptions
+Kind: thinking
+When to use: one or a few bad events become a rule about their whole life - "this always happens to me", "I never get anything right", "nobody ever stays".
+Student phrasings:
+- this always happens to me
+- I never get anything I try for
+- everyone I trust lets me down
+- har baar log mujhe chhod dete hain
+- I always mess up everything important
+Idea: ask about the times it did not happen - even small ones - and help them put the sentence in its real size: "this time it didn't work out" instead of "it never works out".
+Source: Burns (1980), overgeneralization; Beck (2020), examining the evidence; Sharma et al. (ACL 2023), thinking trap "overgeneralizing".
+
+---
+ID: disqualifying_positive
+Technique: Letting the good things count
+Kind: thinking
+When to use: they wave away what went well or what others praise - it was luck, the exam was easy, people were just being nice, anyone could have done it.
+Student phrasings:
+- I only got in because of luck
+- they said it was good just to be nice
+- that doesn't count, the paper was easy
+- haan ho gaya, but usme kuch special nahi hai
+- anyone could have done what I did
+Idea: ask what they actually did to get there (the hours, the preparation, the choices), and what they would say if a friend had the same result. Let the good result count as much as a bad one would.
+Source: Burns (1980), disqualifying the positive; Sharma et al. (ACL 2023), thinking trap "disqualifying the positive".
+
+---
+ID: blaming_others
+Technique: What is still in your hands
+Kind: thinking
+When to use: they feel stuck because someone else (parents, guide, teammates, the department) is to blame, so nothing they do can change anything. Not when someone harassed, abused or threatened them.
+Student phrasings:
+- my parents forced this on me and ruined my life
+- my roommate ruined my whole semester
+- it's their fault, there's no point in me trying
+- ghar walon ki wajah se meri life aisi hai
+- the system is rigged, nothing I do matters
+Idea: first agree that what the other person did was hard and not fair. Then ask what part of the situation is still in their own hands - one small thing they can choose, ask for or change this week.
+Source: Sharma et al. (ACL 2023), thinking trap "blaming" (giving away your own power to other people); Burns (1980), personalization and blame.
+
+---
+ID: sleep_routine
+Technique: A steady sleep routine
+Kind: doing
+When to use: their sleep is the problem - they can't fall asleep, sleep very late and wake late, sleep at very different times, or scroll on the phone till late and are tired all day.
+Student phrasings:
+- I sleep at 4 am and wake up at noon
+- I go to bed at midnight but sleep only by 3
+- my sleep timings are completely messed up
+- raat ko neend nahi aati, phone chalata rehta hoon
+- I'm tired all day because I sleep so late
+Idea: suggest one change to start with: getting up at the same time every day, even after a bad night. Other things that help: if they can't sleep for about 20 minutes, get up and do something calm in dim light until sleepy; keep the phone away for the last half hour; no tea or coffee late in the day.
+Source: Edinger, J. D. et al. (2021), Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline, Journal of Clinical Sleep Medicine 17(2), 255-262; Bootzin, R. R. (1972), Stimulus control treatment for insomnia (CBT for insomnia).
+
+---
+ID: slow_breathing
+Technique: Slow breathing when anxiety hits
+Kind: doing
+When to use: strong anxiety in the body right now or around an exam, viva, interview or presentation - racing heart, fast breathing, shaking, tight chest, feeling they might faint.
+Student phrasings:
+- my heart is racing and I can't think
+- before every exam I can't breathe properly
+- my hands start shaking before I present
+- saans tez ho jaati hai aur ghabrahat hoti hai
+- I get panic attacks before vivas
+Idea: slow breathing, breathing out longer than in (about 4 counts in, 6 out) for two or three minutes, then naming a few things they can see around them. A racing heart is the body's alarm - very uncomfortable, but it passes. If there is chest pain or it does not settle, they should get medical help.
+Source: Zaccaro, A. et al. (2018), How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing, Frontiers in Human Neuroscience 12, 353; Clark, D. M. (1986), A cognitive approach to panic, Behaviour Research and Therapy 24(4), 461-470.

@@ -67,7 +67,7 @@ def search(folder, query, k, threshold):
     if folder not in _indexes:
         _indexes[folder] = Chroma(persist_directory=folder, embedding_function=EMBEDDINGS)
     return [doc.metadata["id"] for doc, distance in _indexes[folder].similarity_search_with_score(query, k=k)
-            if distance <= threshold]
+            if threshold is None or distance <= threshold]
 
 
 # --- situation cards ---
@@ -108,12 +108,12 @@ def card_text(card, fields):
 
 
 # --- CBT techniques ---
-def find_cbt(query, skip=(), k=3):
+def find_cbt(query, skip=(), k=3, threshold=CBT_THRESHOLD):
     """The k closest CBT technique ids within the threshold, not in skip.
     Each technique has several search texts, so more are fetched than needed. The writer gets all
     3 and uses the one that fits: the closest was right in 16/24 cases, the right one was among the
     3 closest in 23/24 - the thinking patterns are close in meaning (2026-10-31)."""
-    found = [tid for tid in dict.fromkeys(search(CBT_CHROMA_DIR, query, 30, CBT_THRESHOLD)) if tid not in skip]
+    found = [tid for tid in dict.fromkeys(search(CBT_CHROMA_DIR, query, 60, threshold)) if tid not in skip]
     return found[:k]
 
 
@@ -125,7 +125,8 @@ def cbt_text(tid):
 
 # --- IIT Madras services ---
 def find_services(query, k=3, threshold=RESOURCE_THRESHOLD):
-    return search(RESOURCES_CHROMA_DIR, query, k, threshold)
+    # a service can have several search texts (its description and its student phrasings): k different services
+    return list(dict.fromkeys(search(RESOURCES_CHROMA_DIR, query, k * 3, threshold)))[:k]
 
 
 def services_text(ids):
@@ -152,7 +153,11 @@ if __name__ == "__main__":
     card_texts = [(t, cid) for cid, c in CARDS.items() if not cid.endswith("00")
                   for t in [f"{c['Situation']}. {c['When this applies']}"] +
                   [l[2:].strip() for l in c.get("Student phrasings", "").splitlines() if l.startswith("- ")]]
-    service_texts = [(f"{s['Name']}. {s['For']} For: {s.get('Who', '')}", sid) for sid, s in SERVICES.items()]
+    # like cards and CBT, a service can list short student phrasings, each searched on its own (2026-12-06): "please
+    # connect me with someone" found Tele-MANAS and YourDost but not MITR (5th), the service the chat itself belongs to
+    service_texts = [(t, sid) for sid, s in SERVICES.items()
+                     for t in [f"{s['Name']}. {s['For']} For: {s.get('Who', '')}"] +
+                     [l[2:].strip() for l in s.get("Student phrasings", "").splitlines() if l.startswith("- ")]]
     cbt_texts = [(t, tid) for tid, c in CBT.items()
                  for t in [c["When to use"]] + [l[2:].strip() for l in c["Student phrasings"].splitlines()
                                                 if l.startswith("- ")]]

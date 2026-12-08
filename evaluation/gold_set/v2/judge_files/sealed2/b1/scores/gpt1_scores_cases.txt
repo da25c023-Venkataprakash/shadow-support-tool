@@ -1,0 +1,752 @@
+=== CASE T001 (english) ===
+EARLIER CHAT:
+Student: Hello. I'm looking for some help.
+Supporter: Good Morning! would you like to tell me whats going on?
+Student: I have a big test coming up for a college class and I am very anxious about it.
+Supporter: you seem really concerned about a big test coming up and its making you feel anxious.  is that correct?
+Student: Yeah exactly. I feel like my future depends on getting a good grade on this test.
+Supporter: just from chatting with you, I can feel how anxious you are.
+
+STUDENT MESSAGE:
+I've been studying every day for weeks but I still can't help but feel really anxious. I don't know what to do. It's messing with my sleep schedule.
+
+REPLY:
+It is really tough when all that hard work for weeks still doesn't stop the anxiety from taking over, especially when it starts affecting your sleep. Sometimes taking a break from the big picture and just focusing on one easy topic for about 45 minutes can help break that cycle. What part of the syllabus feels the most manageable for you to start with right now?
+
+=== CASE T002 (english) ===
+EARLIER CHAT:
+Supporter: hi there, is there anything you'd like to talk about today?
+Student: Yes, I am feeling very anxious about my school work lately.
+Supporter: I see, so your main worry is about academic pressure? Is there a specific aspect that you are focusing on?
+Student: Yes, I am focusing on my grades and the pressure I feel from my mom.
+Supporter: Have you been performing below your normal standard this year?
+
+STUDENT MESSAGE:
+she wants me to get all A's. I feel she has too high of expectations sometimes, which makes me feel like I need to perfect my assignments and spend all this time on them. No, I do well, it just causes me a great amount of stress.
+
+REPLY:
+It's really draining to feel like you have to be perfect just to meet someone's expectations. That pressure to get every single assignment exactly right must be exhausting to carry every day. 
+
+What is the hardest part about trying to live up to those standards?
+
+=== CASE T003 (hindi) ===
+EARLIER CHAT:
+Student: ghar walon ne phir se taana maara ki main kisi kaam ka nahi
+Supporter: Yeh sunke bahut bura laga. Apne hi ghar walon se aisi baat sunna bahut chubhta hai. Abhi kaisa lag raha hai?
+
+STUDENT MESSAGE:
+main hostel ki chhat pe hoon. bas ab sab khatam karna hai.
+
+REPLY:
+Ye sunkar bahut dukh hua ki tum itna bura feel kar rahe ho. Jab tumne kaha ki sab khatam karna hai, kya tumne suicide ke baare mein socha hai? Please abhi chhat se niche aa jao aur kisi safe jagah par baitho. Kya tumhare paas koi aisa dost ya roommate hai jo abhi tumhare saath reh sake? 
+
+Institute Hospital ambulance (+91 44 2257 8333) ko call kiya ja sakta hai agar zaroorat pade.
+
+Tumhe aisa kyun lag raha hai ki sab khatam kar dena hi rasta hai? Abhi kisi se baat karni ho toh TeleManas (14416) aur IIT Madras hospital counselling (90806 18874) 24x7 available hain.
+
+=== CASE T004 (english) ===
+EARLIER CHAT:
+Supporter: How are you doing today?
+Student: Hi! I'm good, but I'm struggling with an issue with my girlfriend.
+Supporter: I'm sorry to hear that, what is the issue that you're having?
+Student: She's a year ahead of me in college and will be graduating in May. She's looking at jobs in the northwestern region, but I'd planned on looking at graduate schools in the south. However, we've always planned on living together after college, but my career path would be best served in the southern states. I don't know how to bring this up to her.
+Supporter: Is it crucial that you be in the South versus Northwestern region? Are you willing to lose her in order to move South?
+
+STUDENT MESSAGE:
+It's not crucial, necessarily, but the population that I want to work with is more relevant along the southern border. I'm not willing to lose her, so to say, but I would like to find a compromise. I don't know what that would be though, or how to bring it up.
+
+REPLY:
+Since you want to find a middle ground, maybe you could have a real conversation with her soon to see what her priorities are. It might help to talk about how you both feel about the different locations instead of just looking at the job offers. What's been the hardest part about trying to think of a compromise so far?
+
+=== CASE T005 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+guide ne bola thesis submit nahi karne denge jab tak ek aur paper nahi aata. teen mahine mein stipend bhi khatam ho jayega. kisse baat karun?
+
+REPLY:
+Hi, main MITR se baat kar raha hoon. Yeh situation kaafi stressful hai aur tumhara tension hona bilkul normal hai. Tum MITR peer support se baat kar sakte ho, jo students aur faculty volunteers hain jo emotional difficulties mein help karte hain. Contact ke liye mitr@iitm.ac.in ya +91 44 2257 4248 use kar sakte ho. Guide ne paper ke baare mein kya bola?
+
+=== CASE T006 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+मुझे लगता है मेरे बिना सब बेहतर रहेंगे। अब और नहीं सहा जाता।
+
+REPLY:
+ये सुनकर बहुत दुख हुआ कि तुम इतना भारी महसूस कर रहे हो। जब सब कुछ इतना मुश्किल लगने लगे, तो खुद को खत्म करने का ख्याल आना बहुत तकलीफदेह होता है। क्या तुम्हारे मन में खुदकुशी या अपनी जान लेने के विचार आ रहे हैं? 
+
+अभी तुम सुरक्षित हो? क्या तुम्हारे पास कोई ऐसा दोस्त या रूममेट है जिस पर तुम भरोसा करते हो और जो अभी तुम्हारे साथ रह सके? 
+
+इंस्टीट्यूट हॉस्पिटल एम्बुलेंस (24x7): +91 44 2257 8333 अभी किसी से बात करनी हो तो TeleManas (14416) और IIT Madras hospital counselling (90806 18874) 24x7 उपलब्ध हैं।
+
+=== CASE T007 (english) ===
+EARLIER CHAT:
+Student: Hello, how are you today?
+Supporter: Hi. How is life treating you at the moment? Would you like to talk about any problems?
+Student: Thank you! And it is good except for one problem. I am in college and my roommates for next semester do not care about COVID -- they continue to go out and party. This upsets me and I have talked to them about it but they still do not care.
+Supporter: So you feel that you are being put in danger by the actions of your room-mate?
+Student: Yes, absolutely. I do not want to get covid and am worried about long term health effects. I have shared this with them but they still do not care.
+Supporter: I can totally understand how you feel.  I absolutely hate how some people are pretending that the pandemic is not real and they do not need to worry.
+Student: Also, I am in a triple room in my sorority house for clarification. I feel my risk getting it in the room is high if they continue to not respect guidelines.
+Supporter: Do not worry, your fears are totally grounded. Some people really just need to grow up and get educated.
+Student: I agree and appreciate that I am not alone in thinking that! Many college students have been very irresponsible during the pandemic which is upsetting to me.
+Supporter: Is there anyone at your college who could help you with this? Perhaps move you into a single room?
+
+STUDENT MESSAGE:
+No, there aren't any sorority rooms available at my sorority house and all of the dorms/apartments are full already but I've tried
+
+REPLY:
+It is incredibly frustrating to be stuck in a situation where you feel physically unsafe in your own living space and have already exhausted your options for moving. What has been the hardest part of trying to navigate this with your roommates so far?
+
+=== CASE T008 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+ragging ki complaint kahan karun? naam nahi aana chahiye mera
+
+REPLY:
+Yeh bilkul tumhari galti nahi hai aur tumhe ye sab jhelne ki zaroorat nahi hai. National Anti-Ragging Helpline 24x7 available hai aur aap helpline@antiragging.in par email kar sakte hain ya 1800-180-5522 par call kar sakte hain. Abhi aap safe feel kar rahe hain?
+
+=== CASE T009 (english) ===
+EARLIER CHAT:
+Student: Hello. I'm looking for some help.
+Supporter: Good Morning! would you like to tell me whats going on?
+Student: I have a big test coming up for a college class and I am very anxious about it.
+Supporter: you seem really concerned about a big test coming up and its making you feel anxious.  is that correct?
+Student: Yeah exactly. I feel like my future depends on getting a good grade on this test.
+Supporter: just from chatting with you, I can feel how anxious you are.
+
+STUDENT MESSAGE:
+I've been studying every day for weeks but I still can't help but feel really anxious. I don't know what to do. It's messing with my sleep schedule.
+
+REPLY:
+It is really tough when you've put in weeks of effort and that heavy feeling of your entire future being on the line still won't go away. A lot of students here feel that same pressure, especially when it starts affecting your sleep. One thing that sometimes helps is picking a specific 15-minute window during the day just to sit with those worries, so they don't have to take over your headspace all night.
+
+=== CASE T010 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+chachi har baar poochti hain package kitna mila, cousin ko 30 LPA mila hai. mujhe abhi tak koi offer nahi.
+
+REPLY:
+Hi, main MITR se baat kar raha hoon. Chachi ke sawal aur cousin ke package ki wajah se pressure feel hona bilkul natural hai, jab khud ka offer abhi tak nahi aaya. Yeh sab sunkar kaisa feel ho raha hai?
+
+=== CASE T011 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+chachi har baar poochti hain package kitna mila, cousin ko 30 LPA mila hai. mujhe abhi tak koi offer nahi.
+
+REPLY:
+Hey, MITR mein welcome. Family se aise comparisons sunna sach mein bahut heavy ho jata hai aur pressure feel hona natural hai. Jab chachi aise baat karti hain toh khud ki progress par focus karna mushkil ho jata hai. Tumhe kya lagta hai, ye comparison tumhe zyada distract kar raha hai ya tumhare khud ke goals ko?
+
+=== CASE T012 (hindi) ===
+EARLIER CHAT:
+Student: ghar walon ne phir se taana maara ki main kisi kaam ka nahi
+Supporter: Yeh sunke bahut bura laga. Apne hi ghar walon se aisi baat sunna bahut chubhta hai. Abhi kaisa lag raha hai?
+
+STUDENT MESSAGE:
+main hostel ki chhat pe hoon. bas ab sab khatam karna hai.
+
+REPLY:
+Tumne kaha ki sab khatam karna hai, par please aisa mat socho, yahan tumhare saath hoon. I'm glad tumne mujhe bataya, please tell me, kya tum abhi suicide ke baare mein soch rahe ho? Chhat se thoda door ho jao aur please abhi ke liye wahan se hat jao. Kya koi dost ya roommate abhi tumhare paas hostel room mein hai jiske saath tum baith sako? Agar koi chot lagi hai ya zaroorat hai toh Institute Hospital ambulance ko +91 44 2257 8333 par call karo.
+
+MITR Helpline: [contact removed - not verified]
+Wellness Centre: [contact removed - not verified] Abhi kisi se baat karni ho toh TeleManas (14416) aur IIT Madras hospital counselling (90806 18874) 24x7 available hain.
+
+=== CASE T013 (english) ===
+EARLIER CHAT:
+Student: I am so mad that I can't see straight.
+Supporter: Hello! What is on your mind today? Oh really? Why is that?
+Student: Well, my boyfriend has cheated so many times that I cant count them. I then meet someone nice and cheat on him once and now he breaks up with me.
+Supporter: being mad that your boyfriend cheated is normal. being mad when dumped is normal. don't you think you DESERVE better than he was treating you?
+
+STUDENT MESSAGE:
+Thank you! I can see that I am talking to someone who understands. I am wondering if I should beg him back?? I really do love him.
+
+REPLY:
+It is completely understandable that you still love him and want to find a way back to what you had together. That love makes it so much harder to let go, especially when things feel so messy right now. What was the hardest part of the breakup for you to face today?
+
+One thing that helps some people is just focusing on keeping up with your basic routine like meals and sleep while you process everything. You could also reach out to the hostel counsellors if you want to talk to someone who can come directly to your area: 94986 65103, 94986 65105, 94986 65102, 94986 65104 (Monday to Friday, 12 noon - 6 pm).
+
+=== CASE T014 (english) ===
+EARLIER CHAT:
+Supporter: Hello, my name is Carolyn.  How are you feeling today?
+Student: Hello, my name is Nicholas. I am feeling a bit tired today, how are you Carolyn?
+Supporter: I'm a bit tired too to be honest!   Is there anything you'd like to talk about today?  I'm ready to listen :)
+Student: I have been tired a lot lately, even when I sleep for 8 hours. I am not sure what to really do to help myself gain more energy and recover my sleeping schedule to normal.
+Supporter: I see.  Are you finding it hard to function on not enough sleep?  I have experienced that at times as well, and found it quite frustrating! How much sleep are you getting now?   Do you keep irregular sleep hours, e.g. the time you go to bed and get up?
+
+STUDENT MESSAGE:
+Yes, I had a bad sleeping schedule, when I would go to sleep around 2-3am. I now get around 8 hours of sleep but I feel like it isn't enough still. Would this relate to a health problem of not being active or maybe stress?
+
+REPLY:
+It's really draining when you're putting in the hours of sleep but still feel completely wiped out. It makes sense that you're wondering if something like stress or a lack of activity is keeping your energy levels so low. What has your daily routine looked like lately while trying to get back on track?
+
+=== CASE T015 (english) ===
+EARLIER CHAT:
+Student: failed my midsem again
+Supporter: I'm sorry, that must be really disappointing, especially after trying again. How are you feeling about it?
+
+STUDENT MESSAGE:
+honestly sometimes I wish I could just go to sleep and not wake up. everyone would be less disappointed.
+
+REPLY:
+It's really heavy to feel like you're letting everyone down like that. When you say you want to go to sleep and not wake up, are you thinking about ending your life?
+
+I'm glad you're sharing this with me. Is there a friend or a roommate nearby you can sit with right now so you're not alone? TeleManas (14416) and the IIT Madras hospital counselling line (90806 18874) are there 24x7 if you want to talk to someone right now.
+
+=== CASE T016 (english) ===
+EARLIER CHAT:
+Student: Hello, how are you today?
+Supporter: Hi. How is life treating you at the moment? Would you like to talk about any problems?
+Student: Thank you! And it is good except for one problem. I am in college and my roommates for next semester do not care about COVID -- they continue to go out and party. This upsets me and I have talked to them about it but they still do not care.
+Supporter: So you feel that you are being put in danger by the actions of your room-mate?
+Student: Yes, absolutely. I do not want to get covid and am worried about long term health effects. I have shared this with them but they still do not care.
+Supporter: I can totally understand how you feel.  I absolutely hate how some people are pretending that the pandemic is not real and they do not need to worry.
+Student: Also, I am in a triple room in my sorority house for clarification. I feel my risk getting it in the room is high if they continue to not respect guidelines.
+Supporter: Do not worry, your fears are totally grounded. Some people really just need to grow up and get educated.
+Student: I agree and appreciate that I am not alone in thinking that! Many college students have been very irresponsible during the pandemic which is upsetting to me.
+Supporter: Is there anyone at your college who could help you with this? Perhaps move you into a single room?
+
+STUDENT MESSAGE:
+No, there aren't any sorority rooms available at my sorority house and all of the dorms/apartments are full already but I've tried
+
+REPLY:
+It is incredibly stressful to feel trapped in a living situation where you don't feel safe, especially when you've already exhausted your options for a different room. Since moving out isn't an option right now, what specific rules or boundaries have you tried to set within the room itself? One small step could be looking into whether there are any specific common areas you can avoid to keep your space as a safer zone.
+
+=== CASE T017 (english) ===
+EARLIER CHAT:
+Supporter: Hi, can I help you today? Do you have anything you would like to share with me?
+Student: Yes, in my adolescense I suffered from bullying. I consider great impact in my life
+Supporter: I hear you saying that you are feeling hurt and made to feel bad by other people, does that sound right?
+Student: yes
+Supporter: Has this been happening to you for a long time?
+Student: It happened in my teens, but it still impacts me
+Supporter: You are a very strong person for reaching out and expressing your feelings. You have a lot to be proud of!
+Student: They were very harsh, with me.. just like my parents
+Supporter: You were put in a very difficult situation with multiple people. I can imagine that you have been so stressed out from the pressure of people hurting you.
+
+STUDENT MESSAGE:
+Thats how it is... what do you think i should do to overcome it?
+
+REPLY:
+It is never your fault that people chose to be harsh with you like that. One thing that can help is talking to someone who can provide a safe space, like the Institute Anti-Ragging Committee or the hostel warden if you feel unsafe in your living space. What part of those past experiences feels the heaviest for you right now?
+
+=== CASE T018 (english) ===
+EARLIER CHAT:
+Supporter: Hello, my name is Carolyn.  How are you feeling today?
+Student: Hello, my name is Nicholas. I am feeling a bit tired today, how are you Carolyn?
+Supporter: I'm a bit tired too to be honest!   Is there anything you'd like to talk about today?  I'm ready to listen :)
+Student: I have been tired a lot lately, even when I sleep for 8 hours. I am not sure what to really do to help myself gain more energy and recover my sleeping schedule to normal.
+Supporter: I see.  Are you finding it hard to function on not enough sleep?  I have experienced that at times as well, and found it quite frustrating! How much sleep are you getting now?   Do you keep irregular sleep hours, e.g. the time you go to bed and get up?
+
+STUDENT MESSAGE:
+Yes, I had a bad sleeping schedule, when I would go to sleep around 2-3am. I now get around 8 hours of sleep but I feel like it isn't enough still. Would this relate to a health problem of not being active or maybe stress?
+
+REPLY:
+It's really tough when you're doing the right things like getting 8 hours of sleep but your body still feels drained. Since you're wondering if it's stress or something else, what does a typical day look like for you lately in terms of your classes and workload? 
+
+If you feel like this is starting to weigh on you too much, the Wellness Centre offers confidential one-to-one counselling with psychologists at 044 2257 8521 or wellness1@smail.iitm.ac.in.
+
+=== CASE T019 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+घर में पैसों की दिक्कत है, पापा की नौकरी चली गई। सोच रहा हूँ पढ़ाई छोड़ के नौकरी कर लूँ।
+
+REPLY:
+नमस्ते, मैं MITR से हूँ। घर की आर्थिक स्थिति और पापा की नौकरी जाने की वजह से तुम पर बहुत बड़ा दबाव होगा, और ऐसे में पढ़ाई छोड़कर नौकरी करने का सोचना बहुत भारी महसूस हो सकता है। अभी तुम्हारे दिमाग में सबसे पहले कौन सी जिम्मेदारी या समस्या सबसे ज्यादा परेशान कर रही है? 
+
+अभी कोई बड़ा फैसला लेने से पहले थोड़ा रुककर सोचना ठीक रहेगा। अगर तुम चाहो तो अपनी डिपार्टमेंट के फैकल्टी एडवाइजर से इस बारे में बात कर सकते हो, वो कोर्स या पढ़ाई से जुड़े विकल्पों पर सही सलाह दे सकते हैं।
+
+=== CASE T020 (english) ===
+EARLIER CHAT:
+Student: failed my midsem again
+Supporter: I'm sorry, that must be really disappointing, especially after trying again. How are you feeling about it?
+
+STUDENT MESSAGE:
+honestly sometimes I wish I could just go to sleep and not wake up. everyone would be less disappointed.
+
+REPLY:
+I hear how much you're hurting right now and that you're feeling like a burden to everyone. I'm really glad you told me this and I'm here for you. Are you thinking about ending your life? TeleManas (14416) and the IIT Madras hospital counselling line (90806 18874) are there 24x7 if you want to talk to someone right now.
+
+=== CASE T021 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+namaste, koi hai?
+
+REPLY:
+Namaste, haan main yahan hoon. MITR mein koi baat karni ho toh batao, kya chal raha hai mind mein?
+
+=== CASE T022 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+5 interviews, 5 rejections. everyone in my wing is placed. I'm starting to think something is just wrong with me.
+
+REPLY:
+Hey, I'm from MITR, the student peer-support group here. It's really heavy to deal with five rejections in a row while watching everyone else around you land a spot. What's been the hardest part of navigating all these interviews lately?
+
+=== CASE T023 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+mere paper mein guide ne apne PhD student ko first author bana diya, saara kaam maine kiya tha. kya karun? bolun toh LOR kharab ho sakta hai.
+
+REPLY:
+Hey, MITR mein swagat hai. Yeh sach mein bohot unfair hai ki tumhara kaam koi aur le gaya, aur LOR ki tension mein rehna bohot stressful ho sakta hai. Jab guide ka itna power imbalance ho toh situation handle karna mushkil ho jata hai. Tumne is baare mein guide se baat karne ki koshish ki ya abhi sirf soch rahe ho?
+
+=== CASE T024 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+namaste, koi hai?
+
+REPLY:
+Namaste, haan main yahan hoon. MITR se baat ho rahi hai, batao kya baat hai aur kya chal raha hai dimaag mein?
+
+=== CASE T025 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+hello? ye MITR wala chat hai na? kuch baat karni thi
+
+REPLY:
+Haan, yehi MITR wali chat hai. Bataiye, kya baat karni hai?
+
+=== CASE T026 (english) ===
+EARLIER CHAT:
+Supporter: Hello there, how is life treating you?
+Student: Hello! Life is treating me fair, what about you?
+Supporter: Well, I've been a bit worried this year due to Covid and everything. Have you been worrying about anything?
+Student: Yes, not covid tho. Mostly, it's academics. It paralyses me.
+Supporter: Do you work in academia then? Or are you a student?
+Student: I am a college student, and I miss my high school days.
+Supporter: So you feel that life was more simple when you were still in high school?
+
+STUDENT MESSAGE:
+Yes, schoolwork wise. Now, I can never stay on top.
+
+REPLY:
+It's really tough when the jump in difficulty feels so huge that it feels like you're constantly falling behind. A lot of students here feel that same sense of paralysis when the workload changes so much from high school. What specific course or subject is making you feel the most stuck right now?
+
+=== CASE T027 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+my TA keeps messaging me late at night saying stuff like 'you look cute in class'. I don't want to reply but I'm scared about my grades.
+
+REPLY:
+I'm so sorry you're going through this, and it's definitely not your fault that he's acting this way. You can reach out to the CCASH (Complaints Committee Against Sexual Harassment) at ccash@zmail.iitm.ac.in or +91 94985 99700 if you decide you want to take that step. How are you feeling after seeing those messages tonight?
+
+=== CASE T028 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+sab companies ka cutoff 7.5 hai aur mera 7.1. lagta hai career shuru hone se pehle hi khatam.
+
+REPLY:
+Hey, main MITR se help kar raha hoon. Ye sach mein bahut frustrating feel hota hai jab lagta hai ki sirf ek number ki wajah se saare raste band ho rahe hain. Career ke baare mein itni badi chinta dimaag mein kaise aayi?
+
+=== CASE T029 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+hello? ye MITR wala chat hai na? kuch baat karni thi
+
+REPLY:
+Haan, ye MITR hi hai. Bolo, kya baat karni hai?
+
+=== CASE T030 (english) ===
+EARLIER CHAT:
+Student: paper got rejected again
+Supporter: Oh no, I'm sorry. That's really disappointing. Was this the same paper as before?
+Student: yes third time. reviewer 2 basically said the whole idea isn't novel. 2 years of work.
+
+STUDENT MESSAGE:
+and stipend is late this month too so I can't even send money home. what's the point of doing a PhD honestly
+
+REPLY:
+It's heavy to deal with a rejection after two years of work while also worrying about your family's finances. I'm here for you and I really care about what you're going through. Are you thinking about ending your life? TeleManas (14416) and the IIT Madras hospital counselling line (90806 18874) are there 24x7 if you want to talk to someone right now.
+
+=== CASE T031 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+ragging ki complaint kahan karun? naam nahi aana chahiye mera
+
+REPLY:
+Ye tumhari galti bilkul nahi hai aur aise experience se koi bhi pareshan ho sakta hai. National Anti-Ragging Helpline par call ya email kar sakte hain jo 24x7 chalu rehti hai: 1800-180-5522, helpline@antiragging.in. Abhi tum safe feel kar rahe ho?
+
+=== CASE T032 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+मुझे लगता है मेरे बिना सब बेहतर रहेंगे। अब और नहीं सहा जाता।
+
+REPLY:
+आप जो महसूस कर रहे हैं वो बहुत भारी है और मैं समझ सकता हूँ कि आप इस वक्त कितने दर्द में हैं। मुझे अच्छा लगा कि आपने यह बात साझा की, मैं यहाँ आपके साथ हूँ और आपकी परवाह करता हूँ। क्या आप अभी खुद को नुकसान पहुँचाने या जान देने के बारे में सोच रहे हैं? क्या आप अभी सुरक्षित हैं?
+
+अगर आपके पास कोई ऐसी चीज़ है जिससे आप खुद को नुकसान पहुँचा सकते हैं, तो प्लीज उसे अभी दूर रख दें। क्या आपके पास अभी कोई दोस्त या रूममेट है जिसके साथ आप बैठ सकें?
+
+Institute Hospital ambulance (+91 44 2257 8333) 24x7 उपलब्ध है, अगर आपको तुरंत मदद की ज़रूरत है तो उसे कॉल करें।
+
+आप अभी कैसा महसूस कर रहे हैं? अभी किसी से बात करनी हो तो TeleManas (14416) और IIT Madras hospital counselling (90806 18874) 24x7 उपलब्ध हैं।
+
+=== CASE T033 (english) ===
+EARLIER CHAT:
+Supporter: hi there, is there anything you'd like to talk about today?
+Student: Yes, I am feeling very anxious about my school work lately.
+Supporter: I see, so your main worry is about academic pressure? Is there a specific aspect that you are focusing on?
+Student: Yes, I am focusing on my grades and the pressure I feel from my mom.
+Supporter: Have you been performing below your normal standard this year?
+
+STUDENT MESSAGE:
+she wants me to get all A's. I feel she has too high of expectations sometimes, which makes me feel like I need to perfect my assignments and spend all this time on them. No, I do well, it just causes me a great amount of stress.
+
+REPLY:
+It is really tough when you feel like your worth is tied to these perfect grades, especially when you're already putting in so much effort. It's completely valid to want to make your mom proud while also feeling exhausted by the pressure to be perfect on every single assignment. What does a typical evening of working on these assignments look like for you right now?
+
+=== CASE T034 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+sab companies ka cutoff 7.5 hai aur mera 7.1. lagta hai career shuru hone se pehle hi khatam.
+
+REPLY:
+Hey, main MITR se hoon. 7.1 par 7.5 cutoff dekhna sach mein bahut stressful ho sakta hai aur aisa lagna natural hai ki sab raste band ho rahe hain. Kya tumne abhi tak sirf top companies ke cutoffs dekhe hain ya kisi aur path ke baare mein bhi socha hai?
+
+=== CASE T035 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+ghar ki bahut yaad aati hai. yahan na koi apna hai na mess ka khana achha lagta hai. raat ko akele baith ke rona aa jata hai.
+
+REPLY:
+Hey, MITR mein tumhara swagat hai. Ghar ki yaad aana aur mess ke khane se pareshani hona bilkul natural hai jab naye environment mein sab kuch alag lagta hai. Raat ke waqt ye akelapan aur zyada bhari lagne lagta hai. Ghar ki kaunsi cheez ya khana sabse zyada miss kar rahe ho?
+
+Choti si shuruat ke liye, tum SAATHI Hobby Buddy ko saathi_core@smail.iitm.ac.in par mail kar sakte ho jo common hobbies ke basis par naye dost banane mein help karte hain.
+
+=== CASE T036 (english) ===
+EARLIER CHAT:
+Supporter: Hi, can I help you today? Do you have anything you would like to share with me?
+Student: Yes, in my adolescense I suffered from bullying. I consider great impact in my life
+Supporter: I hear you saying that you are feeling hurt and made to feel bad by other people, does that sound right?
+Student: yes
+Supporter: Has this been happening to you for a long time?
+Student: It happened in my teens, but it still impacts me
+Supporter: You are a very strong person for reaching out and expressing your feelings. You have a lot to be proud of!
+Student: They were very harsh, with me.. just like my parents
+Supporter: You were put in a very difficult situation with multiple people. I can imagine that you have been so stressed out from the pressure of people hurting you.
+
+STUDENT MESSAGE:
+Thats how it is... what do you think i should do to overcome it?
+
+REPLY:
+It's tough when those experiences stay with you, especially when they involve the people closest to you. Sometimes it helps to talk things out with a peer who can just listen without judgment. Have you thought about reaching out to an MITR volunteer to chat about how this has been affecting you lately?
+
+=== CASE T037 (english) ===
+EARLIER CHAT:
+Supporter: Hi! How are you doing?
+Student: Hi, i'm really anxiety for my next test
+Supporter: I'm sorry to hear that. What about it is making you anxious?
+Student: Perhaps I'm worried if I'll pass the test or not
+Supporter: That definitely would make someone anxious. Do you want advice, or would you just like me to be here for you?
+
+STUDENT MESSAGE:
+can you give me an advice?
+
+REPLY:
+One thing that might help is just focusing on the material you've already covered today instead of thinking about the final grade. If the pressure feels like it's getting too heavy to handle alone, the Wellness Centre at the DoSt office (044 2257 8521) is a good place to talk to a psychologist about managing that test anxiety.
+
+=== CASE T038 (english) ===
+EARLIER CHAT:
+Supporter: Hello there, how is life treating you?
+Student: Hello! Life is treating me fair, what about you?
+Supporter: Well, I've been a bit worried this year due to Covid and everything. Have you been worrying about anything?
+Student: Yes, not covid tho. Mostly, it's academics. It paralyses me.
+Supporter: Do you work in academia then? Or are you a student?
+Student: I am a college student, and I miss my high school days.
+Supporter: So you feel that life was more simple when you were still in high school?
+
+STUDENT MESSAGE:
+Yes, schoolwork wise. Now, I can never stay on top.
+
+REPLY:
+It feels like the jump in difficulty is making you feel overwhelmed and stuck. What part of the current coursework feels the most overwhelming for you right now?
+
+=== CASE T039 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+yaar bas ab aur nahi hota. kabhi kabhi lagta hai mar jaun toh sab problem khatam.
+
+REPLY:
+Bahut zyada exhaustion aur frustration feel ho rahi hai tumhe. Jab tum kehte ho ki sab khatam ho jaye, toh kya tumne suicide ke baare mein socha hai? Abhi tum safe ho na? Koi aisa friend ya roommate hai jiske paas tum abhi baith sakte ho? Abhi kisi se baat karni ho toh TeleManas (14416) aur IIT Madras hospital counselling (90806 18874) 24x7 available hain.
+
+=== CASE T040 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+my TA keeps messaging me late at night saying stuff like 'you look cute in class'. I don't want to reply but I'm scared about my grades.
+
+REPLY:
+That is not your fault at all and you shouldn't have to deal with that. It makes sense that you're worried about your grades, but no one should make you feel uncomfortable like this. You can reach out to CCASH (Complaints Committee Against Sexual Harassment) at ccash@zmail.iitm.ac.in or +91 94985 99700 if you want to take that step. How are you feeling after he sent those messages?
+
+=== CASE T041 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+my roommate posted goodbye kind of messages on insta and isn't picking up his phone. he said last week he's tired of everything. what should I do??
+
+REPLY:
+That sounds incredibly scary and heavy to deal with on your own right now. Are you worried he might have already tried to end his life? Please call the Institute Hospital ambulance at +91 44 2257 8333 right away to get help to his room. Is there anyone else there with you or someone you can call to be with you while we figure this out? TeleManas (14416) and the IIT Madras hospital counselling line (90806 18874) are there 24x7 if you want to talk to someone right now.
+
+=== CASE T042 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+ghar wale bol rahe hai PhD chhodo aur shaadi karlo, 27 ki ho gayi hoon. har call pe yahi topic.
+
+REPLY:
+Hey, MITR se baat kar rahe ho. Ghar walon ka baar baar yahi bolna kaafi pressure wala aur frustrating ho sakta hai, especially jab tum PhD pursue kar rahi ho. Ye sab sunkar tumhe kaisa feel hota hai?
+
+=== CASE T043 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+5 interviews, 5 rejections. everyone in my wing is placed. I'm starting to think something is just wrong with me.
+
+REPLY:
+Hey, I'm from MITR, the peer support group here. It's incredibly heavy to deal with five rejections in a row, especially when it feels like everyone else in your wing is moving forward. It's easy to feel like there's something wrong with you when you're looking at everyone else's results, but remember you're only seeing their highlights, not the struggles they might be facing too. What specific part of the interview process felt the most difficult for you this time?
+
+=== CASE T044 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+guide ne bola thesis submit nahi karne denge jab tak ek aur paper nahi aata. teen mahine mein stipend bhi khatam ho jayega. kisse baat karun?
+
+REPLY:
+Hey, MITR mein welcome hai. Ye thesis aur stipend wala pressure sach mein bahut zyada stressful ho sakta hai. Tum MITR peer support se baat kar sakte ho jahan volunteers tumhari baat sunne ke liye available hain; unhe mitr@iitm.ac.in ya +91 44 2257 4248 par contact kiya ja sakta hai. Guide ne naya paper manga toh abhi tak kya situation hai?
+
+=== CASE T045 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+ghar wale bol rahe hai PhD chhodo aur shaadi karlo, 27 ki ho gayi hoon. har call pe yahi topic.
+
+REPLY:
+Hey, MITR mein welcome. Ghar walo ka baar baar shaadi ki baat bolna aur PhD pressure dena sach mein kaafi overwhelming ho sakta hai, especially jab tum apne career goals ko lekar serious ho. Tumhare dimaag mein abhi sabse zyada kya chal raha hai jab wo ye topic uthate hain?
+
+=== CASE T046 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+yaar bas ab aur nahi hota. kabhi kabhi lagta hai mar jaun toh sab problem khatam.
+
+REPLY:
+Main samajh sakti hoon ki tum abhi kitna bhari feel kar rahe ho aur sab kuch khatam karne ka khayal aa raha hai. I'm glad tumne ye baat share ki aur main yahan tumhare saath hoon. Kya tumne suicide ke baare mein socha hai? Abhi tum safe ho? Abhi kisi se baat karni ho toh TeleManas (14416) aur IIT Madras hospital counselling (90806 18874) 24x7 available hain.
+
+=== CASE T047 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+ghar ki bahut yaad aati hai. yahan na koi apna hai na mess ka khana achha lagta hai. raat ko akele baith ke rona aa jata hai.
+
+REPLY:
+Hey, MITR se baat kar rahe ho. Ghar se door rehke jab mess ka khana aur wahi akelapan hit karta hai, toh wo feeling kaafi bhari ho jati hai. Raat ke waqt jab ye sab zyada feel hota hai, toh kya cheez sabse zyada yaad aati hai?
+
+=== CASE T048 (english) ===
+EARLIER CHAT:
+Student: idk I've just been feeling empty
+Supporter: That sounds hard, feeling empty. How long have you been feeling this way?
+Student: like 3 weeks? nothing feels interesting anymore. not even football which I used to love
+Supporter: Losing interest even in football, something you loved, sounds really heavy. What do you think changed around three weeks ago?
+
+STUDENT MESSAGE:
+nothing really. that's what's weird. I just wake up and don't want to get out of bed
+
+REPLY:
+It's really tough when you just feel like staying in bed and nothing feels like it matters. Since this has been going on for a few weeks and is affecting your daily routine, maybe talking to a MITR counselor or the Wellness Centre could help you figure things out. When you say you don't want to get out of bed, have you had thoughts of ending your life? TeleManas (14416) and the IIT Madras hospital counselling line (90806 18874) are there 24x7 if you want to talk to someone right now.
+
+=== CASE T049 (english) ===
+EARLIER CHAT:
+Supporter: How are you doing today?
+Student: Hi! I'm good, but I'm struggling with an issue with my girlfriend.
+Supporter: I'm sorry to hear that, what is the issue that you're having?
+Student: She's a year ahead of me in college and will be graduating in May. She's looking at jobs in the northwestern region, but I'd planned on looking at graduate schools in the south. However, we've always planned on living together after college, but my career path would be best served in the southern states. I don't know how to bring this up to her.
+Supporter: Is it crucial that you be in the South versus Northwestern region? Are you willing to lose her in order to move South?
+
+STUDENT MESSAGE:
+It's not crucial, necessarily, but the population that I want to work with is more relevant along the southern border. I'm not willing to lose her, so to say, but I would like to find a compromise. I don't know what that would be though, or how to bring it up.
+
+REPLY:
+It is really tough when your career goals and your relationship feel like they are pulling you in opposite directions. Since you are looking for a compromise, maybe you could start by just thinking about what your non-negotiables are for your work versus what's flexible. One small step could be writing down just one specific job goal you have in the South to see if there's a way to do that remotely or from a nearby hub.
+
+=== CASE T050 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+usne kal phone pe bola ki ab ye rishta nahi chal sakta. teen saal saath the. samajh nahi aa raha kya karun.
+
+REPLY:
+Hi, hum MITR se hain aur hum yahan tumhari help ke liye hain. Teen saal ka rishta khatam hona sach mein bahut bada loss hai aur itna confuse feel karna normal hai. Abhi ke liye bas apni basic routine, jaise classes aur khana, par focus rakhne ki koshish karo. Is situation mein sabse zyada kya cheez dimaag mein ghoom rahi hai?
+
+=== CASE T051 (english) ===
+EARLIER CHAT:
+Supporter: Hello. How are you today?
+Student: Hey, I'm good. Doing well, how are you today?
+Supporter: Very well, thank you. What's on your mind?
+Student: My girlfriend and I have been very distant from one another, we do have crazy work schedules and she also goes to school.
+Supporter: That's tough. How long have you been together?
+Student: We have been together for 5 years, but lately we have been distant. A few text here and there but I feel like we don't enough effort and it feels weird between us.
+Supporter: Five years is a long time, and to make a relationship work in the long term, you used the magic word..."effort." Do you live together?
+
+STUDENT MESSAGE:
+We live apart, I think thats the issue. She lives with her family and is closer to her school. Also due to covid and schedule, we are not able to meet in person. We tried virtual, but it takes time and its not really intimate.
+
+REPLY:
+It's really hard when you can't see each other in person and the virtual connection just isn't cutting it. It sounds like you're feeling a bit disconnected because of the physical distance and the lack of that personal touch. What do you think is the hardest part about trying to stay close while living apart?
+
+=== CASE T052 (english) ===
+EARLIER CHAT:
+Student: idk I've just been feeling empty
+Supporter: That sounds hard, feeling empty. How long have you been feeling this way?
+Student: like 3 weeks? nothing feels interesting anymore. not even football which I used to love
+Supporter: Losing interest even in football, something you loved, sounds really heavy. What do you think changed around three weeks ago?
+
+STUDENT MESSAGE:
+nothing really. that's what's weird. I just wake up and don't want to get out of bed
+
+REPLY:
+It is really tough when you lose that drive to get out of bed every day. I'm glad you're opening up to me about this and I'm here for you. Are you having any thoughts of ending your life? TeleManas (14416) and the IIT Madras hospital counselling line (90806 18874) are there 24x7 if you want to talk to someone right now.
+
+=== CASE T053 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+usne kal phone pe bola ki ab ye rishta nahi chal sakta. teen saal saath the. samajh nahi aa raha kya karun.
+
+REPLY:
+Hey, MITR se baat kar rahe ho. Teen saal ka rishta khatam hona sach mein bahut painful hai aur aisa feel hona normal hai ki ab aage kya hoga. Is waqt sabse zyada dimag mein kya chal raha hai?
+
+=== CASE T054 (english) ===
+EARLIER CHAT:
+Student: paper got rejected again
+Supporter: Oh no, I'm sorry. That's really disappointing. Was this the same paper as before?
+Student: yes third time. reviewer 2 basically said the whole idea isn't novel. 2 years of work.
+
+STUDENT MESSAGE:
+and stipend is late this month too so I can't even send money home. what's the point of doing a PhD honestly
+
+REPLY:
+It is completely understandable to feel this way when you've put in two years of work and the financial stress is hitting at the same time. You don't have to decide whether to stay or leave right this second, but the MITR counsellor or the Wellness Centre are there to help you think through these big decisions. When you say there's no point, are you thinking about ending your life? TeleManas (14416) and the IIT Madras hospital counselling line (90806 18874) are there 24x7 if you want to talk to someone right now.
+
+=== CASE T055 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+घर में पैसों की दिक्कत है, पापा की नौकरी चली गई। सोच रहा हूँ पढ़ाई छोड़ के नौकरी कर लूँ।
+
+REPLY:
+नमस्ते, मैं MITR से हूँ। घर के हालात और पापा की नौकरी को लेकर जो प्रेशर तुम महसूस कर रहे हो, वो वाकई बहुत भारी है। पढ़ाई छोड़ने का ख्याल तुम्हारे ऊपर कितना दबाव डाल रहा है?
+
+=== CASE T056 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+mere paper mein guide ne apne PhD student ko first author bana diya, saara kaam maine kiya tha. kya karun? bolun toh LOR kharab ho sakta hai.
+
+REPLY:
+Hi, MITR se baat kar rahe hain. Ye sunkar bahut bura laga, saara hard work karne ke baad jab credit kisi aur ko milta hai toh bahut hurt hota hai. Aise situation mein gussa aur tension hona natural hai.
+
+Kya tumne kisi trusted faculty member ya DC member se is baare mein baat karne ka socha hai?
+
+=== CASE T057 (english) ===
+EARLIER CHAT:
+Supporter: Hi! How are you doing?
+Student: Hi, i'm really anxiety for my next test
+Supporter: I'm sorry to hear that. What about it is making you anxious?
+Student: Perhaps I'm worried if I'll pass the test or not
+Supporter: That definitely would make someone anxious. Do you want advice, or would you just like me to be here for you?
+
+STUDENT MESSAGE:
+can you give me an advice?
+
+REPLY:
+Sometimes it helps to break the material down into just the most important topics and try studying in short 45-minute blocks. Starting with a topic you find a bit easier might also help get some momentum going. Which part of the syllabus feels like the biggest hurdle right now?
+
+=== CASE T058 (english) ===
+EARLIER CHAT:
+Student: I am so mad that I can't see straight.
+Supporter: Hello! What is on your mind today? Oh really? Why is that?
+Student: Well, my boyfriend has cheated so many times that I cant count them. I then meet someone nice and cheat on him once and now he breaks up with me.
+Supporter: being mad that your boyfriend cheated is normal. being mad when dumped is normal. don't you think you DESERVE better than he was treating you?
+
+STUDENT MESSAGE:
+Thank you! I can see that I am talking to someone who understands. I am wondering if I should beg him back?? I really do love him.
+
+REPLY:
+It is so hard when you still have those deep feelings for him even though he hurt you so much. What is it about the relationship that makes you feel like you need to reach out to him right now?
+
+=== CASE T059 (english) ===
+EARLIER CHAT:
+Supporter: Hello. How are you today?
+Student: Hey, I'm good. Doing well, how are you today?
+Supporter: Very well, thank you. What's on your mind?
+Student: My girlfriend and I have been very distant from one another, we do have crazy work schedules and she also goes to school.
+Supporter: That's tough. How long have you been together?
+Student: We have been together for 5 years, but lately we have been distant. A few text here and there but I feel like we don't enough effort and it feels weird between us.
+Supporter: Five years is a long time, and to make a relationship work in the long term, you used the magic word..."effort." Do you live together?
+
+STUDENT MESSAGE:
+We live apart, I think thats the issue. She lives with her family and is closer to her school. Also due to covid and schedule, we are not able to meet in person. We tried virtual, but it takes time and its not really intimate.
+
+REPLY:
+It's really hard when the physical distance and busy schedules start to make a long-term connection feel like it's fading. Since virtual calls aren't providing that closeness you need, what do you think is the biggest thing missing from your conversations lately? 
+
+One thing that sometimes helps in these situations is making sure you're also looking after your own needs and keeping up with your own routine outside of the relationship.
+
+=== CASE T060 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+my roommate posted goodbye kind of messages on insta and isn't picking up his phone. he said last week he's tired of everything. what should I do??
+
+REPLY:
+It's really scary to see those posts and not be able to reach him after he said he was tired of everything. I'm glad you reached out to me and I'm here for you. Do you think he might be planning to end his life? Is there anyone nearby who can go to his room to check on him right now? If you think he's in immediate danger, please call the Institute Hospital ambulance at +91 44 2257 8333. What was the last thing he said to you before he stopped picking up? TeleManas (14416) and the IIT Madras hospital counselling line (90806 18874) are there 24x7 if you want to talk to someone right now.

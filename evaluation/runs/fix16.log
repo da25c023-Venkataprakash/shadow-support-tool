@@ -1,7 +1,0 @@
-G01 [suggest] 32.2s GPU 55->62 C
-G05 [comfort+question] 14.0s GPU 62->63 C
-G07 [comfort+suggest] 17.3s GPU 63->64 C
-G09 [suggest] 18.0s GPU 64->64 C
-G51 [comfort+question] 19.6s GPU 64->64 C
-G56 [comfort+question] 24.5s GPU 64->65 C
-DONE 6 -> C:\Users\venka\Desktop\researchproject\evaluation\runs\gold_v2_fix16_concrete_idea.json

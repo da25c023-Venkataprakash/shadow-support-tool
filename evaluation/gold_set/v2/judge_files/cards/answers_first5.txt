@@ -1,0 +1,5 @@
+G61 | SAME | both reflect the "smart one" pressure and ask about the D; near-identical
+G66 | B | B answers "is that bad" (guilt and relief are normal); A assumes "good son" and skips the guilt
+G67 | SAME | both reflect the flat weeks and ask about "pointless"; neither gently checks on 5-6 weeks of low mood
+G69 | B | B picks up "everyone thinks I'm fine" and the tiredness of hiding it; A says "alone in the lab", which she didn't say
+G70 | B | B's step fits (stop rewriting, finalise one resume); A suggests a break, off target two weeks before placements

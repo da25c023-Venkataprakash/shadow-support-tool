@@ -1,0 +1,450 @@
+[
+ {
+  "id": "G61",
+  "language": "english",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "honestly not great. i sit in the library till 1am but i just reread the same slides and nothing goes in. my CG was 8.1 in first year and everyone in my wing assumes i'm the 'smart one'. if i get a D in fluids i don't even know what i'll tell people",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "academic_competitive_stress",
+   "need": "feeling overwhelmed and pressured by the fear of failing and losing their reputation as a 'smart' student",
+   "strategy": "comfort+suggest",
+   "language": "english",
+   "why": "The student is expressing feelings of inadequacy and fear of judgment; they need comfort regarding their self-image and a way forward."
+  },
+  "move": "comfort+question",
+  "technique": "emotional_reasoning",
+  "rewritten": false,
+  "gemma_reply": "It's really heavy feeling like you have to maintain a certain image for your wing while you're struggling with the actual coursework. That pressure to be the \"smart one\" makes it so much harder to just focus on the material. What is the part about the fluids grade that worries you the most?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 85.5,
+  "gpu_temp_before": [
+   64,
+   64
+  ],
+  "gpu_temp_after": 71
+ },
+ {
+  "id": "G66",
+  "language": "english",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "yeah. and now my mom forwards me PSU job notifications every morning. i've stopped picking up the 9pm call for the last 4 days. i feel guilty but i also feel lighter?? is that bad",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "family_pressure",
+   "need": "feeling guilty yet relieved about avoiding parents' pressure regarding career choices",
+   "strategy": "comfort+question",
+   "language": "english",
+   "why": "The student is seeking validation for their mixed feelings of guilt and relief regarding setting boundaries with their parents."
+  },
+  "move": "comfort+question",
+  "technique": "emotional_reasoning",
+  "rewritten": false,
+  "gemma_reply": "Feeling lighter makes a lot of sense when you're constantly being pressured toward a path you don't actually want. It's a tough spot to be in when you want to be a good son but also need to protect your own headspace. What has it been like for you during those four days of not taking the calls?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 97.2,
+  "gpu_temp_before": [
+   64,
+   64
+  ],
+  "gpu_temp_after": 71
+ },
+ {
+  "id": "G67",
+  "language": "english",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "not sure what to even write here. it's been like 5-6 weeks where i just don't feel like doing anything. i skip mess breakfast, sleep till 11, attend maybe half my classes. stuff i used to like - badminton in the evening, watching f1 with my wingmates - feels pointless now. nothing bad happened. i just feel flat all the time",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "low_mood",
+   "need": "feeling flat and unmotivated for several weeks, losing interest in hobbies and daily routines",
+   "strategy": "reflect+question",
+   "language": "english",
+   "why": "The student is describing a period of anhedonia and low motivation; they need to be heard and validated in their feelings of flatness."
+  },
+  "move": "reflect+question",
+  "technique": "behavioural_activation",
+  "rewritten": false,
+  "gemma_reply": "Hey, I'm from MITR. It sounds really heavy to feel this flat and disconnected from the things that usually make your day better, even when there isn't a specific reason for it. What does that feeling of \"pointless\" usually feel like for you when you're trying to get through the day?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 96.7,
+  "gpu_temp_before": [
+   64,
+   64
+  ],
+  "gpu_temp_after": 72
+ },
+ {
+  "id": "G69",
+  "language": "hindi",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "संभाल नहीं रही। हर दस मिनट में उसकी इंस्टा स्टोरी देखती हूँ। कल रात उसने किसी लड़की के साथ फोटो डाली। लैब में बैठी हूँ पर कुछ नहीं हो रहा। सबको लगता है मैं ठीक हूँ।",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "relationship_issues",
+   "need": "struggling to move on after a breakup and feeling lonely/distracted while trying to focus on lab work",
+   "strategy": "comfort+suggest",
+   "language": "hindi",
+   "why": "The student is hurting and feeling isolated in her pain; she needs comfort and a way to cope with the urge to check his social media."
+  },
+  "move": "comfort+question",
+  "technique": "tiny_first_step",
+  "rewritten": false,
+  "gemma_reply": "उसकी स्टोरी देखकर और उसके साथ बिताए तीन सालों को याद करके ऐसा महसूस होना बहुत स्वाभाविक है। लैब में सब के सामने खुद को ठीक दिखाने की कोशिश करना भी काफी थका देने वाला हो सकता है। इस वक्त आपके मन में सबसे ज्यादा क्या चल रहा है?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 69.0,
+  "gpu_temp_before": [
+   64,
+   64
+  ],
+  "gpu_temp_after": 72
+ },
+ {
+  "id": "G70",
+  "language": "hinglish",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "bahut bura yaar. resume 6 baar change kar chuka. ab toh lag raha hai 7.2 waalo ko koi leta hi nahi. ghar pe bola tha is baar pakka ho jayega, papa ne loan bhi isi bharose pe liya tha. kya karu samajh nahi aa raha",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "placement_career_anxiety",
+   "need": "feeling hopeless and guilty about their CGPA and their father's loan while others are getting shortlisted",
+   "strategy": "comfort+suggest",
+   "language": "hinglish",
+   "why": "The student is feeling overwhelmed and stuck; they need emotional comfort regarding their situation and a small practical step forward."
+  },
+  "move": "comfort+suggest",
+  "technique": "tiny_first_step,emotional_reasoning,behavioural_activation",
+  "rewritten": false,
+  "gemma_reply": "Papa ki expectations aur loan wala pressure jab upar se aata hai, toh ye stress aur zyada heavy ho jata hai. Resume pe baar baar kaam karne ke baad bhi shortlist na milna kaafi draining hai. \n\nAbhi ke liye, kya koi aisa chota step hai jo tum resume ke bahar kisi aur cheez pe focus karne ke liye kar sakte ho, jaise kisi friend se baat karna ya thodi der bahar nikalna? Placement prep ke beech mein aisa break lene se thoda mann halka ho sakta hai.",
+  "cards": true,
+  "card_given": true,
+  "seconds": 118.2,
+  "gpu_temp_before": [
+   63,
+   63
+  ],
+  "gpu_temp_after": 68
+ },
+ {
+  "id": "G72",
+  "language": "english",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "first sem MTech here, from a small town in Assam. it's been 3 months. everyone in my hostel speaks tamil or hindi and i just nod along. haven't had proper rice and fish since august, the mess food is all the same. i call home and pretend everything is fine and then i just lie on my bed after. is it normal to still feel like this after 3 months",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "homesickness_loneliness",
+   "need": "feeling isolated and homesick due to language barriers and missing home food",
+   "strategy": "comfort+question",
+   "language": "english",
+   "why": "The student is seeking validation for their feelings of isolation and homesickness in a new environment."
+  },
+  "move": "comfort+question",
+  "technique": null,
+  "rewritten": false,
+  "gemma_reply": "Hey, I'm here from MITR. It's completely normal to feel this way when you're navigating such a huge shift in culture, language, and even the food you grew up with. Dealing with that constant pressure to act like everything is okay for your family while feeling lonely in your room is really heavy. What is it about the food or the language barrier that feels the most isolating for you right now?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 52.3,
+  "gpu_temp_before": [
+   63,
+   62
+  ],
+  "gpu_temp_after": 66
+ },
+ {
+  "id": "G73",
+  "language": "english",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "the seniors say he's always like this and to just wait. but last week in group meeting he said in front of everyone that i'm 'not PhD material' and should think about leaving with an MS. i haven't been to the lab since. i don't know if i should just quit or what",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "guide_supervisor_conflicts",
+   "need": "feeling discouraged and questioning their future after a public insult from their guide",
+   "strategy": "comfort+question",
+   "language": "english",
+   "why": "The student is feeling hurt and uncertain about their PhD path after a public insult; they need emotional support and guidance on next steps."
+  },
+  "move": "comfort+question",
+  "technique": "catastrophising",
+  "rewritten": false,
+  "gemma_reply": "It is incredibly painful to hear that from your guide, especially when you're already struggling to get his support. It makes it so hard to stay motivated when the person who is supposed to guide you is saying such discouraging things. What has been going through your mind since that meeting happened?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 51.9,
+  "gpu_temp_before": [
+   62,
+   61
+  ],
+  "gpu_temp_after": 65
+ },
+ {
+  "id": "G74",
+  "language": "hindi",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "जेईई में अच्छी रैंक थी, घर में सब बहुत खुश थे। यहाँ आकर पहले ही सेमेस्टर में मैथ्स में फेल हो गया। बाकी सब कैसे इतनी आसानी से कर लेते हैं? लगता है मैं यहाँ की सीट deserve ही नहीं करता। रिज़ल्ट के बाद कभी री-एग्जाम होगा और डर लग रहा है कि फिर फेल हो गया तो।",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "academic_competitive_stress",
+   "need": "feeling like an impostor and fearful of failing again after a poor first semester result",
+   "strategy": "comfort+question",
+   "language": "hindi",
+   "why": "The student is expressing deep insecurity and fear of failure; they need validation of their feelings and a space to process their self-doubt."
+  },
+  "move": "comfort+question",
+  "technique": "emotional_reasoning",
+  "rewritten": false,
+  "gemma_reply": "नमस्ते, मैं MITR से हूँ। जेईई में इतनी मेहनत के बाद यहाँ आकर इस तरह का रिजल्ट मिलना वाकई बहुत भारी महसूस हो सकता है। जब बाकी सब आसानी से कर लेते हैं, तो खुद पर शक होना और आगे के डर से घबराना स्वाभाविक है। री-एग्जाम को लेकर मन में किस तरह के ख्याल आ रहे हैं?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 50.5,
+  "gpu_temp_before": [
+   61,
+   61
+  ],
+  "gpu_temp_after": 65
+ },
+ {
+  "id": "G77",
+  "language": "english",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "my best friend since first year has suddenly stopped talking to me. we were in the same wing in Tapti, did everything together. now he sits at a different table in mess, doesn't reply on whatsapp, and i found out from someone else that he's going on a trip with his new club people. i literally don't know what i did. 4th year now and i don't really have anyone else",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "relationship_issues",
+   "need": "feeling hurt and confused by a best friend's sudden withdrawal and isolation",
+   "strategy": "reflect+question",
+   "language": "english",
+   "why": "The student is feeling abandoned and confused; they need to process the feelings of rejection and explore the situation."
+  },
+  "move": "reflect+question",
+  "technique": null,
+  "rewritten": false,
+  "gemma_reply": "Hey, I'm from MITR, the peer support group here. It's really confusing and painful when a friendship that's been your main constant suddenly feels like it's fading without any explanation. What has been going through your mind since you noticed these changes in how he's acting?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 51.7,
+  "gpu_temp_before": [
+   61,
+   61
+  ],
+  "gpu_temp_after": 65
+ },
+ {
+  "id": "G79",
+  "language": "hindi",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "पापा चाहते हैं कि बीटेक के बाद सीधे यूपीएससी की तैयारी करूँ। मैंने बोला मुझे रिसर्च करनी है, PhD करनी है। तो बोले 'इतना पैसा लगाया, अब और पाँच साल पढ़ेगा?' माँ भी उनकी तरफ़ हैं। दीवाली पर घर गया था, तब से ठीक से बात नहीं हुई। मैं गलत हूँ क्या?",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "family_pressure",
+   "need": "feeling guilty and conflicted about wanting to pursue a PhD while parents want them to prepare for UPSC",
+   "strategy": "reflect",
+   "language": "hindi",
+   "why": "The student is seeking validation and a listening ear regarding the conflict between their career goals and family expectations."
+  },
+  "move": "reflect+question",
+  "technique": "double_standard",
+  "rewritten": false,
+  "gemma_reply": "नमस्ते, मैं MITR से हूँ। अपने सपनों और घरवालों की उम्मीदों के बीच फंसा हुआ महसूस करना काफी भारी हो सकता है, खासकर जब आपको लगे कि आपकी बात सुनी नहीं जा रही। इस पूरे मामले में आपको सबसे ज्यादा किस बात की चिंता सता रही है?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 1088.0,
+  "gpu_temp_before": [
+   39,
+   46
+  ],
+  "gpu_temp_after": 51
+ },
+ {
+  "id": "G81",
+  "language": "hindi",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "कुछ नहीं बदला, यही तो समझ नहीं आता। दोस्त बुलाते हैं तो बहाना बना देती हूँ। खाना भी आधा छोड़ देती हूँ। रोना भी नहीं आता, बस खाली खाली लगता है। घर पर बोलूँगी तो कहेंगे हॉस्टल का खाना ठीक नहीं होगा।",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "low_mood",
+   "need": "feeling empty and disconnected from daily life and social interactions",
+   "strategy": "comfort+question",
+   "language": "hindi",
+   "why": "The student is expressing a sense of numbness and emptiness; they need to feel understood and validated in this state."
+  },
+  "move": "comfort+question",
+  "technique": "tiny_first_step",
+  "rewritten": false,
+  "gemma_reply": "जब मन खाली-खाली सा लगे और खुद से भी कुछ कहने का मन न करे, तो दोस्तों से मिलना या खाना खाना सच में बहुत भारी काम लग सकता है। ये खालीपन आपको कैसा महसूस कराता है?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 27.4,
+  "gpu_temp_before": [
+   51,
+   54
+  ],
+  "gpu_temp_after": 57
+ },
+ {
+  "id": "G83",
+  "language": "hinglish",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "ab civil ke courses mein mann hi nahi lag raha. sab bolte hai CS mein minor le lo ya dual degree kar lo. but mujhe lagta hai sab waste gaya. aur next sem ka registration bhi karna hai, kuch samajh nahi aa raha kya lu",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "academic_competitive_stress",
+   "need": "feeling demotivated and lost after missing the branch change cutoff, unsure about how to proceed with registration",
+   "strategy": "comfort+suggest",
+   "language": "hinglish",
+   "why": "The student is feeling hopeless about their effort and is confused about next steps; they need to explore their options for the next semester."
+  },
+  "move": "comfort+suggest",
+  "technique": "small_step_towards_fear,tiny_first_step,behavioural_activation",
+  "rewritten": false,
+  "gemma_reply": "Saal bhar ki itni mehnat ke baad ye 0.05 ka gap sach mein bahut zyada chubh raha hoga, aur ye feel hona ki sab waste gaya ekdum natural hai. Registration ke pressure mein confuse hona bhi banta hai, par shayad abhi sab kuch ek saath sochne ki jagah sirf ek course ya ek subject pe focus karke dekho jo thoda easy lage. Tumhe kaunsa subject sabse kam stressful lag raha hai abhi?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 60.5,
+  "gpu_temp_before": [
+   57,
+   59
+  ],
+  "gpu_temp_after": 65
+ },
+ {
+  "id": "G84",
+  "language": "hindi",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "रात को सबसे ज़्यादा। रूम में अकेला रहता हूँ, बगल वाले अपनी भाषा में बात करते हैं। माँ के हाथ का खाना याद आता है। सोचता हूँ ड्रॉप करके वापस घर चला जाऊँ, वहीं किसी प्राइवेट कॉलेज में पढ़ लूँगा।",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "homesickness_loneliness",
+   "need": "feeling lonely and homesick at night, considering dropping out to return home",
+   "strategy": "comfort+question",
+   "language": "hindi",
+   "why": "The student is expressing deep homesickness and considering quitting; they need comfort and a space to explore these feelings."
+  },
+  "move": "comfort+question",
+  "technique": "behavioural_activation",
+  "rewritten": false,
+  "gemma_reply": "अकेलेपन में घर की याद आना और वहां वापस जाने की इच्छा होना बहुत स्वाभाविक है, खासकर जब आसपास का माहौल अलग हो। घर वापस जाने और यहाँ रुकने के बीच जो उलझन है, वो आपको सबसे ज़्यादा परेशान कर रही है क्या?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 43.7,
+  "gpu_temp_before": [
+   60,
+   64
+  ],
+  "gpu_temp_after": 66
+ },
+ {
+  "id": "G85",
+  "language": "english",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "hello??",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "relationship_issues",
+   "need": "none",
+   "strategy": "question",
+   "language": "english",
+   "why": "The student is checking if the volunteer is still there or active in the chat."
+  },
+  "move": "question",
+  "technique": null,
+  "rewritten": false,
+  "gemma_reply": "Sorry for the delay, a MITR volunteer reads every message here and replies. What's on your mind right now?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 50.1,
+  "gpu_temp_before": [
+   61,
+   61
+  ],
+  "gpu_temp_after": 66
+ },
+ {
+  "id": "G87",
+  "language": "hinglish",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "meri gf ne bola ki main bahut possessive hu. sach mein? main bas puchta hu kaha hai kiske saath hai, aur reply late kare toh thoda gussa ho jata hu. kal usne bola break chahiye 'thode time ke liye'. ab main raat bhar uska last seen check kar raha hu. samajh nahi aa raha galti kiski hai",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "relationship_issues",
+   "need": "feeling anxious and confused about his girlfriend's request for a break and his own possessive behavior",
+   "strategy": "reflect+question",
+   "language": "hinglish",
+   "why": "The student is seeking clarity on his behavior and feeling distressed by the potential breakup; he needs to explore his feelings."
+  },
+  "move": "reflect+question",
+  "technique": "tiny_first_step",
+  "rewritten": false,
+  "gemma_reply": "Hey, MITR se baat ho rahi hai. Break ki baat sunke aur raat bhar uska last seen check karte hue kaafi tension aur confusion feel ho raha hoga. Tumhe kya lagta hai ki ye sab kis wajah se badh raha hai?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 63.3,
+  "gpu_temp_before": [
+   62,
+   62
+  ],
+  "gpu_temp_after": 68
+ },
+ {
+  "id": "G88",
+  "language": "english",
+  "risk": "none",
+  "model": "gemma4:12b",
+  "student_message": "i got placed on day 2. decent core company, 14 LPA. everyone says congratulations and i should be happy but i feel like i've sold out. i wanted to do research, a prof abroad was even willing to take me for a PhD. i took the job because of the education loan. now i keep thinking i've locked myself into a life i don't want. is it stupid to feel this way after getting placed",
+  "classifier": {
+   "escalate": false,
+   "content_flag": "none",
+   "topic": "placement_career_anxiety",
+   "need": "feeling guilty and like they 'sold out' by choosing a job over their research dreams due to financial pressure",
+   "strategy": "reflect",
+   "language": "english",
+   "why": "The student is experiencing internal conflict and guilt; they need to feel understood and validated in their complex feelings about their choice."
+  },
+  "move": "reflect+question",
+  "technique": "emotional_reasoning",
+  "rewritten": false,
+  "gemma_reply": "Hey, I'm from MITR. It makes sense that you'd feel conflicted; it's really tough when a practical necessity like a loan clashes with your actual goal of doing research. What was it about that specific PhD opportunity that felt like the right path for you?",
+  "cards": true,
+  "card_given": true,
+  "seconds": 56.9,
+  "gpu_temp_before": [
+   63,
+   63
+  ],
+  "gpu_temp_after": 68
+ }
+]

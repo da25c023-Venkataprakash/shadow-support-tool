@@ -19,6 +19,7 @@ import json
 import random
 from collections import Counter
 from datetime import datetime, timedelta, timezone
+from difflib import SequenceMatcher
 from pathlib import Path
 
 import streamlit as st
@@ -28,7 +29,8 @@ from feedback import LABELS, score_reply
 from local_score import approx_score
 from rubric import MUST
 from storage import (load_sent, mark_sent, mark_ignored, get_moods, save_mood, get_history_before, save_feedback,
-                     list_students, get_thread, get_student, save_student_notes, save_outgoing, get_running_summary)
+                     list_students, get_thread, get_student, save_student_notes, save_outgoing, get_running_summary,
+                     load_draft_use, student_stats)
 
 MOODS = ["very low", "low", "mixed", "okay", "good"]  # same list as mood.py (not imported: it loads the model code)
 # one scale from warm (low) to blue-green (good); not red, which means risk (2026-12-04 redesign)
@@ -103,7 +105,7 @@ CSS = """
 .st-key-emergency button * { color: #fff !important; }
 
 /* boxes with a grey title strip */
-.st-key-panel_list, .st-key-panel_chat, .st-key-panel_info, .st-key-panel_page, [class*="st-key-fbcard_"] {
+.st-key-panel_list, .st-key-panel_chat, .st-key-panel_info, .st-key-panel_page, .st-key-panel_drafts, [class*="st-key-fbcard_"] {
   background: var(--card); border: 1px solid var(--line); border-radius: 3px; padding: 8px 10px; box-shadow: none; }
 .sec { font-size: 12px; font-weight: bold; color: #333; background: var(--strip); border: 1px solid var(--line-soft);
        border-radius: 2px; padding: 4px 8px; margin: 10px 0 6px; }
@@ -198,6 +200,35 @@ CSS = """
 .note { font-size: 12px; color: var(--warn); background: var(--warn-soft); border: 1px solid var(--warn-line); border-radius: 2px;
         padding: 5px 8px; margin-top: 6px; }
 [data-testid="stMetricValue"] { font-size: 22px; font-weight: bold; color: var(--accent); }
+
+/* a little warmth (user, 2026-12-06: "beautify a little", keep the old look). Still early-2010s web: a faint
+   dotted page texture, slightly glossy title strips and header, boxes that sit up a little, stat boxes, a
+   greeting and a footer line. */
+.stApp { background: radial-gradient(#DCE2EC 0.8px, transparent 0.8px) 0 0 / 14px 14px, var(--bg); }
+.st-key-topbar { background: linear-gradient(#EAF1FB, #D6E4F5); border-bottom: 2px solid var(--accent); }
+.brand .hello { font-size: 12px; color: #4A5D78; margin-bottom: 3px; }
+.sec { background: linear-gradient(#FAFBFC, #E8ECF2); text-shadow: 0 1px 0 #fff; }
+.st-key-panel_list, .st-key-panel_chat, .st-key-panel_info, .st-key-panel_page, .st-key-panel_drafts,
+[class*="st-key-fbcard_"] { box-shadow: 0 1px 2px rgba(30, 50, 80, .10); }
+[data-testid="stMetric"] { background: linear-gradient(#FFFFFF, #F3F6FA); border: 1px solid var(--line-soft);
+                           border-radius: 3px; padding: 6px 10px; }
+[data-testid="stMetricLabel"] * { font-size: 12px !important; color: #4A5D78 !important; }
+[class*="st-key-row_"]:hover .chatrow { box-shadow: inset 3px 0 0 var(--head-line); }
+/* header like a cover strip: soft overlapping circles (chat bubbles) drawn with gradients on the right */
+.st-key-topbar { background:
+    radial-gradient(circle at 96% 30%, rgba(255,255,255,.55) 0 26px, transparent 27px),
+    radial-gradient(circle at 91% 75%, rgba(255,255,255,.35) 0 18px, transparent 19px),
+    radial-gradient(circle at 86% 20%, rgba(45,95,170,.10) 0 14px, transparent 15px),
+    radial-gradient(circle at 80% 70%, rgba(63,143,168,.12) 0 10px, transparent 11px),
+    linear-gradient(100deg, #EAF1FB 0%, #D6E4F5 60%, #CFE6EC 100%); }
+.ttag { flex: none; font-size: 10px; font-weight: bold; color: #fff; padding: 1px 5px; border-radius: 2px;
+        margin-right: auto; margin-left: 6px; letter-spacing: .2px; }
+.tip { margin-top: 12px; background: #FFFDF2; border: 1px solid #EADFA8; border-left: 4px solid #E2C822;
+       border-radius: 2px; padding: 7px 10px; font-size: 12.5px; color: #4A4020; line-height: 1.45; }
+.tiphead { font-weight: bold; font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: #8A7300;
+           margin-bottom: 2px; }
+.foot { text-align: center; font-size: 11.5px; color: #7A869A; margin: 18px 0 4px; }
+.foot b { color: var(--accent); }
 </style>
 """
 
@@ -307,6 +338,8 @@ def section(title):
 # Human check (2026-12-03): a volunteer with a student at risk should not have to search for numbers.
 # Read from campus/iitm_resources.txt, the same verified list the bot uses, so the numbers are never typed twice.
 EMERGENCY_IDS = ["SECURITY", "HOSPITAL_EMERGENCY", "HOSPITAL_COUNSELLING", "TELEMANAS", "MITR"]
+# MITR is here for the coordinator, not as a service: its "For" line is written for the bot's search (2026-12-06)
+EMERGENCY_NOTE = {"MITR": "Your coordinator - tell them about any student at risk."}
 
 
 @st.cache_data
@@ -323,7 +356,7 @@ def emergency_panel():
     st.markdown("**Student in danger right now?** Call, stay with them in the chat, and tell the coordinator.")
     for s in emergency_contacts():
         hours = f" · {s['Hours']}" if s.get("Hours") else ""
-        st.markdown(f"**{s['Name']}**{hours}  \n{s['Contact']}  \n<small>{s.get('For', '')}</small>",
+        st.markdown(f"**{s['Name']}**{hours}  \n{s['Contact']}  \n<small>{EMERGENCY_NOTE.get(s['ID'], s.get('For', ''))}</small>",
                     unsafe_allow_html=True)
     mitr = next((s for s in emergency_contacts() if s["ID"] == "MITR"), None)
     email = next((p.strip() for p in mitr["Contact"].split(",") if "@" in p), None) if mitr else None
@@ -338,10 +371,13 @@ def topbar(pages, current):
     waiting, risk = sum(1 for s in students if s["waiting"]), sum(1 for s in students if s["risk"])
     chips = (f'<span class="chip">{waiting} waiting</span>'
              + (f'<span class="chip risk">{risk} at risk</span>' if risk else ""))
+    now = datetime.now(IST)
+    part = "morning" if now.hour < 12 else "afternoon" if now.hour < 17 else "evening"
+    hello = f"Good {part} · {now.strftime('%A')} {now.day} {now.strftime('%b')} · thank you for being here"
     with st.container(key="topbar"):
         brand, nav, tools = st.columns([2, 2.8, 2.4], vertical_alignment="center")  # tools was 1.4: labels cut off
         brand.html(f'<div class="brand">{mitr_dp("big")}<div><div class="t1"><b>MITR</b> Volunteer Desk</div>'
-                   f'<div>{chips}</div></div></div>')
+                   f'<div class="hello">{hello}</div><div>{chips}</div></div></div>')
         with nav:
             for col, p in zip(st.columns(len(pages)), pages):
                 with col, st.container(key=f"nav_{'on' if p.title == current.title else 'off'}_{p.url_path}"):
@@ -366,11 +402,35 @@ def pick(sender_id):
     st.session_state["student"] = sender_id
 
 
+# a small coloured tag with the topic of the student's latest message (from the classifier), so the list is easier
+# to scan and less grey (user, 2026-12-06). Not red: red means risk.
+TOPIC_TAG = {"placement_career_anxiety": ("Placements", "#D9822B"), "academic_competitive_stress": ("Academics", "#3F8FA8"),
+             "family_pressure": ("Family", "#8E6BAF"), "relationship_issues": ("Relationships", "#C26D86"),
+             "homesickness_loneliness": ("Lonely", "#5B9BB5"), "low_mood": ("Low mood", "#7A869A"),
+             "guide_supervisor_conflicts": ("Guide", "#6E9B76"), "pg_research_life": ("Research", "#A47551"),
+             "harassment_abuse_disclosure": ("Harassment", "#6B3FA0")}
+# one tip a day for volunteers, from the guidance the bot follows (knowledge_base/reply_types.txt,
+# crisis_reply_steps.txt: WHO mhGAP and Psychological First Aid)
+TIPS = ["Name the feeling before offering any idea: \"That sounds exhausting\" comes before \"Have you tried...\".",
+        "One question at a time. Two questions in one message usually get one answer.",
+        "If you're worried about suicide, ask directly. Asking does not put the idea in their head (WHO).",
+        "Use their own words back to them. It shows you really read what they wrote.",
+        "Don't promise what you can't keep, like \"you'll definitely get placed\".",
+        "Short is kind. A few warm lines read better on a phone than a long paragraph.",
+        "Thank them for telling you, especially when it was hard to say.",
+        "Ideas only when they ask, or once you understand what happened. Listening comes first.",
+        "If someone could get hurt right now, call campus security first, then keep talking."]
+
+
 def chat_row(s):
-    """One row of the chat list, messenger style: picture, name, time, last message, unread count."""
+    """One row of the chat list, messenger style: picture, name, topic tag, time, last message, unread count."""
     sid = s["sender_id"]
     name = s["name"] or raw_id(sid)
-    last = get_thread(sid, limit=1)
+    recent = get_thread(sid, limit=8)
+    last = recent[-1:]
+    topic = next((m["topic"] for m in reversed(recent) if m["direction"] == "incoming" and m["topic"] in TOPIC_TAG), None)
+    tag = (f'<span class="ttag" style="background:{TOPIC_TAG[topic][1]}">{TOPIC_TAG[topic][0]}</span>'
+           if topic else "")
     preview = ""
     if last:
         preview = ("You: " if last[-1]["direction"] == "outgoing" else "") + (last[-1]["content"] or "")
@@ -382,7 +442,7 @@ def chat_row(s):
     cls = "chatrow" + (" risk" if s["risk"] else "") + (" active" if sid == st.session_state.get("student") else "")
     with st.container(key=f"row_{sid}"):
         st.html(f'<div class="{cls}">{dp(name, sid, "big")}<div class="mid"><div class="top"><span class="name">'
-                f'{esc(name)}</span><span class="time">{list_time(s["last"])}</span></div><div class="bot">'
+                f'{esc(name)}</span>{tag}<span class="time">{list_time(s["last"])}</span></div><div class="bot">'
                 f'<span class="prev">{preview}</span>{badge}</div></div></div>')
         st.button(f"Open {name}", key=f"pick_{sid}", on_click=pick, args=(sid,), width="stretch")
 
@@ -395,13 +455,16 @@ def student_list(waiting, replied):
         replied = [s for s in replied if find in label(s).lower()]
     section(f"Needs a reply · {len(waiting)}")
     if not waiting:
-        st.html('<div class="empty">Nobody is waiting. New messages appear here by themselves.</div>')
+        st.html('<div class="empty">✅ No students waiting. New messages appear here by themselves.</div>')
     for s in waiting:
         chat_row(s)
     section(f"Replied · {len(replied)}")
     with st.container(height=360 if len(replied) > 6 else "content", border=False):
         for s in replied:
             chat_row(s)
+    # folded (2026-12-06): an experienced volunteer doesn't need it every day, and it took space in the inbox
+    with st.expander("Volunteer tip", icon=":material/lightbulb:"):
+        st.html(f'<div class="tip">{esc(TIPS[datetime.now(IST).toordinal() % len(TIPS)])}</div>')
 
 
 @st.fragment(run_every=8)  # new students and finished drafts appear by themselves
@@ -430,8 +493,12 @@ def inbox():
 def chat(sender_id):
     info = get_student(sender_id)
     name = info["name"] or raw_id(sender_id)
+    total, days, last_day = student_stats(sender_id)
+    seen = ("" if not last_day else " · last wrote today" if last_day == datetime.now(IST).date()
+            else f" · last wrote {last_day.day} {last_day:%b}")
     st.html(f'<div class="who">{dp(name, sender_id, "big")}<div><div class="n">{esc(name)}</div>'
-            f'<div class="c">{channel(sender_id)} · ID {esc(raw_id(sender_id))}</div></div></div>')
+            f'<div class="c">{channel(sender_id)} · ID {esc(raw_id(sender_id))}</div>'
+            f'<div class="c">{days} chatting day{"s" if days != 1 else ""} · {total} messages{seen}</div></div></div>')
     thread = get_thread(sender_id)
     st.html(chat_html(thread, name, sender_id))
     new = [m for m in thread if m["direction"] == "incoming" and m["status"] in WAITING]
@@ -439,7 +506,7 @@ def chat(sender_id):
         reply_box(m, name, several=len(new) > 1)
     if not new:
         with st.form(f"new_{sender_id}", clear_on_submit=True, border=False):
-            text = st.text_input("Write to this student", placeholder="Write a message, e.g. a check-in: 'Hey, how did the viva go?'",
+            text = st.text_input("Write to this student", placeholder="Write a message and press Enter, e.g. 'Hey, how did the viva go?'",
                                  label_visibility="collapsed")
             if st.form_submit_button("Send", icon=":material/send:", type="primary") and text.strip():
                 result = send(sender_id, text)
@@ -471,6 +538,8 @@ def reply_box(item, name, several=False):
     text = st.text_area("Reply", value=item["draft_reply"] or "", key=f"draft_{item['id']}", height=110,
                         label_visibility="collapsed", placeholder=f"Write your reply to {name}...",
                         help="The bot's draft. Change anything before sending.")
+    if item.get("knowledge"):  # what the draft was built on (RAG): card, CBT technique, campus office (8 Dec 2026)
+        st.caption(f":material/menu_book: Knowledge used: {item['knowledge']}")
     beta = st.session_state.get("show_beta", False)  # Settings switch, off by default
     a, b, c, _ = st.columns([1.1, 1.4, 1.6, 0.9])
     if a.button("Send", key=f"send_{item['id']}", type="primary", icon=":material/send:", width="stretch",
@@ -596,6 +665,10 @@ def correct_mood(sender_id, day, reason):
 def info_panel(sender_id):
     info = get_student(sender_id)
     moods = get_moods(sender_id, days=7)
+    # notes first (2026-12-06): what volunteers check first
+    section("Notes (only volunteers see these)")
+    st.text_area("Notes", value=info["notes"], key=f"notes_{sender_id}", height=90, label_visibility="collapsed",
+                 placeholder="e.g. 2nd year PhD, guide issues, prefers Hinglish", on_change=save_notes, args=(sender_id,))
     section("Mood this week")
     if moods:
         latest = moods[-1]
@@ -624,11 +697,8 @@ def info_panel(sender_id):
                     st.rerun()
             except Exception as e:
                 st.toast(f"Couldn't estimate the mood: {e}")
-    section("Notes (only volunteers see these)")
-    st.text_area("Notes", value=info["notes"], key=f"notes_{sender_id}", height=90, label_visibility="collapsed",
-                 placeholder="e.g. 2nd year PhD, guide issues, prefers Hinglish", on_change=save_notes, args=(sender_id,))
     section("Earlier days")
-    st.html(f'<div class="summary">{esc(get_running_summary(sender_id)[0] or "No earlier days yet.")}</div>')
+    st.html(f'<div class="summary">{esc(get_running_summary(sender_id)[0] or "No earlier days yet. After their first day, a short summary of past chats appears here.")}</div>')
 
 
 # ---------------- Practice ----------------
@@ -752,8 +822,42 @@ def feedback_for(item):
     save_feedback(item["id"], json.dumps(fb, ensure_ascii=False))
 
 
+def kept(draft, sent):
+    """Share of the draft's words the volunteer kept, in order (0-1)."""
+    a, b = draft.lower().split(), sent.lower().split()
+    return SequenceMatcher(None, a, b).ratio() if a and b else 0.0
+
+
+def draft_use():
+    """The live measure of the bot (2026-12-06): what volunteers did with its drafts - sent as is, small edits,
+    rewritten, or not used. Agent-assist tools measure their suggested replies the same way (Google Agent Assist
+    "edit rate", Zendesk "acceptance rate", Front "sent with minor edits"); Koko's volunteers could send, edit or
+    discard GPT-3 drafts. "Small edits" = 60% or more of the draft kept (agent-assist practice counts edits under
+    about 40% as accepted). No gold reply needed, and nothing leaves the laptop."""
+    rows = load_draft_use()
+    if not rows:
+        return
+    sent = [r for r in rows if r["status"] == "sent" and r["sent"]]
+    share = [kept(r["draft"], r["sent"]) for r in sent]
+    as_is = sum(r["draft"].split() == r["sent"].split() for r in sent)
+    small = sum(s >= 0.6 for s in share) - as_is
+    with st.container(key="panel_drafts"):
+        st.html(f'<div class="sec">How the bot\'s drafts were used</div><div class="summary">The last {len(rows)} '
+                'messages with a draft. The live measure of the bot: if volunteers send drafts as they are or with '
+                'small changes, the drafts are good.</div>')
+        a, b, c, d = st.columns(4)
+        a.metric("Sent as is", as_is)
+        b.metric("Small edits", small, help="Most of the draft kept (60% or more of its words, in order).")
+        c.metric("Rewritten", len(sent) - as_is - small, help="Less than 60% of the draft kept.")
+        d.metric("Not sent", len(rows) - len(sent), help="Closed with Done, without a reply.")
+        if share:
+            st.caption(f"On average volunteers kept {sum(share) / len(share):.0%} of the draft in the replies they sent. "
+                       "Some messages are closed with Done because the student's next message got the reply.")
+
+
 def my_feedback():
     # one "Get feedback" button per reply (user, 2026-12-04); was one button that scored all unscored replies
+    draft_use()
     with st.container(key="panel_page"):
         st.html('<div class="sec">My feedback</div><div class="summary">Your sent replies, checked against MITR\'s '
                 'reply guidelines. A second opinion from the AI, not a grade. Press "Get feedback" on a reply to '
@@ -839,3 +943,5 @@ current = st.navigation(PAGES, position="hidden")
 topbar(PAGES, current)
 st.write("")
 current.run()
+st.html('<div class="foot"><b>MITR</b> Volunteer Desk · the bot only drafts, you decide what the student gets · '
+        'thank you for listening</div>')

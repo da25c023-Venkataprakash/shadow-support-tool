@@ -1,0 +1,236 @@
+=== CASE G61 (english) ===
+EARLIER CHAT:
+Student: hey. idk if this is the right place but i'm kind of freaking out about quizzes
+Supporter: Hi, you're in the right place. Tell me what's going on with the quizzes?
+Student: 2nd year mech. got 9/40 in fluid mechanics quiz 1 and thermo quiz 1 was not much better. endsems are in 3 weeks and i'm basically behind in 4 courses
+Supporter: That sounds like a lot piling up at once, with endsems so close. How are you holding up with it all?
+
+STUDENT MESSAGE:
+honestly not great. i sit in the library till 1am but i just reread the same slides and nothing goes in. my CG was 8.1 in first year and everyone in my wing assumes i'm the 'smart one'. if i get a D in fluids i don't even know what i'll tell people
+
+REPLY A:
+It's really heavy to feel like you have to maintain that "smart one" image while you're struggling to get the material to stick. What is it about the idea of getting a D that feels the most overwhelming right now?
+
+REPLY B:
+It's really heavy feeling like you have to maintain a certain image for your wing while you're struggling with the actual coursework. That pressure to be the "smart one" makes it so much harder to just focus on the material. What is the part about the fluids grade that worries you the most?
+
+=== CASE G66 (english) ===
+EARLIER CHAT:
+Student: my parents call every night at 9 and the first question is always marks
+Supporter: That sounds tiring, having that call every single night. What happens on those calls?
+Student: dad asks about cgpa, then whether i've started GATE prep. i'm 3rd year civil. i told them once i'm interested in urban design, maybe a masters abroad, and he just laughed and said 'design is for people who couldn't get IIT'
+Supporter: Ouch. That must have stung, especially since it's something you actually care about.
+
+STUDENT MESSAGE:
+yeah. and now my mom forwards me PSU job notifications every morning. i've stopped picking up the 9pm call for the last 4 days. i feel guilty but i also feel lighter?? is that bad
+
+REPLY A:
+Feeling lighter makes a lot of sense when you're constantly being pressured toward a path you don't actually want. It's a tough spot to be in when you want to be a good son but also need to protect your own headspace. What has it been like for you during those four days of not taking the calls?
+
+REPLY B:
+It is completely normal to feel a mix of guilt and relief when you start setting those boundaries for your own peace of mind. It's a lot of pressure to balance your own interests with what they expect from you. What is it about those PSU notifications that feels most frustrating for you?
+
+=== CASE G67 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+not sure what to even write here. it's been like 5-6 weeks where i just don't feel like doing anything. i skip mess breakfast, sleep till 11, attend maybe half my classes. stuff i used to like - badminton in the evening, watching f1 with my wingmates - feels pointless now. nothing bad happened. i just feel flat all the time
+
+REPLY A:
+Hey, I'm from MITR. It sounds really heavy to feel this flat and disconnected from the things that usually make your day better, even when there isn't a specific reason for it. What does that feeling of "pointless" usually feel like for you when you're trying to get through the day?
+
+REPLY B:
+Hey, I'm here from MITR. It's really tough when that flat feeling takes over and even the things that usually give you a spark just don't seem to matter anymore. What's that feeling of pointlessness been like for you lately?
+
+=== CASE G69 (hindi) ===
+EARLIER CHAT:
+Student: हाय, परसों मेरा बॉयफ्रेंड से ब्रेकअप हो गया
+Supporter: ओह, सुनकर दुख हुआ। परसों ही हुआ है तो अभी सब बहुत ताज़ा होगा। क्या हुआ था?
+Student: हम तीन साल से साथ थे, स्कूल से। वो दिल्ली में है, मैं यहाँ एमटेक कर रही हूँ। उसने फ़ोन पर बोला कि long distance अब नहीं हो पाएगा।
+Supporter: तीन साल का रिश्ता, और फ़ोन पर ऐसे खत्म होना... बहुत भारी लग रहा होगा। आप इसे कैसे संभाल रही हैं?
+
+STUDENT MESSAGE:
+संभाल नहीं रही। हर दस मिनट में उसकी इंस्टा स्टोरी देखती हूँ। कल रात उसने किसी लड़की के साथ फोटो डाली। लैब में बैठी हूँ पर कुछ नहीं हो रहा। सबको लगता है मैं ठीक हूँ।
+
+REPLY A:
+तीन साल का रिश्ता और फिर अचानक उसकी फोटो देखना वाकई बहुत तकलीफदेह है। लैब में अकेले बैठ कर इन यादों से जूझना कितना मुश्किल होता होगा। जब आप उसकी प्रोफाइल देखती हैं, तो मन में सबसे पहले क्या ख्याल आता है?
+
+REPLY B:
+उसकी स्टोरी देखकर और उसके साथ बिताए तीन सालों को याद करके ऐसा महसूस होना बहुत स्वाभाविक है। लैब में सब के सामने खुद को ठीक दिखाने की कोशिश करना भी काफी थका देने वाला हो सकता है। इस वक्त आपके मन में सबसे ज्यादा क्या चल रहा है?
+
+=== CASE G70 (hinglish) ===
+EARLIER CHAT:
+Student: placements 2 hafte mein start hai aur mera ek bhi shortlist nahi aaya abhi tak
+Supporter: Itne paas aake ye situation kaafi stressful hogi. Kaun se roles ke liye apply kar rahe ho?
+Student: mostly SDE aur quant. dual degree EE hu, CG 7.2. wing mein sabke 4-5 shortlists aa gaye, ek ko toh day 1 company ka bhi
+Supporter: Jab aas paas sabko calls aa rahi ho toh aur bhi bhaari lagta hai. Abhi kaisa feel ho raha hai?
+
+STUDENT MESSAGE:
+bahut bura yaar. resume 6 baar change kar chuka. ab toh lag raha hai 7.2 waalo ko koi leta hi nahi. ghar pe bola tha is baar pakka ho jayega, papa ne loan bhi isi bharose pe liya tha. kya karu samajh nahi aa raha
+
+REPLY A:
+Papa ki expectations aur loan wala pressure jab upar se aata hai, toh ye stress aur zyada heavy ho jata hai. Resume pe baar baar kaam karne ke baad bhi shortlist na milna kaafi draining hai. 
+
+Abhi ke liye, kya koi aisa chota step hai jo tum resume ke bahar kisi aur cheez pe focus karne ke liye kar sakte ho, jaise kisi friend se baat karna ya thodi der bahar nikalna? Placement prep ke beech mein aisa break lene se thoda mann halka ho sakta hai.
+
+REPLY B:
+Papa ke loan aur expectations ka pressure jab upar se aata hai, toh ye situation aur bhi zyada daunting lagne lagti hai. It's really hard to deal with this uncertainty jab sab kuch itna fast move ho raha hai. Ek chhota sa step ye ho sakta hai ki aaj sirf ek resume ko final karke baki sab ko side rakh do, taaki baar baar change karne ka stress thoda kam ho. Abhi sabse zyada tension kis cheez ki ho rahi hai?
+
+=== CASE G72 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+first sem MTech here, from a small town in Assam. it's been 3 months. everyone in my hostel speaks tamil or hindi and i just nod along. haven't had proper rice and fish since august, the mess food is all the same. i call home and pretend everything is fine and then i just lie on my bed after. is it normal to still feel like this after 3 months
+
+REPLY A:
+Hey, I'm from MITR, the student peer-support group here. It is really tough trying to navigate a new place where you feel like an outsider and are missing the comfort of home food every single day. What's been the hardest part of those days spent alone in your room after calling home?
+
+REPLY B:
+Hey, I'm here from MITR. It's completely normal to feel this way when you're navigating such a huge shift in culture, language, and even the food you grew up with. Dealing with that constant pressure to act like everything is okay for your family while feeling lonely in your room is really heavy. What is it about the food or the language barrier that feels the most isolating for you right now?
+
+=== CASE G73 (english) ===
+EARLIER CHAT:
+Student: how do you deal with a guide who doesn't reply
+Supporter: That sounds frustrating. How long has it been like this?
+Student: i'm a 2nd year PhD in chemistry. he hasn't replied to my emails in 7 weeks. when i go to his cabin he says 'later, later'. my comprehensive exam is in Feb and i don't even have a finalized problem statement
+Supporter: Seven weeks with no real response, and the comprehensive coming up... that's a tough position. Have you been able to talk to anyone else in the lab about it?
+
+STUDENT MESSAGE:
+the seniors say he's always like this and to just wait. but last week in group meeting he said in front of everyone that i'm 'not PhD material' and should think about leaving with an MS. i haven't been to the lab since. i don't know if i should just quit or what
+
+REPLY A:
+Hearing that from your guide in front of everyone is incredibly heavy and would make anyone want to step away from the lab. What has been going through your mind since that meeting happened?
+
+REPLY B:
+It is incredibly painful to hear that from your guide, especially when you're already struggling to get his support. It makes it so hard to stay motivated when the person who is supposed to guide you is saying such discouraging things. What has been going through your mind since that meeting happened?
+
+=== CASE G74 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+जेईई में अच्छी रैंक थी, घर में सब बहुत खुश थे। यहाँ आकर पहले ही सेमेस्टर में मैथ्स में फेल हो गया। बाकी सब कैसे इतनी आसानी से कर लेते हैं? लगता है मैं यहाँ की सीट deserve ही नहीं करता। रिज़ल्ट के बाद कभी री-एग्जाम होगा और डर लग रहा है कि फिर फेल हो गया तो।
+
+REPLY A:
+नमस्ते, मैं MITR से हूँ। जेईई में इतनी मेहनत के बाद यहाँ आकर इस तरह का रिजल्ट मिलना वाकई बहुत भारी महसूस हो सकता है। जब बाकी सब आसानी से कर लेते हैं, तो खुद पर शक होना और आगे के डर से घबराना स्वाभाविक है। री-एग्जाम को लेकर मन में किस तरह के ख्याल आ रहे हैं?
+
+REPLY B:
+नमस्ते, मैं MITR से हूँ। जेईई के बाद इतने बड़े बदलाव के साथ मैथ्स में फेल होना वाकई बहुत भारी महसूस हो सकता है और ऐसे में खुद पर शक होना स्वाभाविक है। आप इस वक्त सबसे ज्यादा किस बात को लेकर डर महसूस कर रहे हैं?
+
+=== CASE G77 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+my best friend since first year has suddenly stopped talking to me. we were in the same wing in Tapti, did everything together. now he sits at a different table in mess, doesn't reply on whatsapp, and i found out from someone else that he's going on a trip with his new club people. i literally don't know what i did. 4th year now and i don't really have anyone else
+
+REPLY A:
+Hey, I'm here from MITR. It's honestly so heavy to feel pushed aside by someone who was your main person, especially when you're already feeling lonely in your final year. What's been going through your head since you found out about the trip?
+
+REPLY B:
+Hey, I'm from MITR, the peer support group here. It's really confusing and painful when a friendship that's been your main constant suddenly feels like it's fading without any explanation. What has been going through your mind since you noticed these changes in how he's acting?
+
+=== CASE G79 (hindi) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+पापा चाहते हैं कि बीटेक के बाद सीधे यूपीएससी की तैयारी करूँ। मैंने बोला मुझे रिसर्च करनी है, PhD करनी है। तो बोले 'इतना पैसा लगाया, अब और पाँच साल पढ़ेगा?' माँ भी उनकी तरफ़ हैं। दीवाली पर घर गया था, तब से ठीक से बात नहीं हुई। मैं गलत हूँ क्या?
+
+REPLY A:
+नमस्ते, मैं MITR से हूँ। अपने सपनों और घरवालों की उम्मीदों के बीच फंसा हुआ महसूस करना काफी भारी हो सकता है, खासकर जब आपको लगे कि आपकी बात सुनी नहीं जा रही। इस पूरे मामले में आपको सबसे ज्यादा किस बात की चिंता सता रही है?
+
+REPLY B:
+नमस्ते, मैं MITR से हूँ। अपनी पसंद और परिवार की उम्मीदों के बीच फँसा हुआ महसूस करना बहुत भारी हो सकता है, खासकर जब आप अपनी मेहनत के लिए उनकी चिंता देख रहे हों। इस पूरी बात में आपको सबसे ज्यादा किस बात की चिंता सता रही है?
+
+=== CASE G81 (hindi) ===
+EARLIER CHAT:
+Student: पता नहीं क्यों लिख रही हूँ
+Supporter: कोई बात नहीं, आप लिख रही हैं यही काफ़ी है। आज का दिन कैसा रहा?
+Student: हर दिन जैसा। उठी, क्लास गई, वापस आके सो गई। पिछले एक महीने से यही चल रहा है।
+Supporter: एक महीने से हर दिन एक जैसा और बस सोना... लगता है अंदर से काफ़ी थकान है। इन दिनों कुछ बदला है क्या?
+
+STUDENT MESSAGE:
+कुछ नहीं बदला, यही तो समझ नहीं आता। दोस्त बुलाते हैं तो बहाना बना देती हूँ। खाना भी आधा छोड़ देती हूँ। रोना भी नहीं आता, बस खाली खाली लगता है। घर पर बोलूँगी तो कहेंगे हॉस्टल का खाना ठीक नहीं होगा।
+
+REPLY A:
+जब मन खाली-खाली सा लगे और खुद से भी कुछ कहने का मन न करे, तो दोस्तों से मिलना या खाना खाना सच में बहुत भारी काम लग सकता है। ये खालीपन आपको कैसा महसूस कराता है?
+
+REPLY B:
+जब मन एकदम खाली सा लगता है और कुछ करने की हिम्मत नहीं होती, तो लोगों से मिलना या खाना खाना भी बोझ जैसा महसूस होने लगता है। इस खालीपन की वजह से आप कैसा महसूस कर रही हैं?
+
+=== CASE G83 (hinglish) ===
+EARLIER CHAT:
+Student: bro mera branch change nahi hua
+Supporter: Arre, ye sunke bura laga. Kitni ummeed thi tumhe iski?
+Student: bahut. poora first year sirf iske liye padha. civil se CSE chahiye tha, CG 9.3 tha. cutoff 9.35 gaya. 0.05 se
+Supporter: 0.05 se reh jaana... ye toh aur bhi chubhta hoga, saal bhar ki mehnat ke baad.
+
+STUDENT MESSAGE:
+ab civil ke courses mein mann hi nahi lag raha. sab bolte hai CS mein minor le lo ya dual degree kar lo. but mujhe lagta hai sab waste gaya. aur next sem ka registration bhi karna hai, kuch samajh nahi aa raha kya lu
+
+REPLY A:
+Saal bhar ki mehnat ke baad sirf 0.05 ki wajah se reh jaana sach mein bahut hurtful hai, toh abhi focus na hona natural hai. Registration ka pressure bhi upar se aa raha hai toh sab kuch overwhelming lag raha hoga. Abhi ke liye, kya koi ek aisa subject hai jo tumhe thoda bhi interesting lag raha hai ya jo easy lage?
+
+REPLY B:
+Saal bhar ki itni mehnat ke baad ye 0.05 ka gap sach mein bahut zyada chubh raha hoga, aur ye feel hona ki sab waste gaya ekdum natural hai. Registration ke pressure mein confuse hona bhi banta hai, par shayad abhi sab kuch ek saath sochne ki jagah sirf ek course ya ek subject pe focus karke dekho jo thoda easy lage. Tumhe kaunsa subject sabse kam stressful lag raha hai abhi?
+
+=== CASE G84 (hindi) ===
+EARLIER CHAT:
+Student: नमस्ते
+Supporter: नमस्ते! कैसे हैं आप? कुछ बात करनी हो तो मैं यहाँ हूँ।
+Student: ठीक हूँ। बस यहाँ मन नहीं लग रहा। फर्स्ट ईयर हूँ, बिहार से हूँ।
+Supporter: घर से इतनी दूर आना आसान नहीं होता। मन सबसे ज़्यादा कब नहीं लगता?
+
+STUDENT MESSAGE:
+रात को सबसे ज़्यादा। रूम में अकेला रहता हूँ, बगल वाले अपनी भाषा में बात करते हैं। माँ के हाथ का खाना याद आता है। सोचता हूँ ड्रॉप करके वापस घर चला जाऊँ, वहीं किसी प्राइवेट कॉलेज में पढ़ लूँगा।
+
+REPLY A:
+घर से दूर रहकर माँ के हाथ के खाने और अपनी भाषा की कमी महसूस होना वाकई बहुत मुश्किल होता है। जब रात को ऐसा अकेलापन महसूस होता है, तो क्या चीज़ आपको सबसे ज़्यादा परेशान करती है?
+
+REPLY B:
+अकेलेपन में घर की याद आना और वहां वापस जाने की इच्छा होना बहुत स्वाभाविक है, खासकर जब आसपास का माहौल अलग हो। घर वापस जाने और यहाँ रुकने के बीच जो उलझन है, वो आपको सबसे ज़्यादा परेशान कर रही है क्या?
+
+=== CASE G85 (english) ===
+EARLIER CHAT:
+Student: my wingmate keeps borrowing money and not returning it
+Supporter: That's an awkward spot to be in. How much has it added up to?
+Student: around 6k over 2 months. i'm on a scholarship so it's actually a lot for me
+Supporter: That's a significant amount, especially on a scholarship. Have you been able to bring it up with him?
+
+STUDENT MESSAGE:
+hello??
+
+REPLY A:
+Sorry for the delay. What's been going on on your end?
+
+REPLY B:
+Sorry for the delay, a MITR volunteer reads every message here and replies. What's on your mind right now?
+
+=== CASE G87 (hinglish) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+meri gf ne bola ki main bahut possessive hu. sach mein? main bas puchta hu kaha hai kiske saath hai, aur reply late kare toh thoda gussa ho jata hu. kal usne bola break chahiye 'thode time ke liye'. ab main raat bhar uska last seen check kar raha hu. samajh nahi aa raha galti kiski hai
+
+REPLY A:
+Hey, MITR se baat ho rahi hai. Break ki baat sunke aur raat bhar uska last seen check karte hue kaafi tension aur confusion feel ho raha hoga. Tumhe kya lagta hai ki ye sab kis wajah se badh raha hai?
+
+REPLY B:
+Hey, main MITR se hoon. Yeh situation sach mein bahut stressful aur confusing hai, khaas kar jab koi break ki baat kare toh dimaag mein bahut saare sawal aate hain. Uske saath kya hua tha jiski wajah se usne break maanga?
+
+=== CASE G88 (english) ===
+EARLIER CHAT:
+(none)
+
+STUDENT MESSAGE:
+i got placed on day 2. decent core company, 14 LPA. everyone says congratulations and i should be happy but i feel like i've sold out. i wanted to do research, a prof abroad was even willing to take me for a PhD. i took the job because of the education loan. now i keep thinking i've locked myself into a life i don't want. is it stupid to feel this way after getting placed
+
+REPLY A:
+Hey, I'm from MITR, the peer-support group here. It makes total sense that you're feeling conflicted when the practical need to clear your loan is clashing with your actual goal of doing research. It's not stupid at all to feel like you're losing your original path even though it's a big achievement. What specifically about the research path feels like the most important thing for you right now?
+
+REPLY B:
+Hey, I'm from MITR. It makes sense that you'd feel conflicted; it's really tough when a practical necessity like a loan clashes with your actual goal of doing research. What was it about that specific PhD opportunity that felt like the right path for you?

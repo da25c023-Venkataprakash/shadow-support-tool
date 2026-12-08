@@ -9,10 +9,16 @@
 
 ID: MITR
 Name: MITR peer support
-For: Talking to a trained peer when something is weighing on you - any emotional difficulty. Volunteers are students and faculty with basic counselling and empathy training, in departments and hostels.
+For: Talking to a trained peer when something is weighing on you - any emotional difficulty, or when you want to be connected with someone and talk to a person, in person or on the phone. Volunteers are students and faculty with basic counselling and empathy training, in departments and hostels.
 Who: All students, UG and PG
 How to reach: Email, or a MITR volunteer in your hostel or department
 Contact: mitr@iitm.ac.in, +91 44 2257 4248
+Student phrasings:
+- please connect me with someone
+- can I talk to a real person
+- can someone call me
+- can I meet someone and talk about this
+- kisi se baat karni hai, please connect karo
 Source: https://dost.iitm.ac.in/wellness-overview
 Checked: 2026-10-10
 ---

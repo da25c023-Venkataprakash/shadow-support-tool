@@ -19,6 +19,8 @@ def is_telegram(sender_id):
 
 
 def send(sender_id, text):
+    if sender_id.startswith("test_"):  # test_chat.py students: the reply is only saved, test_chat.py shows it
+        return {}
     try:
         if is_telegram(sender_id):
             r = requests.post(f"https://api.telegram.org/bot{os.environ.get('TELEGRAM_BOT_TOKEN')}/sendMessage",

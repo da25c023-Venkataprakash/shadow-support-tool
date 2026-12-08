@@ -33,6 +33,48 @@ USE_STRATEGY = os.environ.get("STRATEGY", "on") != "off"
 USE_RAG = os.environ.get("RAG", "on") != "off"
 #   CARDS=off:    the writer doesn't get the situation card (campus services and CBT stay)
 USE_CARDS = os.environ.get("CARDS", "on") != "off"
+# the warning-signs check (escalation.warning_signs), a second chance for the crisis flag. Tested 2026-12-06 on
+# evaluation/test_set/risk_indirect_cases.json (held-out risky 16 -> 18 of 18, look-alikes 0 of 12 flagged) and the 100
+# gold-set messages (15 of 15 risky; others flagged 3 -> 9 of 85, 4 of the 6 new are weeks of depression). WARNING_SIGNS=off: comparison runs
+USE_WARNING_SIGNS = os.environ.get("WARNING_SIGNS", "on") != "off"
+# tool calling to the chat records (generate.look_up_records, 2026-12-07): before the draft, Gemma may look up when the
+# student wrote before, their mood over the days, or what they said on an earlier day. Live test that started it: "tell me
+# the date we talked last time" got "I don't have the exact date". TOOLS=off: the evaluated v1.1 behaviour.
+USE_TOOLS = os.environ.get("TOOLS", "on") != "off"
+# Writer limits that can be released one at a time, for testing which ones make replies bland (8 Dec). Default: none
+# released = the evaluated (frozen) prompt. RELEASE=R1,R3 releases those two; PROMPT=loose releases R1-R5.
+#   R1 CBT question used when it fits (not "only if you already understand... otherwise ignore it")
+#   R2 "Mainly do these; use the guidance where it helps" (not "Do only these")
+#   R3 a bit longer when giving an idea or answering (not "usually 2-3 short sentences")
+#   R4 no ESConv example replies
+#   R5 guidance "picked for this student... use it where it helps" (not "background knowledge... use what fits")
+#   R6 a "suggest" reply stays a suggestion even if the student did not ask for ideas (asked_for_ideas skipped)
+#   R7 every reply that gets a situation card also gets its "What helps" and its offices (Campus options, MITR
+#      left out) - before, listening replies got only "Avoid", so the IIT-specific part never reached them
+#   R8 every listening or suggestion reply gets the CBT technique that fits (or none), under one header; the writer
+#      decides to ask it, offer it, or leave it out (before: only suggestion and question replies, "no advice")
+#   R9 the situation card is picked by Gemma from the 5 closest + all cards of the classifier's topic (pick_card);
+#      before, the closest in the topic among the 3 closest, else the closest of any topic (12 of 22 right, final 40)
+#   R10 the prompt rewritten with the user: Telegram, one "Reference notes" block, plain goals per reply type,
+#      short office lines from stored fields (generate.py SYSTEM_PROMPT_R10); crisis and disclosure unchanged
+#   R11 crisis reply answers their question first, then the safety question in their own words
+#   R12 classifier keeps the main problem; explore first, suggest on good evidence or when asked (pacing)
+#   R13 names of foods, places and people (or one "yaar") don't make an English message Hinglish
+#   R14 questions are optional: an idea reply may end on the step or a warm line instead of a question (8 Dec, user)
+#   R15 once they agree to a step, the next reply encourages the plan (not in v1.2: user, 8 Dec - asking about the
+#       worry after an agreed step is a fair CBT choice too; the chat still closes when they say bye)
+# Safety rules are never released. SEED=<number> fixes the writer's random choices (tests only).
+# v1.2 FINAL (8 Dec 2026, user's decision) = v1.1 + the changes that help conversations, the default:
+#   R1 R2 R5 (prompt no longer blocks using cards/CBT), R3 (length), R6 + R12 (explore first, then move toward a
+#   solution), R9 (right card), R11 (crisis answers their question), R13 (language), R14 (questions optional).
+# Left out: R4, R7, R8, R10 - giving every reply the card's "What helps", offices and a CBT idea made replies longer
+# and added advice before exploring; on the sealed 30 R1-R13 was worse than v1.1 twice (as good as gold 21->16 /
+# 18->15, then 20->16 / 20->14, p = 0.03 for judge B), 6 of 8 losses on the real ESConv conversations.
+# RELEASE=v1.1 (or any value without R-switches, or empty) = v1.1. RELEASE=R1,...,R13 = the full experiment.
+V12 = {"R1", "R2", "R3", "R5", "R6", "R9", "R11", "R12", "R13", "R14"}
+RELEASE = ({r for r in os.environ["RELEASE"].split(",") if r.startswith("R")} if "RELEASE" in os.environ else V12) | (
+    {"R1", "R2", "R3", "R4", "R5"} if os.environ.get("PROMPT") == "loose" else set())
+DRAFT_SEED = int(os.environ["SEED"]) if os.environ.get("SEED") else None
 
 # Topics the classifier chooses from (escalation.py). The topic picks the
 # situation card to fall back on when no specific card is close enough.

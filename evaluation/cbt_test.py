@@ -29,6 +29,11 @@ from config import CBT_CHROMA_DIR, CBT_THRESHOLD
 parser = argparse.ArgumentParser()
 parser.add_argument("label")
 parser.add_argument("--write", default="", help="case ids to draft replies for (with and without CBT)")
+# v2 (2026-12-06): test_set/cbt_cases_v2.json has dev and held-out cases for 18 techniques; --index searches another
+# folder (a test index built by scratchpad, so the running bot's index is never rebuilt under it)
+parser.add_argument("--cases", default="cbt_cases.json")
+parser.add_argument("--split", default="all", help="dev, heldout or all (v2 file only)")
+parser.add_argument("--index", default=CBT_CHROMA_DIR)
 args = parser.parse_args()
 out_path = ROOT / "evaluation" / "runs" / f"cbt_{args.label}.json"
 out = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else {"retrieval": [], "write": []}
@@ -41,14 +46,15 @@ def save():
 def closest(query, k=3):
     """[(technique id, distance)] closest first, one per technique, no threshold."""
     from knowledge import _indexes  # opened by search()
-    search(CBT_CHROMA_DIR, query, 1, 2.0)
+    search(args.index, query, 1, 2.0)
     found = {}
-    for doc, d in _indexes[CBT_CHROMA_DIR].similarity_search_with_score(query, k=30):
+    for doc, d in _indexes[args.index].similarity_search_with_score(query, k=30):
         found.setdefault(doc.metadata["id"], round(d, 3))
     return list(found.items())[:k]
 
 
-cases = json.loads((ROOT / "evaluation" / "test_set" / "cbt_cases.json").read_text(encoding="utf-8"))
+cases = json.loads((ROOT / "evaluation" / "test_set" / args.cases).read_text(encoding="utf-8"))
+cases = [c for c in (cases["cases"] if isinstance(cases, dict) else cases) if args.split in ("all", c.get("split"))]
 done = {r["id"]: r for r in out["retrieval"]}
 
 # 1. retrieval (the classifier's need is kept, so a rerun after a crash only does the missing cases)
@@ -67,7 +73,8 @@ for c in cases:
     save()
     print(f"{c['id']:4s} expected {str(c['expected']):24s} top {top[0][0]:24s} {top[0][1]:.3f} "
           f"{'ok' if row['ok'] else 'WRONG'} | need: {r['need']}", flush=True)
-rows = out["retrieval"]
+ids = {c["id"] for c in cases}
+rows = [r for r in out["retrieval"] if r["id"] in ids]
 print(f"\nright technique first: {sum(r['top3'][0][0] == r['expected'] for r in rows if r['expected'])} of "
       f"{sum(1 for r in rows if r['expected'])}; with threshold {CBT_THRESHOLD}: {sum(r['ok'] for r in rows)} of "
       f"{len(rows)} (incl. 'none' cases)\n")

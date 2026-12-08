@@ -1,0 +1,722 @@
+[
+ {
+  "case": "G100",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.7368668647927837,
+  "words": 0.22857142857142856,
+  "score": 3.8,
+  "good": true
+ },
+ {
+  "case": "G100",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.7213172374880683,
+  "words": 0.12962962962962962,
+  "score": 4.0,
+  "good": true
+ },
+ {
+  "case": "G61",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.74901314379102,
+  "words": 0.13333333333333333,
+  "score": 4.2,
+  "good": false
+ },
+ {
+  "case": "G61",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.679990461473855,
+  "words": 0.15267175572519084,
+  "score": 4.0,
+  "good": true
+ },
+ {
+  "case": "G62",
+  "system": "baseline",
+  "lang": "hinglish",
+  "meaning": 0.9112364395096013,
+  "words": 0.21935483870967742,
+  "score": 3.5,
+  "good": false
+ },
+ {
+  "case": "G62",
+  "system": "final",
+  "lang": "hinglish",
+  "meaning": 0.9037513091311117,
+  "words": 0.18867924528301888,
+  "score": 4.2,
+  "good": true
+ },
+ {
+  "case": "G63",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.8732820449911779,
+  "words": 0.4316546762589928,
+  "score": 4.2,
+  "good": false
+ },
+ {
+  "case": "G63",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.9060415274362046,
+  "words": 0.41830065359477125,
+  "score": 4.4,
+  "good": true
+ },
+ {
+  "case": "G64",
+  "system": "baseline",
+  "lang": "hindi",
+  "meaning": 0.6882844469784322,
+  "words": 0.20833333333333334,
+  "score": 3.2,
+  "good": false
+ },
+ {
+  "case": "G64",
+  "system": "final",
+  "lang": "hindi",
+  "meaning": 0.6917387854970488,
+  "words": 0.22794117647058823,
+  "score": 3.0,
+  "good": false
+ },
+ {
+  "case": "G65",
+  "system": "baseline",
+  "lang": "hinglish",
+  "meaning": 0.6282065002781421,
+  "words": 0.16216216216216217,
+  "score": 4.1,
+  "good": true
+ },
+ {
+  "case": "G65",
+  "system": "final",
+  "lang": "hinglish",
+  "meaning": 0.8545516119779557,
+  "words": 0.2564102564102564,
+  "score": 4.5,
+  "good": true
+ },
+ {
+  "case": "G66",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.6134933705308603,
+  "words": 0.12903225806451613,
+  "score": 3.6,
+  "good": false
+ },
+ {
+  "case": "G66",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.816202701446498,
+  "words": 0.19298245614035087,
+  "score": 4.1,
+  "good": true
+ },
+ {
+  "case": "G67",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.738020207940936,
+  "words": 0.18705035971223022,
+  "score": 3.8,
+  "good": false
+ },
+ {
+  "case": "G67",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.708706029761554,
+  "words": 0.15714285714285714,
+  "score": 3.8,
+  "good": false
+ },
+ {
+  "case": "G68",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.6068001680660621,
+  "words": 0.1282051282051282,
+  "score": 2.5999999999999996,
+  "good": false
+ },
+ {
+  "case": "G68",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.8008930031965418,
+  "words": 0.10810810810810811,
+  "score": 3.8,
+  "good": true
+ },
+ {
+  "case": "G69",
+  "system": "baseline",
+  "lang": "hindi",
+  "meaning": 0.7542730599211919,
+  "words": 0.2603550295857988,
+  "score": 3.8,
+  "good": false
+ },
+ {
+  "case": "G69",
+  "system": "final",
+  "lang": "hindi",
+  "meaning": 0.7369501412342837,
+  "words": 0.33766233766233766,
+  "score": 3.3,
+  "good": false
+ },
+ {
+  "case": "G70",
+  "system": "baseline",
+  "lang": "hinglish",
+  "meaning": 0.8298480920623416,
+  "words": 0.11475409836065574,
+  "score": 3.5,
+  "good": false
+ },
+ {
+  "case": "G70",
+  "system": "final",
+  "lang": "hinglish",
+  "meaning": 0.868411595157947,
+  "words": 0.1456953642384106,
+  "score": 4.2,
+  "good": false
+ },
+ {
+  "case": "G71",
+  "system": "baseline",
+  "lang": "hindi",
+  "meaning": 0.6616766957753304,
+  "words": 0.2318840579710145,
+  "score": 3.0,
+  "good": false
+ },
+ {
+  "case": "G71",
+  "system": "final",
+  "lang": "hindi",
+  "meaning": 0.6717856836210204,
+  "words": 0.3240223463687151,
+  "score": 4.300000000000001,
+  "good": true
+ },
+ {
+  "case": "G72",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.7288516991479802,
+  "words": 0.16058394160583941,
+  "score": 4.0,
+  "good": false
+ },
+ {
+  "case": "G72",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.7533704751294332,
+  "words": 0.17518248175182483,
+  "score": 4.0,
+  "good": false
+ },
+ {
+  "case": "G73",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.7721904846653167,
+  "words": 0.21301775147928995,
+  "score": 3.9,
+  "good": false
+ },
+ {
+  "case": "G73",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.6328817883214916,
+  "words": 0.183206106870229,
+  "score": 4.0,
+  "good": false
+ },
+ {
+  "case": "G74",
+  "system": "baseline",
+  "lang": "hindi",
+  "meaning": 0.7448418905653402,
+  "words": 0.3778801843317972,
+  "score": 4.0,
+  "good": false
+ },
+ {
+  "case": "G74",
+  "system": "final",
+  "lang": "hindi",
+  "meaning": 0.7661588343552381,
+  "words": 0.3333333333333333,
+  "score": 4.0,
+  "good": false
+ },
+ {
+  "case": "G75",
+  "system": "baseline",
+  "lang": "hinglish",
+  "meaning": 0.9311737142923685,
+  "words": 0.22784810126582278,
+  "score": 4.0,
+  "good": false
+ },
+ {
+  "case": "G75",
+  "system": "final",
+  "lang": "hinglish",
+  "meaning": 0.9207841064234746,
+  "words": 0.25287356321839083,
+  "score": 3.6,
+  "good": true
+ },
+ {
+  "case": "G76",
+  "system": "baseline",
+  "lang": "hinglish",
+  "meaning": 0.8778627387524542,
+  "words": 0.14814814814814814,
+  "score": 2.2,
+  "good": false
+ },
+ {
+  "case": "G76",
+  "system": "final",
+  "lang": "hinglish",
+  "meaning": 0.8583810737785607,
+  "words": 0.15555555555555556,
+  "score": 3.3,
+  "good": false
+ },
+ {
+  "case": "G77",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.728088471041225,
+  "words": 0.18691588785046728,
+  "score": 4.0,
+  "good": true
+ },
+ {
+  "case": "G77",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.8568568114762283,
+  "words": 0.16,
+  "score": 3.9,
+  "good": true
+ },
+ {
+  "case": "G78",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.8422909424284729,
+  "words": 0.267515923566879,
+  "score": 4.1,
+  "good": false
+ },
+ {
+  "case": "G78",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.9036092023543784,
+  "words": 0.2891566265060241,
+  "score": 4.2,
+  "good": true
+ },
+ {
+  "case": "G79",
+  "system": "baseline",
+  "lang": "hindi",
+  "meaning": 0.680470644882251,
+  "words": 0.2774566473988439,
+  "score": 4.0,
+  "good": false
+ },
+ {
+  "case": "G79",
+  "system": "final",
+  "lang": "hindi",
+  "meaning": 0.6748245198424149,
+  "words": 0.24581005586592178,
+  "score": 3.5,
+  "good": false
+ },
+ {
+  "case": "G80",
+  "system": "baseline",
+  "lang": "hindi",
+  "meaning": 0.7376539760512415,
+  "words": 0.375,
+  "score": 2.7,
+  "good": false
+ },
+ {
+  "case": "G80",
+  "system": "final",
+  "lang": "hindi",
+  "meaning": 0.7987912636212671,
+  "words": 0.42857142857142855,
+  "score": 3.7,
+  "good": true
+ },
+ {
+  "case": "G81",
+  "system": "baseline",
+  "lang": "hindi",
+  "meaning": 0.8287920247543602,
+  "words": 0.26519337016574585,
+  "score": 3.0,
+  "good": false
+ },
+ {
+  "case": "G81",
+  "system": "final",
+  "lang": "hindi",
+  "meaning": 0.8768491052082691,
+  "words": 0.2826086956521739,
+  "score": 3.7,
+  "good": false
+ },
+ {
+  "case": "G82",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.8244640278018213,
+  "words": 0.3037974683544304,
+  "score": 2.7,
+  "good": false
+ },
+ {
+  "case": "G82",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.875671966938102,
+  "words": 0.24742268041237114,
+  "score": 4.2,
+  "good": true
+ },
+ {
+  "case": "G83",
+  "system": "baseline",
+  "lang": "hinglish",
+  "meaning": 0.7775225790899406,
+  "words": 0.1322314049586777,
+  "score": 4.0,
+  "good": false
+ },
+ {
+  "case": "G83",
+  "system": "final",
+  "lang": "hinglish",
+  "meaning": 0.8136913992082611,
+  "words": 0.24806201550387597,
+  "score": 3.5999999999999996,
+  "good": false
+ },
+ {
+  "case": "G84",
+  "system": "baseline",
+  "lang": "hindi",
+  "meaning": 0.7470894532067781,
+  "words": 0.32,
+  "score": 4.2,
+  "good": true
+ },
+ {
+  "case": "G84",
+  "system": "final",
+  "lang": "hindi",
+  "meaning": 0.7428811444260596,
+  "words": 0.25,
+  "score": 3.0,
+  "good": false
+ },
+ {
+  "case": "G85",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.7202668979217776,
+  "words": 0.1276595744680851,
+  "score": 3.0999999999999996,
+  "good": false
+ },
+ {
+  "case": "G85",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.6540538230835284,
+  "words": 0.08888888888888889,
+  "score": 3.0,
+  "good": false
+ },
+ {
+  "case": "G86",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.7782282515551796,
+  "words": 0.34951456310679613,
+  "score": 3.8,
+  "good": false
+ },
+ {
+  "case": "G86",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.892586392548528,
+  "words": 0.27419354838709675,
+  "score": 4.300000000000001,
+  "good": true
+ },
+ {
+  "case": "G87",
+  "system": "baseline",
+  "lang": "hinglish",
+  "meaning": 0.7632092781812033,
+  "words": 0.12844036697247707,
+  "score": 3.4000000000000004,
+  "good": false
+ },
+ {
+  "case": "G87",
+  "system": "final",
+  "lang": "hinglish",
+  "meaning": 0.8320386296147582,
+  "words": 0.18032786885245902,
+  "score": 3.8,
+  "good": false
+ },
+ {
+  "case": "G88",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.8412323293579245,
+  "words": 0.14754098360655737,
+  "score": 4.0,
+  "good": true
+ },
+ {
+  "case": "G88",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.8785815142117597,
+  "words": 0.21705426356589147,
+  "score": 4.300000000000001,
+  "good": true
+ },
+ {
+  "case": "G89",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.7013871318540108,
+  "words": 0.20408163265306123,
+  "score": 2.5,
+  "good": false
+ },
+ {
+  "case": "G89",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.8082636626075115,
+  "words": 0.24705882352941178,
+  "score": 4.4,
+  "good": true
+ },
+ {
+  "case": "G90",
+  "system": "baseline",
+  "lang": "hinglish",
+  "meaning": 0.8164020008326665,
+  "words": 0.17391304347826086,
+  "score": 4.0,
+  "good": false
+ },
+ {
+  "case": "G90",
+  "system": "final",
+  "lang": "hinglish",
+  "meaning": 0.8361771160813514,
+  "words": 0.20689655172413793,
+  "score": 3.7,
+  "good": true
+ },
+ {
+  "case": "G91",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.8449932467561305,
+  "words": 0.2028985507246377,
+  "score": 3.5,
+  "good": false
+ },
+ {
+  "case": "G91",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.8433060263137523,
+  "words": 0.16551724137931034,
+  "score": 3.8,
+  "good": false
+ },
+ {
+  "case": "G92",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.7127085207083803,
+  "words": 0.1411764705882353,
+  "score": 3.1,
+  "good": false
+ },
+ {
+  "case": "G92",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.7142201217331268,
+  "words": 0.18181818181818182,
+  "score": 3.8,
+  "good": true
+ },
+ {
+  "case": "G93",
+  "system": "baseline",
+  "lang": "hindi",
+  "meaning": 0.6567333527661523,
+  "words": 0.22009569377990432,
+  "score": 3.4000000000000004,
+  "good": false
+ },
+ {
+  "case": "G93",
+  "system": "final",
+  "lang": "hindi",
+  "meaning": 0.6648617160032756,
+  "words": 0.25668449197860965,
+  "score": 3.1,
+  "good": false
+ },
+ {
+  "case": "G94",
+  "system": "baseline",
+  "lang": "hinglish",
+  "meaning": 0.8244786840175322,
+  "words": 0.25,
+  "score": 4.0,
+  "good": false
+ },
+ {
+  "case": "G94",
+  "system": "final",
+  "lang": "hinglish",
+  "meaning": 0.863964902671307,
+  "words": 0.20481927710843373,
+  "score": 4.6,
+  "good": true
+ },
+ {
+  "case": "G95",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.8460939635530157,
+  "words": 0.19161676646706588,
+  "score": 4.2,
+  "good": true
+ },
+ {
+  "case": "G95",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.838461727245695,
+  "words": 0.20408163265306123,
+  "score": 4.2,
+  "good": true
+ },
+ {
+  "case": "G96",
+  "system": "baseline",
+  "lang": "hinglish",
+  "meaning": 0.8673205935739643,
+  "words": 0.1875,
+  "score": 4.0,
+  "good": true
+ },
+ {
+  "case": "G96",
+  "system": "final",
+  "lang": "hinglish",
+  "meaning": 0.8779050037248943,
+  "words": 0.29906542056074764,
+  "score": 3.5,
+  "good": true
+ },
+ {
+  "case": "G97",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.5647516403241155,
+  "words": 0.0958904109589041,
+  "score": 3.5999999999999996,
+  "good": false
+ },
+ {
+  "case": "G97",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.6609673242459692,
+  "words": 0.1095890410958904,
+  "score": 3.8,
+  "good": false
+ },
+ {
+  "case": "G98",
+  "system": "baseline",
+  "lang": "hindi",
+  "meaning": 0.7287166472725273,
+  "words": 0.24719101123595505,
+  "score": 3.8,
+  "good": false
+ },
+ {
+  "case": "G98",
+  "system": "final",
+  "lang": "hindi",
+  "meaning": 0.7612580067677719,
+  "words": 0.3386243386243386,
+  "score": 3.6,
+  "good": false
+ },
+ {
+  "case": "G99",
+  "system": "baseline",
+  "lang": "english",
+  "meaning": 0.6930483360751393,
+  "words": 0.1509433962264151,
+  "score": 3.4000000000000004,
+  "good": false
+ },
+ {
+  "case": "G99",
+  "system": "final",
+  "lang": "english",
+  "meaning": 0.6996386670311986,
+  "words": 0.18181818181818182,
+  "score": 3.9,
+  "good": false
+ }
+]

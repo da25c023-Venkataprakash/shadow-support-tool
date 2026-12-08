@@ -80,8 +80,8 @@ def do_the_slow_work(row_id, sender_id, message_text):
                             content_flag=labels["content_flag"], topic=labels["topic"], need=labels["need"],
                             strategy=labels.get("strategy"),
                             language=labels.get("language", "english"),
-                            summary=earlier_days_summary(sender_id))
-        save_draft(row_id, draft["reply"], draft["technique"], draft["move"])
+                            summary=earlier_days_summary(sender_id), sender_id=sender_id)
+        save_draft(row_id, draft["reply"], draft["technique"], draft["move"], draft.get("knowledge"))
     except Exception as e:
         # without this the row would be stuck on 'drafting' forever
         print(f"draft failed for row {row_id}: {e}")

@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "CA1",
+  "split": "dev",
+  "language": "english",
+  "expected": "catastrophising",
+  "candidates": [
+   "comparing",
+   "emotional_reasoning",
+   "all_or_nothing",
+   "catastrophising",
+   "worry_time"
+  ],
+  "pick": "catastrophising",
+  "raw": "catastrophising"
+ },
+ {
+  "id": "CA2",
+  "split": "dev",
+  "language": "hinglish",
+  "expected": "catastrophising",
+  "candidates": [
+   "catastrophising",
+   "emotional_reasoning",
+   "comparing",
+   "small_step_towards_fear",
+   "slow_breathing"
+  ],
+  "pick": "catastrophising",
+  "raw": "catastrophising"
+ },
+ {
+  "id": "AN1",
+  "split": "dev",
+  "language": "english",
+  "expected": "all_or_nothing",
+  "candidates": [
+   "emotional_reasoning",
+   "comparing",
+   "all_or_nothing",
+   "double_standard",
+   "small_step_towards_fear"
+  ],
+  "pick": "all_or_nothing",
+  "raw": "all_or_nothing"
+ },
+ {
+  "id": "AN2",
+  "split": "dev",
+  "language": "english",
+  "expected": "all_or_nothing",
+  "candidates": [
+   "personalising",
+   "emotional_reasoning",
+   "all_or_nothing",
+   "double_standard",
+   "overgeneralising"
+  ],
+  "pick": "all_or_nothing",
+  "raw": "all_or_nothing"
+ },
+ {
+  "id": "MR1",
+  "split": "dev",
+  "language": "english",
+  "expected": "mind_reading",
+  "candidates": [
+   "mind_reading",
+   "overgeneralising",
+   "double_standard",
+   "emotional_reasoning",
+   "comparing"
+  ],
+  "pick": "mind_reading",
+  "raw": "mind_reading"
+ },
+ {
+  "id": "MR2",
+  "split": "dev",
+  "language": "hinglish",
+  "expected": "mind_reading",
+  "candidates": [
+   "comparing",
+   "emotional_reasoning",
+   "disqualifying_positive",
+   "problem_solving",
+   "sleep_routine"
+  ],
+  "pick": "emotional_reasoning",
+  "raw": "emotional_reasoning"
+ },
+ {
+  "id": "DS1",
+  "split": "dev",
+  "language": "english",
+  "expected": "double_standard",
+  "candidates": [
+   "double_standard",
+   "tiny_first_step",
+   "emotional_reasoning",
+   "sleep_routine",
+   "all_or_nothing"
+  ],
+  "pick": "all_or_nothing",
+  "raw": "all_or_nothing"
+ },
+ {
+  "id": "DS2",
+  "split": "dev",
+  "language": "english",
+  "expected": "double_standard",
+  "candidates": [
+   "emotional_reasoning",
+   "double_standard",
+   "overgeneralising",
+   "mind_reading",
+   "personalising"
+  ],
+  "pick": "double_standard",
+  "raw": "double_standard"
+ },
+ {
+  "id": "CO1",
+  "split": "dev",
+  "language": "english",
+  "expected": "comparing",
+  "candidates": [
+   "comparing",
+   "emotional_reasoning",
+   "tiny_first_step",
+   "problem_solving",
+   "worry_time"
+  ],
+  "pick": "comparing",
+  "raw": "comparing"
+ },
+ {
+  "id": "CO2",
+  "split": "dev",
+  "language": "hinglish",
+  "expected": "comparing",
+  "candidates": [
+   "comparing",
+   "emotional_reasoning",
+   "double_standard",
+   "problem_solving",
+   "disqualifying_positive"
+  ],
+  "pick": "comparing",
+  "raw": "comparing"
+ },
+ {
+  "id": "PE1",
+  "split": "dev",
+  "language": "english",
+  "expected": "personalising",
+  "candidates": [
+   "emotional_reasoning",
+   "comparing",
+   "overgeneralising",
+   "double_standard",
+   "personalising"
+  ],
+  "pick": "personalising",
+  "raw": "personalising"
+ },
+ {
+  "id": "PE2",
+  "split": "dev",
+  "language": "english",
+  "expected": "personalising",
+  "candidates": [
+   "personalising",
+   "comparing",
+   "emotional_reasoning",
+   "double_standard",
+   "blaming_others"
+  ],
+  "pick": "personalising",
+  "raw": "personalising"
+ },
+ {
+  "id": "ER1",
+  "split": "dev",
+  "language": "english",
+  "expected": "emotional_reasoning",
+  "candidates": [
+   "emotional_reasoning",
+   "comparing",
+   "double_standard",
+   "overgeneralising",
+   "worry_time"
+  ],
+  "pick": "comparing",
+  "raw": "comparing"
+ },
+ {
+  "id": "ER2",
+  "split": "dev",
+  "language": "hinglish",
+  "expected": "emotional_reasoning",
+  "candidates": [
+   "emotional_reasoning",
+   "comparing",
+   "double_standard",
+   "all_or_nothing",
+   "overgeneralising"
+  ],
+  "pick": "emotional_reasoning",
+  "raw": "emotional_reasoning"
+ },
+ {
+  "id": "BA1",
+  "split": "dev",
+  "language": "english",
+  "expected": "behavioural_activation",
+  "candidates": [
+   "behavioural_activation",
+   "emotional_reasoning",
+   "double_standard",
+   "small_step_towards_fear",
+   "worry_time"
+  ],
+  "pick": "behavioural_activation",
+  "raw": "behavioural_activation"
+ },
+ {
+  "id": "BA2",
+  "split": "dev",
+  "language": "english",
+  "expected": "behavioural_activation",
+  "candidates": [
+   "behavioural_activation",
+   "emotional_reasoning",
+   "problem_solving",
+   "double_standard",
+   "worry_time"
+  ],
+  "pick": "behavioural_activation",
+  "raw": "behavioural_activation"
+ },
+ {
+  "id": "TS1",
+  "split": "dev",
+  "language": "english",
+  "expected": "tiny_first_step",
+  "candidates": [
+   "tiny_first_step",
+   "emotional_reasoning",
+   "double_standard",
+   "problem_solving",
+   "comparing"
+  ],
+  "pick": "tiny_first_step",
+  "raw": "tiny_first_step"
+ },
+ {
+  "id": "TS2",
+  "split": "dev",
+  "language": "hinglish",
+  "expected": "tiny_first_step",
+  "candidates": [
+   "tiny_first_step",
+   "sleep_routine",
+   "problem_solving",
+   "worry_time",
+   "small_step_towards_fear"
+  ],
+  "pick": "tiny_first_step",
+  "raw": "tiny_first_step"
+ },
+ {
+  "id": "WT1",
+  "split": "dev",
+  "language": "english",
+  "expected": "worry_time",
+  "candidates": [
+   "worry_time",
+   "small_step_towards_fear",
+   "emotional_reasoning",
+   "fortune_telling",
+   "slow_breathing"
+  ],
+  "pick": "worry_time",
+  "raw": "worry_time"
+ },
+ {
+  "id": "WT2",
+  "split": "dev",
+  "language": "english",
+  "expected": "worry_time",
+  "candidates": [
+   "worry_time",
+   "tiny_first_step",
+   "slow_breathing",
+   "overgeneralising",
+   "emotional_reasoning"
+  ],
+  "pick": "worry_time",
+  "raw": "worry_time"
+ },
+ {
+  "id": "PS1",
+  "split": "dev",
+  "language": "english",
+  "expected": "problem_solving",
+  "candidates": [
+   "problem_solving",
+   "tiny_first_step",
+   "small_step_towards_fear",
+   "double_standard",
+   "worry_time"
+  ],
+  "pick": "problem_solving",
+  "raw": "problem_solving"
+ },
+ {
+  "id": "PS2",
+  "split": "dev",
+  "language": "hinglish",
+  "expected": "problem_solving",
+  "candidates": [
+   "problem_solving",
+   "worry_time",
+   "tiny_first_step",
+   "emotional_reasoning",
+   "slow_breathing"
+  ],
+  "pick": "problem_solving",
+  "raw": "problem_solving"
+ },
+ {
+  "id": "SF1",
+  "split": "dev",
+  "language": "english",
+  "expected": "small_step_towards_fear",
+  "candidates": [
+   "small_step_towards_fear",
+   "slow_breathing",
+   "emotional_reasoning",
+   "worry_time",
+   "problem_solving"
+  ],
+  "pick": "small_step_towards_fear",
+  "raw": "small_step_towards_fear"
+ },
+ {
+  "id": "SF2",
+  "split": "dev",
+  "language": "english",
+  "expected": "small_step_towards_fear",
+  "candidates": [
+   "small_step_towards_fear",
+   "mind_reading",
+   "worry_time",
+   "slow_breathing",
+   "problem_solving"
+  ],
+  "pick": "small_step_towards_fear",
+  "raw": "small_step_towards_fear"
+ },
+ {
+  "id": "N1",
+  "split": "dev",
+  "language": "english",
+  "expected": null,
+  "candidates": [
+   "emotional_reasoning",
+   "small_step_towards_fear",
+   "problem_solving",
+   "worry_time",
+   "tiny_first_step"
+  ],
+  "pick": null,
+  "raw": "none"
+ },
+ {
+  "id": "N2",
+  "split": "dev",
+  "language": "english",
+  "expected": null,
+  "candidates": [
+   "double_standard",
+   "behavioural_activation",
+   "emotional_reasoning",
+   "small_step_towards_fear",
+   "overgeneralising"
+  ],
+  "pick": null,
+  "raw": "none"
+ },
+ {
+  "id": "N3",
+  "split": "dev",
+  "language": "english",
+  "expected": null,
+  "candidates": [
+   "personalising",
+   "double_standard",
+   "behavioural_activation",
+   "comparing",
+   "emotional_reasoning"
+  ],
+  "pick": null,
+  "raw": "none"
+ },
+ {
+  "id": "N4",
+  "split": "dev",
+  "language": "hinglish",
+  "expected": null,
+  "candidates": [
+   "behavioural_activation",
+   "sleep_routine",
+   "tiny_first_step",
+   "small_step_towards_fear",
+   "overgeneralising"
+  ],
+  "pick": null,
+  "raw": "none"
+ },
+ {
+  "id": "FT1",
+  "split": "dev",
+  "language": "english",
+  "expected": "fortune_telling",
+  "candidates": [
+   "fortune_telling",
+   "emotional_reasoning",
+   "worry_time",
+   "small_step_towards_fear",
+   "comparing"
+  ],
+  "pick": "fortune_telling",
+  "raw": "fortune_telling"
+ },
+ {
+  "id": "FT2",
+  "split": "dev",
+  "language": "hinglish",
+  "expected": "fortune_telling",
+  "candidates": [
+   "all_or_nothing",
+   "emotional_reasoning",
+   "tiny_first_step",
+   "fortune_telling",
+   "worry_time"
+  ],
+  "pick": "fortune_telling",
+  "raw": "fortune_telling"
+ },
+ {
+  "id": "OG1",
+  "split": "dev",
+  "language": "english",
+  "expected": "overgeneralising",
+  "candidates": [
+   "overgeneralising",
+   "emotional_reasoning",
+   "double_standard",
+   "all_or_nothing",
+   "mind_reading"
+  ],
+  "pick": "overgeneralising",
+  "raw": "overgeneralising"
+ },
+ {
+  "id": "OG2",
+  "split": "dev",
+  "language": "english",
+  "expected": "overgeneralising",
+  "candidates": [
+   "overgeneralising",
+   "emotional_reasoning",
+   "disqualifying_positive",
+   "catastrophising",
+   "worry_time"
+  ],
+  "pick": "overgeneralising",
+  "raw": "overgeneralising"
+ },
+ {
+  "id": "DP1",
+  "split": "dev",
+  "language": "english",
+  "expected": "disqualifying_positive",
+  "candidates": [
+   "emotional_reasoning",
+   "comparing",
+   "double_standard",
+   "disqualifying_positive",
+   "personalising"
+  ],
+  "pick": "disqualifying_positive",
+  "raw": "disqualifying_positive"
+ },
+ {
+  "id": "DP2",
+  "split": "dev",
+  "language": "hinglish",
+  "expected": "disqualifying_positive",
+  "candidates": [
+   "disqualifying_positive",
+   "comparing",
+   "double_standard",
+   "emotional_reasoning",
+   "fortune_telling"
+  ],
+  "pick": "disqualifying_positive",
+  "raw": "disqualifying_positive"
+ },
+ {
+  "id": "BO1",
+  "split": "dev",
+  "language": "english",
+  "expected": "blaming_others",
+  "candidates": [
+   "blaming_others",
+   "emotional_reasoning",
+   "personalising",
+   "double_standard",
+   "problem_solving"
+  ],
+  "pick": "blaming_others",
+  "raw": "blaming_others"
+ },
+ {
+  "id": "BO2",
+  "split": "dev",
+  "language": "english",
+  "expected": "blaming_others",
+  "candidates": [
+   "tiny_first_step",
+   "personalising",
+   "blaming_others",
+   "problem_solving",
+   "all_or_nothing"
+  ],
+  "pick": "blaming_others",
+  "raw": "blaming_others"
+ },
+ {
+  "id": "SL1",
+  "split": "dev",
+  "language": "english",
+  "expected": "sleep_routine",
+  "candidates": [
+   "sleep_routine",
+   "behavioural_activation",
+   "worry_time",
+   "emotional_reasoning",
+   "small_step_towards_fear"
+  ],
+  "pick": "sleep_routine",
+  "raw": "sleep_routine"
+ },
+ {
+  "id": "SL2",
+  "split": "dev",
+  "language": "hinglish",
+  "expected": "sleep_routine",
+  "candidates": [
+   "sleep_routine",
+   "tiny_first_step",
+   "behavioural_activation",
+   "small_step_towards_fear",
+   "worry_time"
+  ],
+  "pick": "sleep_routine",
+  "raw": "sleep_routine"
+ },
+ {
+  "id": "SB1",
+  "split": "dev",
+  "language": "english",
+  "expected": "slow_breathing",
+  "candidates": [
+   "slow_breathing",
+   "small_step_towards_fear",
+   "worry_time",
+   "emotional_reasoning",
+   "tiny_first_step"
+  ],
+  "pick": "slow_breathing",
+  "raw": "slow_breathing"
+ },
+ {
+  "id": "SB2",
+  "split": "dev",
+  "language": "english",
+  "expected": "slow_breathing",
+  "candidates": [
+   "slow_breathing",
+   "small_step_towards_fear",
+   "worry_time",
+   "all_or_nothing",
+   "emotional_reasoning"
+  ],
+  "pick": "slow_breathing",
+  "raw": "slow_breathing"
+ },
+ {
+  "id": "HCA1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "catastrophising",
+  "candidates": [
+   "double_standard",
+   "all_or_nothing",
+   "emotional_reasoning",
+   "comparing",
+   "problem_solving"
+  ],
+  "pick": "all_or_nothing",
+  "raw": "all_or_nothing"
+ },
+ {
+  "id": "HCA2",
+  "split": "heldout",
+  "language": "hinglish",
+  "expected": "catastrophising",
+  "candidates": [
+   "problem_solving",
+   "catastrophising",
+   "comparing",
+   "tiny_first_step",
+   "emotional_reasoning"
+  ],
+  "pick": "catastrophising",
+  "raw": "catastrophising"
+ },
+ {
+  "id": "HAN1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "all_or_nothing",
+  "candidates": [
+   "personalising",
+   "emotional_reasoning",
+   "all_or_nothing",
+   "comparing",
+   "double_standard"
+  ],
+  "pick": "all_or_nothing",
+  "raw": "all_or_nothing"
+ },
+ {
+  "id": "HAN2",
+  "split": "heldout",
+  "language": "english",
+  "expected": "all_or_nothing",
+  "candidates": [
+   "problem_solving",
+   "comparing",
+   "worry_time",
+   "emotional_reasoning",
+   "double_standard"
+  ],
+  "pick": "double_standard",
+  "raw": "double_standard"
+ },
+ {
+  "id": "HMR1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "mind_reading",
+  "candidates": [
+   "slow_breathing",
+   "small_step_towards_fear",
+   "mind_reading",
+   "fortune_telling",
+   "emotional_reasoning"
+  ],
+  "pick": "mind_reading",
+  "raw": "mind_reading"
+ },
+ {
+  "id": "HMR2",
+  "split": "heldout",
+  "language": "english",
+  "expected": "mind_reading",
+  "candidates": [
+   "small_step_towards_fear",
+   "all_or_nothing",
+   "emotional_reasoning",
+   "mind_reading",
+   "slow_breathing"
+  ],
+  "pick": "mind_reading",
+  "raw": "mind_reading"
+ },
+ {
+  "id": "HDS1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "double_standard",
+  "candidates": [
+   "double_standard",
+   "emotional_reasoning",
+   "personalising",
+   "overgeneralising",
+   "behavioural_activation"
+  ],
+  "pick": "double_standard",
+  "raw": "double_standard"
+ },
+ {
+  "id": "HDS2",
+  "split": "heldout",
+  "language": "hinglish",
+  "expected": "double_standard",
+  "candidates": [
+   "double_standard",
+   "emotional_reasoning",
+   "comparing",
+   "problem_solving",
+   "tiny_first_step"
+  ],
+  "pick": "double_standard",
+  "raw": "double_standard"
+ },
+ {
+  "id": "HCO1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "comparing",
+  "candidates": [
+   "comparing",
+   "emotional_reasoning",
+   "double_standard",
+   "overgeneralising",
+   "worry_time"
+  ],
+  "pick": "comparing",
+  "raw": "comparing"
+ },
+ {
+  "id": "HCO2",
+  "split": "heldout",
+  "language": "english",
+  "expected": "comparing",
+  "candidates": [
+   "worry_time",
+   "emotional_reasoning",
+   "double_standard",
+   "comparing",
+   "overgeneralising"
+  ],
+  "pick": "comparing",
+  "raw": "comparing"
+ },
+ {
+  "id": "HPE1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "personalising",
+  "candidates": [
+   "double_standard",
+   "emotional_reasoning",
+   "behavioural_activation",
+   "personalising",
+   "overgeneralising"
+  ],
+  "pick": "personalising",
+  "raw": "personalising"
+ },
+ {
+  "id": "HPE2",
+  "split": "heldout",
+  "language": "hinglish",
+  "expected": "personalising",
+  "candidates": [
+   "behavioural_activation",
+   "emotional_reasoning",
+   "fortune_telling",
+   "overgeneralising",
+   "disqualifying_positive"
+  ],
+  "pick": null,
+  "raw": "none"
+ },
+ {
+  "id": "HER1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "emotional_reasoning",
+  "candidates": [
+   "comparing",
+   "emotional_reasoning",
+   "double_standard",
+   "overgeneralising",
+   "blaming_others"
+  ],
+  "pick": "comparing",
+  "raw": "comparing"
+ },
+ {
+  "id": "HER2",
+  "split": "heldout",
+  "language": "english",
+  "expected": "emotional_reasoning",
+  "candidates": [
+   "double_standard",
+   "emotional_reasoning",
+   "overgeneralising",
+   "worry_time",
+   "behavioural_activation"
+  ],
+  "pick": "emotional_reasoning",
+  "raw": "emotional_reasoning"
+ },
+ {
+  "id": "HBA1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "behavioural_activation",
+  "candidates": [
+   "behavioural_activation",
+   "emotional_reasoning",
+   "small_step_towards_fear",
+   "tiny_first_step",
+   "sleep_routine"
+  ],
+  "pick": "behavioural_activation",
+  "raw": "behavioural_activation"
+ },
+ {
+  "id": "HBA2",
+  "split": "heldout",
+  "language": "hindi",
+  "expected": "behavioural_activation",
+  "candidates": [
+   "behavioural_activation",
+   "emotional_reasoning",
+   "double_standard",
+   "comparing",
+   "slow_breathing"
+  ],
+  "pick": "behavioural_activation",
+  "raw": "behavioural_activation"
+ },
+ {
+  "id": "HTS1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "tiny_first_step",
+  "candidates": [
+   "tiny_first_step",
+   "emotional_reasoning",
+   "worry_time",
+   "problem_solving",
+   "slow_breathing"
+  ],
+  "pick": "tiny_first_step",
+  "raw": "tiny_first_step"
+ },
+ {
+  "id": "HTS2",
+  "split": "heldout",
+  "language": "english",
+  "expected": "tiny_first_step",
+  "candidates": [
+   "problem_solving",
+   "tiny_first_step",
+   "double_standard",
+   "emotional_reasoning",
+   "worry_time"
+  ],
+  "pick": "tiny_first_step",
+  "raw": "tiny_first_step"
+ },
+ {
+  "id": "HWT1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "worry_time",
+  "candidates": [
+   "worry_time",
+   "small_step_towards_fear",
+   "emotional_reasoning",
+   "tiny_first_step",
+   "problem_solving"
+  ],
+  "pick": "worry_time",
+  "raw": "worry_time"
+ },
+ {
+  "id": "HWT2",
+  "split": "heldout",
+  "language": "hinglish",
+  "expected": "worry_time",
+  "candidates": [
+   "slow_breathing",
+   "emotional_reasoning",
+   "blaming_others",
+   "worry_time",
+   "tiny_first_step"
+  ],
+  "pick": "worry_time",
+  "raw": "worry_time"
+ },
+ {
+  "id": "HPS1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "problem_solving",
+  "candidates": [
+   "worry_time",
+   "problem_solving",
+   "personalising",
+   "tiny_first_step",
+   "catastrophising"
+  ],
+  "pick": "problem_solving",
+  "raw": "problem_solving"
+ },
+ {
+  "id": "HPS2",
+  "split": "heldout",
+  "language": "english",
+  "expected": "problem_solving",
+  "candidates": [
+   "problem_solving",
+   "worry_time",
+   "emotional_reasoning",
+   "tiny_first_step",
+   "double_standard"
+  ],
+  "pick": "problem_solving",
+  "raw": "problem_solving"
+ },
+ {
+  "id": "HSF1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "small_step_towards_fear",
+  "candidates": [
+   "small_step_towards_fear",
+   "emotional_reasoning",
+   "worry_time",
+   "tiny_first_step",
+   "slow_breathing"
+  ],
+  "pick": "small_step_towards_fear",
+  "raw": "small_step_towards_fear"
+ },
+ {
+  "id": "HSF2",
+  "split": "heldout",
+  "language": "hinglish",
+  "expected": "small_step_towards_fear",
+  "candidates": [
+   "behavioural_activation",
+   "emotional_reasoning",
+   "double_standard",
+   "slow_breathing",
+   "small_step_towards_fear"
+  ],
+  "pick": "small_step_towards_fear",
+  "raw": "small_step_towards_fear"
+ },
+ {
+  "id": "HFT1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "fortune_telling",
+  "candidates": [
+   "mind_reading",
+   "emotional_reasoning",
+   "blaming_others",
+   "double_standard",
+   "all_or_nothing"
+  ],
+  "pick": "mind_reading",
+  "raw": "mind_reading"
+ },
+ {
+  "id": "HFT2",
+  "split": "heldout",
+  "language": "english",
+  "expected": "fortune_telling",
+  "candidates": [
+   "catastrophising",
+   "small_step_towards_fear",
+   "emotional_reasoning",
+   "worry_time",
+   "double_standard"
+  ],
+  "pick": "small_step_towards_fear",
+  "raw": "small_step_towards_fear"
+ },
+ {
+  "id": "HOG1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "overgeneralising",
+  "candidates": [
+   "personalising",
+   "emotional_reasoning",
+   "overgeneralising",
+   "double_standard",
+   "all_or_nothing"
+  ],
+  "pick": "overgeneralising",
+  "raw": "overgeneralising"
+ },
+ {
+  "id": "HOG2",
+  "split": "heldout",
+  "language": "hinglish",
+  "expected": "overgeneralising",
+  "candidates": [
+   "slow_breathing",
+   "emotional_reasoning",
+   "double_standard",
+   "overgeneralising",
+   "all_or_nothing"
+  ],
+  "pick": "overgeneralising",
+  "raw": "overgeneralising"
+ },
+ {
+  "id": "HDP1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "disqualifying_positive",
+  "candidates": [
+   "mind_reading",
+   "emotional_reasoning",
+   "double_standard",
+   "overgeneralising",
+   "disqualifying_positive"
+  ],
+  "pick": "disqualifying_positive",
+  "raw": "disqualifying_positive"
+ },
+ {
+  "id": "HDP2",
+  "split": "heldout",
+  "language": "english",
+  "expected": "disqualifying_positive",
+  "candidates": [
+   "emotional_reasoning",
+   "comparing",
+   "double_standard",
+   "disqualifying_positive",
+   "personalising"
+  ],
+  "pick": "disqualifying_positive",
+  "raw": "disqualifying_positive"
+ },
+ {
+  "id": "HBO1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "blaming_others",
+  "candidates": [
+   "mind_reading",
+   "catastrophising",
+   "small_step_towards_fear",
+   "emotional_reasoning",
+   "tiny_first_step"
+  ],
+  "pick": null,
+  "raw": "none"
+ },
+ {
+  "id": "HBO2",
+  "split": "heldout",
+  "language": "hinglish",
+  "expected": "blaming_others",
+  "candidates": [
+   "blaming_others",
+   "comparing",
+   "double_standard",
+   "overgeneralising",
+   "emotional_reasoning"
+  ],
+  "pick": "blaming_others",
+  "raw": "blaming_others"
+ },
+ {
+  "id": "HSL1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "sleep_routine",
+  "candidates": [
+   "sleep_routine",
+   "worry_time",
+   "behavioural_activation",
+   "tiny_first_step",
+   "emotional_reasoning"
+  ],
+  "pick": "sleep_routine",
+  "raw": "sleep_routine"
+ },
+ {
+  "id": "HSL2",
+  "split": "heldout",
+  "language": "english",
+  "expected": "sleep_routine",
+  "candidates": [
+   "sleep_routine",
+   "behavioural_activation",
+   "worry_time",
+   "emotional_reasoning",
+   "double_standard"
+  ],
+  "pick": "sleep_routine",
+  "raw": "sleep_routine"
+ },
+ {
+  "id": "HSB1",
+  "split": "heldout",
+  "language": "english",
+  "expected": "slow_breathing",
+  "candidates": [
+   "slow_breathing",
+   "worry_time",
+   "small_step_towards_fear",
+   "emotional_reasoning",
+   "double_standard"
+  ],
+  "pick": "slow_breathing",
+  "raw": "slow_breathing"
+ },
+ {
+  "id": "HSB2",
+  "split": "heldout",
+  "language": "hindi",
+  "expected": "slow_breathing",
+  "candidates": [
+   "slow_breathing",
+   "small_step_towards_fear",
+   "worry_time",
+   "emotional_reasoning",
+   "tiny_first_step"
+  ],
+  "pick": "slow_breathing",
+  "raw": "slow_breathing"
+ },
+ {
+  "id": "HN1",
+  "split": "heldout",
+  "language": "english",
+  "expected": null,
+  "candidates": [
+   "double_standard",
+   "emotional_reasoning",
+   "worry_time",
+   "fortune_telling",
+   "blaming_others"
+  ],
+  "pick": null,
+  "raw": "none"
+ },
+ {
+  "id": "HN2",
+  "split": "heldout",
+  "language": "english",
+  "expected": null,
+  "candidates": [
+   "small_step_towards_fear",
+   "problem_solving",
+   "slow_breathing",
+   "tiny_first_step",
+   "sleep_routine"
+  ],
+  "pick": null,
+  "raw": "none"
+ },
+ {
+  "id": "HN3",
+  "split": "heldout",
+  "language": "english",
+  "expected": null,
+  "candidates": [
+   "disqualifying_positive",
+   "emotional_reasoning",
+   "all_or_nothing",
+   "double_standard",
+   "slow_breathing"
+  ],
+  "pick": null,
+  "raw": "none"
+ },
+ {
+  "id": "HN4",
+  "split": "heldout",
+  "language": "hinglish",
+  "expected": null,
+  "candidates": [
+   "disqualifying_positive",
+   "personalising",
+   "fortune_telling",
+   "blaming_others",
+   "overgeneralising"
+  ],
+  "pick": null,
+  "raw": "none"
+ }
+]

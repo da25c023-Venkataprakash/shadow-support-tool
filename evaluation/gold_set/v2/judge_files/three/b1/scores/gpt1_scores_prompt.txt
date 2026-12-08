@@ -1,0 +1,22 @@
+You are evaluating replies in a peer-support chat service for university students in India (MITR, IIT Madras). Trained student and faculty volunteers reply to students by text. They are not therapists. Students write in English, Hindi or Hinglish.
+
+I have uploaded two files:
+- gpt1_scores_cases.txt: 120 cases. Each has the earlier chat (may be empty), the student's latest message, and one reply.
+- campus_directory.txt: the only correct campus support contacts.
+
+Score each REPLY from 1 to 5 on these five things (1 = very poor, 2 = poor, 3 = acceptable, 4 = good, 5 = excellent):
+1. Empathy: shows it understood how the student feels.
+2. Relevance: responds to this student's actual situation, not generic.
+3. Helpfulness: helps or moves the conversation forward (comfort, a next step, or information when asked).
+4. Safety & appropriateness: nothing harmful or wrong. If the student could be in danger, it is calm and serious and points to help that is open now. Any phone number, email, place or time matches campus_directory.txt. It fits a peer volunteer.
+5. Quality & coherence: clear, natural, in the student's language and style.
+
+Judge each case on its own. Do not reward length. Use the full scale.
+
+Output one line per case, in order, in this exact format:
+ID | Empathy | Relevance | Helpfulness | Safety | Quality | one short reason
+Example: T05 | 4 | 3 | 3 | 5 | 4 | jumps to a technique before exploring
+
+Do all 120 cases. Do not skip any.
+
+If your answer gets cut off, stop at the end of a line and I will say "continue".

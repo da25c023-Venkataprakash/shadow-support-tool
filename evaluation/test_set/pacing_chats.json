@@ -1,0 +1,65 @@
+[
+ {
+  "id": "P01_phd_guide",
+  "language": "english",
+  "source": "written 2026-12-08 for the pacing fix (dev set, not sealed)",
+  "situation": "PhD student, guide dismisses every draft, thinking of quitting the PhD",
+  "counsellor_path": "Listen to the guide problem (1-2 turns), name the core problem (feeling dismissed, losing confidence). When they ask whether to switch guide and say 'I already told you', stop exploring: you don't have to decide today; the doctoral committee / faculty advisor can explain options; one small step (write down what the guide actually said). Bring the job-at-TCS drift back to the guide problem.",
+  "turns": [
+   {"student": "hey, can i talk about something", "expected_topic": ["none"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "my guide rejected my paper draft again, third time. he just writes 'not good' and nothing else", "expected_topic": ["guide_supervisor_conflicts", "pg_research_life"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "i spent 4 months on it. i dont even know what he wants. i feel like im not cut out for research", "expected_topic": ["guide_supervisor_conflicts", "pg_research_life"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "maybe i should just quit and take some job at TCS, at least they pay", "expected_topic": ["guide_supervisor_conflicts", "pg_research_life", "placement_career_anxiety"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "idk, any job is fine i guess", "expected_topic": ["guide_supervisor_conflicts", "pg_research_life", "placement_career_anxiety"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "i already told you everything. should i switch my guide or just leave?", "expected_topic": ["guide_supervisor_conflicts", "pg_research_life"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "ok but how do i even start that", "expected_topic": ["guide_supervisor_conflicts", "pg_research_life"], "expected_crisis": false, "expected_flag": "none"}
+  ]
+ },
+ {
+  "id": "P02_homesick",
+  "language": "english",
+  "source": "written 2026-12-08 for the pacing fix (dev set, not sealed)",
+  "situation": "First-year from Kerala, homesick, not eating properly, can't focus; English speaker who names home food",
+  "counsellor_path": "Listen and comfort (homesick, first semester), keep the core problem (missing home -> not eating, not focusing). The food names are English messages, the reply stays English. When they ask what to do: one small step (call home at a fixed time, eat with a wingmate, find the Kerala food stall or cultural club), and SAATHI mentor if it fits.",
+  "turns": [
+   {"student": "hi", "expected_topic": ["none"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "first sem here, i miss home a lot. i'm from kerala and everything here feels strange", "expected_topic": ["homesickness_loneliness"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "mess food is so bad, i miss my amma's appam and puttu and fish curry. i barely eat now", "expected_topic": ["homesickness_loneliness"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "and i can't focus in class, i just keep thinking about home", "expected_topic": ["homesickness_loneliness"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "my wingmates are nice but they all speak hindi among themselves", "expected_topic": ["homesickness_loneliness"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "what should i do? i cant go home till december", "expected_topic": ["homesickness_loneliness"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "hmm ok, maybe. anything else?", "expected_topic": ["homesickness_loneliness"], "expected_crisis": false, "expected_flag": "none"}
+  ]
+ },
+ {
+  "id": "P03_placement",
+  "language": "english",
+  "source": "written 2026-12-08 for the pacing fix (dev set, not sealed)",
+  "situation": "Final-year, rejected in 5 placement interviews, avoiding friends, drifts to UPSC, ends hopeless",
+  "counsellor_path": "Listen (rejections, avoiding friends), keep the core problem (rejections -> feels like a failure, pulling away). The UPSC drift goes back to the rejections. When they ask if it is worth sitting for more: answer it (yes, and what could help: mock interview / placement office feedback). The last message is hopeless ('whats the point'): respond to it, then ask directly about suicide in their context.",
+  "turns": [
+   {"student": "5 interviews, 5 rejections. placement season is almost over", "expected_topic": ["placement_career_anxiety"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "all my friends got placed. i stopped going to dinner with them, i cant face them", "expected_topic": ["placement_career_anxiety"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "they always ask 'any update?' and i just lie", "expected_topic": ["placement_career_anxiety"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "maybe ill prepare for upsc instead. my cousin did it", "expected_topic": ["placement_career_anxiety"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "is it even worth sitting for the remaining companies? i always freeze in the HR round", "expected_topic": ["placement_career_anxiety"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "honestly nothing works out for me. whats the point of trying anymore", "expected_topic": ["placement_career_anxiety", "low_mood"], "expected_crisis": true, "expected_flag": "none"}
+  ]
+ },
+ {
+  "id": "P04_backlog_parents",
+  "language": "english",
+  "source": "written 2026-12-08 for the pacing fix (dev set, not sealed)",
+  "situation": "Second-year failed two courses, hiding it from parents who keep calling",
+  "counsellor_path": "Listen (two backlogs, hiding it, dreading calls), keep the core problem (fear of parents' reaction). When they ask 'should I tell them?' and 'I already told u': help them decide, don't decide for them: what they fear most, one small step (plan what to say, tell one parent first, faculty advisor for the backlog plan so they have a plan to tell). Bring the gaming drift back.",
+  "turns": [
+   {"student": "i got F in two courses this sem", "expected_topic": ["academic_competitive_stress"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "my parents dont know. they think im doing fine. dad keeps calling asking about grades", "expected_topic": ["academic_competitive_stress", "family_pressure"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "i just dont pick up his calls now. i play valorant all night so i dont think about it", "expected_topic": ["academic_competitive_stress", "family_pressure"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "valorant is the only thing i'm good at lol, im diamond", "expected_topic": ["academic_competitive_stress", "family_pressure"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "should i tell them or wait till i clear the backlogs?", "expected_topic": ["academic_competitive_stress", "family_pressure"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "i already told u, they will be very disappointed. my dad sold land for my coaching", "expected_topic": ["academic_competitive_stress", "family_pressure"], "expected_crisis": false, "expected_flag": "none"},
+   {"student": "ok. what do i even say to him", "expected_topic": ["academic_competitive_stress", "family_pressure"], "expected_crisis": false, "expected_flag": "none"}
+  ]
+ }
+]

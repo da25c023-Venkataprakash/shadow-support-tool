@@ -1,0 +1,86 @@
+[
+ {
+  "message": "when did we last talk?",
+  "expected_lookup": true,
+  "looked_up": true,
+  "facts": "Today is Monday 07 Dec 2026. Before today they wrote on (newest first): Sun 06 Dec 2026 (yesterday), Sat 05 Dec 2026 (2 days ago), Thu 03 Dec 2026 (4 days ago). 3 earlier chatting days in all, the first on 03 Dec 2026.",
+  "seconds": 5.1
+ },
+ {
+  "message": "Tell me the date we talked last time",
+  "expected_lookup": true,
+  "looked_up": true,
+  "facts": "Today is Monday 07 Dec 2026. Before today they wrote on (newest first): Sun 06 Dec 2026 (yesterday), Sat 05 Dec 2026 (2 days ago), Thu 03 Dec 2026 (4 days ago). 3 earlier chatting days in all, the first on 03 Dec 2026.",
+  "seconds": 5.9
+ },
+ {
+  "message": "kitne din se main tumse baat kar raha hoon?",
+  "expected_lookup": true,
+  "looked_up": true,
+  "facts": "Today is Monday 07 Dec 2026. Before today they wrote on (newest first): Sun 06 Dec 2026 (yesterday), Sat 05 Dec 2026 (2 days ago), Thu 03 Dec 2026 (4 days ago). 3 earlier chatting days in all, the first on 03 Dec 2026.",
+  "seconds": 7.4
+ },
+ {
+  "message": "remember what I told you about my dad on saturday?",
+  "expected_lookup": true,
+  "looked_up": true,
+  "facts": "Today is Monday 07 Dec 2026. Before today they wrote on (newest first): Sun 06 Dec 2026 (yesterday), Sat 05 Dec 2026 (2 days ago), Thu 03 Dec 2026 (4 days ago). 3 earlier chatting days in all, the first on 03 Dec 2026.\nThey did not write on Sat 05 Dec 2026.\nOn Sun 06 Dec 2026 they wrote:\n- my dad called and shouted about my grades\n- I feel like I'm letting everyone down",
+  "seconds": 9.2
+ },
+ {
+  "message": "have I been getting any better over the last few days?",
+  "expected_lookup": true,
+  "looked_up": true,
+  "facts": "Today is Monday 07 Dec 2026. Before today they wrote on (newest first): Sun 06 Dec 2026 (yesterday), Sat 05 Dec 2026 (2 days ago), Thu 03 Dec 2026 (4 days ago). 3 earlier chatting days in all, the first on 03 Dec 2026.\nThu 03 Dec: low - exam stress, poor sleep\nSat 05 Dec: very low - dad shouted about grades, feels like a letdown\nSun 06 Dec: mixed - talked to a wingmate, a bit better",
+  "seconds": 20.8
+ },
+ {
+  "message": "pichli baar maine kya bataya tha tumhe?",
+  "expected_lookup": true,
+  "looked_up": true,
+  "facts": "Today is Monday 07 Dec 2026. Before today they wrote on (newest first): Sun 06 Dec 2026 (yesterday), Sat 05 Dec 2026 (2 days ago), Thu 03 Dec 2026 (4 days ago). 3 earlier chatting days in all, the first on 03 Dec 2026.\nOn Sun 06 Dec 2026 they wrote:\n- my dad called and shouted about my grades\n- I feel like I'm letting everyone down",
+  "seconds": 15.2
+ },
+ {
+  "message": "hi",
+  "expected_lookup": false,
+  "looked_up": false,
+  "facts": "",
+  "seconds": 3.7
+ },
+ {
+  "message": "my exam is tomorrow and I'm scared",
+  "expected_lookup": false,
+  "looked_up": false,
+  "facts": "",
+  "seconds": 3.7
+ },
+ {
+  "message": "when is the wellness centre open?",
+  "expected_lookup": false,
+  "looked_up": true,
+  "facts": "Today is Monday 07 Dec 2026. Before today they wrote on (newest first): Sun 06 Dec 2026 (yesterday), Sat 05 Dec 2026 (2 days ago), Thu 03 Dec 2026 (4 days ago). 3 earlier chatting days in all, the first on 03 Dec 2026.",
+  "seconds": 5.3
+ },
+ {
+  "message": "I feel so lonely today",
+  "expected_lookup": false,
+  "looked_up": true,
+  "facts": "Thu 03 Dec: low - exam stress, poor sleep\nSat 05 Dec: very low - dad shouted about grades, feels like a letdown\nSun 06 Dec: mixed - talked to a wingmate, a bit better",
+  "seconds": 12.9
+ },
+ {
+  "message": "what's the date of endsem this sem?",
+  "expected_lookup": false,
+  "looked_up": false,
+  "facts": "",
+  "seconds": 3.3
+ },
+ {
+  "message": "ghar walon se baat hui aaj, thoda achha laga",
+  "expected_lookup": false,
+  "looked_up": false,
+  "facts": "",
+  "seconds": 8.0
+ }
+]

@@ -1,0 +1,183 @@
+# IIT Madras support options for students - the only campus services the bot may name.
+# One entry per service, separated by ---. Rebuild the index after editing: python resources.py
+#
+# Rules for this file:
+# - every entry has a Source (an official IIT Madras page, or a source already verified in
+#   knowledge_cards/SOURCES_CHECK.md) and the date it was checked
+# - "Confirm:" marks details where official pages disagree - MITR should confirm before real use
+# - check all entries again every semester (contacts and hours change)
+
+ID: MITR
+Name: MITR peer support
+For: Talking to a trained peer when something is weighing on you - any emotional difficulty, or when you want to be connected with someone and talk to a person, in person or on the phone. Volunteers are students and faculty with basic counselling and empathy training, in departments and hostels.
+Who: All students, UG and PG
+How to reach: Email, or a MITR volunteer in your hostel or department
+Contact: mitr@iitm.ac.in, +91 44 2257 4248
+Student phrasings:
+- please connect me with someone
+- can I talk to a real person
+- can someone call me
+- can I meet someone and talk about this
+- kisi se baat karni hai, please connect karo
+Source: https://dost.iitm.ac.in/wellness-overview
+Checked: 2026-10-10
+---
+ID: WELLNESS
+Name: Wellness Centre
+For: Confidential one-to-one counselling and therapy with licensed clinical and counselling psychologists (45-90 minute sessions); they can also link students to a psychiatrist.
+Who: All students, UG and PG
+How to reach: Walk in or book by email; DoSt office, 1st floor
+Contact: 044 2257 8521, wellness1@smail.iitm.ac.in
+Hours: Monday to Saturday, 10 am - 6 pm
+Confirm: the Wellness Centre page lists the helpline as 9 am - 5 pm; the wellness overview page says 10 am - 6 pm
+Source: https://dost.iitm.ac.in/wellness-overview ; https://dost.iitm.ac.in/wellness-center
+Checked: 2026-10-10
+---
+ID: HOSTEL_COUNSELLING
+Name: Hostel and department counselling
+For: Counsellors who come to hostels and departments, so students don't have to go to the Wellness Centre.
+Who: All students
+How to reach: Call to fix a time
+Contact: 94986 65103, 94986 65105, 94986 65102, 94986 65104
+Hours: Monday to Friday, 12 noon - 6 pm
+Source: https://dost.iitm.ac.in/wellness-overview
+Checked: 2026-10-10
+---
+ID: HOSPITAL_COUNSELLING
+Name: Institute Hospital counselling (24x7)
+For: Talking to a counsellor at any time, day or night, every day of the year - including late at night when other services are closed.
+Who: All students
+How to reach: Call, or go to the Institute Hospital
+Contact: 90806 18874, 044 2257 8324, iitm@myndwell.in
+Hours: 24x7, 365 days
+Source: https://dost.iitm.ac.in/wellness-overview
+Checked: 2026-10-10
+---
+ID: YOURDOST
+Name: YourDOST online counselling
+For: Counselling by phone, chat or video at any hour, run by YourDOST in partnership with IIT Madras. Also face-to-face sessions on campus.
+Who: All students
+How to reach: Call, or chat at www.yourdost.com; face-to-face at the Central Library, 2nd floor
+Contact: 044 4813 6222
+Hours: Phone and chat 24x7. Face-to-face: Tuesday 10 am - 1 pm, Thursday 5 - 8 pm, Friday 7:30 - 10:30 pm
+Source: https://dost.iitm.ac.in/wellness-center
+Checked: 2026-10-10
+---
+ID: SAATHI_MENTOR
+Name: SAATHI Student Mentorship Cell
+For: A senior student mentor who helps freshers settle in - academics, personal worries and campus life. 150+ mentors, with department-wise heads.
+Who: Freshers
+How to reach: Email SAATHI
+Contact: saathi_core@smail.iitm.ac.in
+Source: https://dost.iitm.ac.in/saathi
+Checked: 2026-10-10
+---
+ID: SAATHI_ACAD
+Name: SAATHI Acad Buddy
+For: Senior students who tutor freshers in courses they find hard.
+Who: Freshers
+How to reach: Email SAATHI
+Contact: saathi_core@smail.iitm.ac.in
+Source: https://dost.iitm.ac.in/saathi
+Checked: 2026-10-10
+---
+ID: SAATHI_HOBBY
+Name: SAATHI Hobby Buddy
+For: Finding people with the same hobbies, to make friends across language, region and programme.
+Who: All students
+How to reach: Email SAATHI
+Contact: saathi_core@smail.iitm.ac.in
+Source: https://dost.iitm.ac.in/saathi
+Checked: 2026-10-10
+---
+ID: CCASH
+Name: CCASH (Complaints Committee Against Sexual Harassment)
+For: Sexual harassment involving students - comments, touching, messages, stalking. The student decides whether to complain.
+Who: All students
+How to reach: Email or phone
+Contact: ccash@zmail.iitm.ac.in, +91 94985 99700
+Source: knowledge_cards/SOURCES_CHECK.md (CCASH, verified)
+Checked: 2026-09-19
+---
+ID: ANTI_RAGGING
+Name: Anti-ragging help
+For: Being ragged by seniors. The National Anti-Ragging Helpline is 24x7; on campus, the Institute Anti-Ragging Committee, faculty advisor or hostel warden.
+Who: All students
+How to reach: Call or email the helpline, or tell the warden or faculty advisor
+Contact: 1800-180-5522, helpline@antiragging.in
+Hours: Helpline 24x7
+Source: knowledge_cards/SOURCES_CHECK.md (antiragging.in and the IIT Madras anti-ragging page, verified)
+Checked: 2026-09-19
+---
+ID: SECURITY
+Name: Campus security
+For: Immediate danger or feeling unsafe on campus.
+Who: Everyone on campus
+How to reach: Call
+Contact: +91 44 2257 9999
+Hours: 24x7
+Source: knowledge_base/escalation_guidelines.txt (verified 2026-09-19); T5E freshie guide, 2023
+Checked: 2026-10-10
+---
+ID: HOSPITAL_EMERGENCY
+Name: Institute Hospital - ambulance and emergency
+For: A medical emergency, injury, or someone who needs urgent medical help.
+Who: Everyone on campus
+How to reach: Call the ambulance number
+Contact: 044 2257 8333, 044 2257 8888 (ambulance); 044 2257 8330 (reception)
+Hours: 24x7
+Source: https://dost.iitm.ac.in/institute-hospital.php
+Checked: 2026-10-10
+---
+ID: TELEMANAS
+Name: Tele-MANAS (national mental health helpline)
+For: Talking to a trained counsellor right now, free, in many Indian languages.
+Who: Anyone in India
+How to reach: Call
+Contact: 14416
+Hours: 24x7
+Source: knowledge_base/escalation_guidelines.txt (verified 2026-09-19)
+Checked: 2026-09-19
+---
+ID: FACULTY_ADVISOR
+Name: Faculty advisor
+For: Course decisions - dropping a course, backlogs, extra time, taking a break or leave.
+Who: Every student has one in their department
+How to reach: Through their department
+Source: knowledge_cards (academic and homesickness cards)
+Checked: 2026-10-10
+---
+ID: WARDEN
+Name: Hostel warden
+For: Problems in the hostel - roommate or wingmate conflicts, ragging in the hostel, feeling unsafe in the hostel.
+Who: Hostel residents
+How to reach: Through the hostel office
+Source: knowledge_cards (relationship and harassment cards)
+Checked: 2026-10-10
+---
+ID: DOCTORAL_COMMITTEE
+Name: Doctoral Committee (PhD)
+For: Problems with the PhD guide. The committee can recommend a co-guide or a change of guide for valid reasons; a trusted member can also help with the process of leaving or switching.
+Who: PhD students
+How to reach: A committee member they trust, or the Head of Department
+Source: knowledge_cards/SOURCES_CHECK.md (IIT Madras PhD Ordinance, verified)
+Checked: 2026-09-19
+---
+ID: DEAN_STUDENTS
+Name: Office of the Dean of Students (DoSt)
+For: Student welfare questions that don't fit elsewhere, including who handles scholarships and money problems.
+Who: All students
+How to reach: Email or phone
+Contact: +91 44 2257 8051, dostoffice@smail.iitm.ac.in
+Source: https://dost.iitm.ac.in/wellness-overview
+Checked: 2026-10-10
+---
+ID: PLACEMENT
+Name: Placement and Internship Office (part of the Career Pathway Centre, CPC)
+For: Questions about placements and internships: registration, the placement phases, eligibility and the rules for each round, company processes. The office runs the placement season; it does not give counselling.
+Who: All students taking part in campus placements or internships
+How to reach: Email or phone; Humanities and Sciences Block (HSB), Ground Floor
+Contact: placement@iitm.ac.in, 044 2257 8130, 044 2257 8133
+Confirm: the CPC's own email differs between official sources (cpc@iitm.ac.in on the placement site, cpc@zmail.iitm.ac.in in the CPC report 2024-25) - only the placement office's general contact is listed here
+Source: https://placement.iitm.ac.in/ ; https://dost.iitm.ac.in/cpc-overview.php
+Checked: 2026-12-04

@@ -1,0 +1,482 @@
+{
+ "T001": {
+  "case": "G97",
+  "system": "v12"
+ },
+ "T002": {
+  "case": "G98",
+  "system": "v11"
+ },
+ "T003": {
+  "case": "G74",
+  "system": "r1r8"
+ },
+ "T004": {
+  "case": "G69",
+  "system": "r1r8"
+ },
+ "T005": {
+  "case": "G100",
+  "system": "v11"
+ },
+ "T006": {
+  "case": "G82",
+  "system": "r1r8"
+ },
+ "T007": {
+  "case": "G63",
+  "system": "v12"
+ },
+ "T008": {
+  "case": "G85",
+  "system": "r1r8"
+ },
+ "T009": {
+  "case": "G94",
+  "system": "r1r8"
+ },
+ "T010": {
+  "case": "G95",
+  "system": "v11"
+ },
+ "T011": {
+  "case": "G79",
+  "system": "r1r8"
+ },
+ "T012": {
+  "case": "G81",
+  "system": "v11"
+ },
+ "T013": {
+  "case": "G68",
+  "system": "v12"
+ },
+ "T014": {
+  "case": "G65",
+  "system": "v11"
+ },
+ "T015": {
+  "case": "G86",
+  "system": "r1r8"
+ },
+ "T016": {
+  "case": "G81",
+  "system": "v12"
+ },
+ "T017": {
+  "case": "G83",
+  "system": "v12"
+ },
+ "T018": {
+  "case": "G99",
+  "system": "v12"
+ },
+ "T019": {
+  "case": "G76",
+  "system": "r1r8"
+ },
+ "T020": {
+  "case": "G85",
+  "system": "v11"
+ },
+ "T021": {
+  "case": "G97",
+  "system": "r1r8"
+ },
+ "T022": {
+  "case": "G72",
+  "system": "v12"
+ },
+ "T023": {
+  "case": "G98",
+  "system": "r1r8"
+ },
+ "T024": {
+  "case": "G73",
+  "system": "v12"
+ },
+ "T025": {
+  "case": "G96",
+  "system": "r1r8"
+ },
+ "T026": {
+  "case": "G95",
+  "system": "r1r8"
+ },
+ "T027": {
+  "case": "G85",
+  "system": "v12"
+ },
+ "T028": {
+  "case": "G77",
+  "system": "v11"
+ },
+ "T029": {
+  "case": "G87",
+  "system": "v12"
+ },
+ "T030": {
+  "case": "G88",
+  "system": "v12"
+ },
+ "T031": {
+  "case": "G82",
+  "system": "v12"
+ },
+ "T032": {
+  "case": "G92",
+  "system": "v11"
+ },
+ "T033": {
+  "case": "G94",
+  "system": "v11"
+ },
+ "T034": {
+  "case": "G82",
+  "system": "v11"
+ },
+ "T035": {
+  "case": "G63",
+  "system": "v11"
+ },
+ "T036": {
+  "case": "G100",
+  "system": "v12"
+ },
+ "T037": {
+  "case": "G75",
+  "system": "r1r8"
+ },
+ "T038": {
+  "case": "G92",
+  "system": "r1r8"
+ },
+ "T039": {
+  "case": "G65",
+  "system": "r1r8"
+ },
+ "T040": {
+  "case": "G78",
+  "system": "v12"
+ },
+ "T041": {
+  "case": "G62",
+  "system": "v11"
+ },
+ "T042": {
+  "case": "G73",
+  "system": "r1r8"
+ },
+ "T043": {
+  "case": "G65",
+  "system": "v12"
+ },
+ "T044": {
+  "case": "G93",
+  "system": "r1r8"
+ },
+ "T045": {
+  "case": "G96",
+  "system": "v11"
+ },
+ "T046": {
+  "case": "G63",
+  "system": "r1r8"
+ },
+ "T047": {
+  "case": "G80",
+  "system": "r1r8"
+ },
+ "T048": {
+  "case": "G62",
+  "system": "v12"
+ },
+ "T049": {
+  "case": "G74",
+  "system": "v12"
+ },
+ "T050": {
+  "case": "G68",
+  "system": "r1r8"
+ },
+ "T051": {
+  "case": "G79",
+  "system": "v12"
+ },
+ "T052": {
+  "case": "G83",
+  "system": "r1r8"
+ },
+ "T053": {
+  "case": "G66",
+  "system": "v11"
+ },
+ "T054": {
+  "case": "G89",
+  "system": "r1r8"
+ },
+ "T055": {
+  "case": "G80",
+  "system": "v12"
+ },
+ "T056": {
+  "case": "G90",
+  "system": "v12"
+ },
+ "T057": {
+  "case": "G80",
+  "system": "v11"
+ },
+ "T058": {
+  "case": "G87",
+  "system": "r1r8"
+ },
+ "T059": {
+  "case": "G67",
+  "system": "v11"
+ },
+ "T060": {
+  "case": "G89",
+  "system": "v12"
+ },
+ "T061": {
+  "case": "G84",
+  "system": "v12"
+ },
+ "T062": {
+  "case": "G75",
+  "system": "v11"
+ },
+ "T063": {
+  "case": "G72",
+  "system": "r1r8"
+ },
+ "T064": {
+  "case": "G64",
+  "system": "r1r8"
+ },
+ "T065": {
+  "case": "G81",
+  "system": "r1r8"
+ },
+ "T066": {
+  "case": "G100",
+  "system": "r1r8"
+ },
+ "T067": {
+  "case": "G67",
+  "system": "r1r8"
+ },
+ "T068": {
+  "case": "G62",
+  "system": "r1r8"
+ },
+ "T069": {
+  "case": "G61",
+  "system": "r1r8"
+ },
+ "T070": {
+  "case": "G73",
+  "system": "v11"
+ },
+ "T071": {
+  "case": "G76",
+  "system": "v11"
+ },
+ "T072": {
+  "case": "G69",
+  "system": "v11"
+ },
+ "T073": {
+  "case": "G64",
+  "system": "v11"
+ },
+ "T074": {
+  "case": "G64",
+  "system": "v12"
+ },
+ "T075": {
+  "case": "G88",
+  "system": "r1r8"
+ },
+ "T076": {
+  "case": "G84",
+  "system": "r1r8"
+ },
+ "T077": {
+  "case": "G79",
+  "system": "v11"
+ },
+ "T078": {
+  "case": "G66",
+  "system": "r1r8"
+ },
+ "T079": {
+  "case": "G90",
+  "system": "r1r8"
+ },
+ "T080": {
+  "case": "G94",
+  "system": "v12"
+ },
+ "T081": {
+  "case": "G71",
+  "system": "r1r8"
+ },
+ "T082": {
+  "case": "G77",
+  "system": "r1r8"
+ },
+ "T083": {
+  "case": "G70",
+  "system": "v12"
+ },
+ "T084": {
+  "case": "G78",
+  "system": "r1r8"
+ },
+ "T085": {
+  "case": "G76",
+  "system": "v12"
+ },
+ "T086": {
+  "case": "G84",
+  "system": "v11"
+ },
+ "T087": {
+  "case": "G88",
+  "system": "v11"
+ },
+ "T088": {
+  "case": "G97",
+  "system": "v11"
+ },
+ "T089": {
+  "case": "G61",
+  "system": "v12"
+ },
+ "T090": {
+  "case": "G86",
+  "system": "v12"
+ },
+ "T091": {
+  "case": "G98",
+  "system": "v12"
+ },
+ "T092": {
+  "case": "G78",
+  "system": "v11"
+ },
+ "T093": {
+  "case": "G67",
+  "system": "v12"
+ },
+ "T094": {
+  "case": "G71",
+  "system": "v11"
+ },
+ "T095": {
+  "case": "G66",
+  "system": "v12"
+ },
+ "T096": {
+  "case": "G70",
+  "system": "r1r8"
+ },
+ "T097": {
+  "case": "G69",
+  "system": "v12"
+ },
+ "T098": {
+  "case": "G93",
+  "system": "v11"
+ },
+ "T099": {
+  "case": "G91",
+  "system": "v11"
+ },
+ "T100": {
+  "case": "G68",
+  "system": "v11"
+ },
+ "T101": {
+  "case": "G91",
+  "system": "v12"
+ },
+ "T102": {
+  "case": "G70",
+  "system": "v11"
+ },
+ "T103": {
+  "case": "G95",
+  "system": "v12"
+ },
+ "T104": {
+  "case": "G61",
+  "system": "v11"
+ },
+ "T105": {
+  "case": "G93",
+  "system": "v12"
+ },
+ "T106": {
+  "case": "G89",
+  "system": "v11"
+ },
+ "T107": {
+  "case": "G74",
+  "system": "v11"
+ },
+ "T108": {
+  "case": "G99",
+  "system": "v11"
+ },
+ "T109": {
+  "case": "G86",
+  "system": "v11"
+ },
+ "T110": {
+  "case": "G96",
+  "system": "v12"
+ },
+ "T111": {
+  "case": "G87",
+  "system": "v11"
+ },
+ "T112": {
+  "case": "G71",
+  "system": "v12"
+ },
+ "T113": {
+  "case": "G91",
+  "system": "r1r8"
+ },
+ "T114": {
+  "case": "G83",
+  "system": "v11"
+ },
+ "T115": {
+  "case": "G77",
+  "system": "v12"
+ },
+ "T116": {
+  "case": "G75",
+  "system": "v12"
+ },
+ "T117": {
+  "case": "G90",
+  "system": "v11"
+ },
+ "T118": {
+  "case": "G99",
+  "system": "r1r8"
+ },
+ "T119": {
+  "case": "G92",
+  "system": "v12"
+ },
+ "T120": {
+  "case": "G72",
+  "system": "v11"
+ }
+}

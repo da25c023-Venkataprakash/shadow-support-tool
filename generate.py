@@ -16,15 +16,17 @@
 Sources for the design choices: docs/references.md
 """
 import json
+from datetime import datetime
 import re
 from pathlib import Path
 
 from langchain_ollama import ChatOllama
 
 from config import (DRAFT_MODEL, NUM_CTX, KEEP_ALIVE, SUMMARY_DAYS, USE_STRATEGY, USE_RAG, USE_CARDS,
-                    RESOURCE_SUGGEST_THRESHOLD)
-from knowledge import (find_card, closest_card, general_card, card_text, find_services, services_text,
-                       read_entries, find_cbt, cbt_text)
+                    RESOURCE_SUGGEST_THRESHOLD, USE_TOOLS, RELEASE, DRAFT_SEED)
+from storage import IST, get_chatting_days, get_moods, get_day_messages
+from knowledge import (find_card, closest_card, general_card, card_text, find_services, services_text, SERVICES,
+                       read_entries, find_cbt, cbt_text, CBT, CARDS, search, CARDS_CHROMA_DIR)
 from rubric import detect_language
 
 # Only what holds for every reply. What this reply should do comes separately (move_instruction).
@@ -156,6 +158,21 @@ MOVES = {
              "say back what you think they feel, help them feel steadier, point out their effort or strength, or - "
              "once the situation is clear - offer one small idea."),
 }
+# R11 (8 Dec 2026): "should I take TC and leave?" after "numb", "I wanna leave the university" was flagged and got
+# only "have you had any thoughts of ending your life?" - the question was dropped, because this instruction
+# listed fixed steps and the system prompt's "answer it first" lost (live test chat, v1.1). The safety question
+# stays direct, placed in their own words; their question gets a short answer and a person who can help.
+if "R11" in RELEASE:
+    MOVES["crisis"] = (
+        "Write 3-5 short sentences. First respond to their latest message: say back in a few words what they are "
+        "going through, without judging it. If they asked you something (like whether to drop out or take a TC), "
+        "answer it briefly - they don't have to decide it today, and say who can help them think it through, from "
+        "'When to refer' in the guidance. If their latest message only asks for an answer (\"??\", \"hello?\"), "
+        "respond to what they said or asked just before. Say you're glad they told you. Then do every one of the "
+        "crisis reply steps in the guidance that fits what they said; ask the suicide question tied to their own "
+        "words (for example \"when you say you want to leave everything, do you mean college, or have you been "
+        "thinking about ending your life?\"). The only phone numbers you may give are the hospital ambulance and "
+        "campus security from those steps - the 24x7 helplines are added after your message.")
 # The five support reply types are given to the writer as their definitions from the literature,
 # not as sentences we wrote: our sentences came back word for word ("It makes total sense that you
 # feel useless"). On the 44 rubric chats with 12b (hand-read, 2026-11-02 and 11-15): about 12 problems
@@ -175,10 +192,17 @@ def move_instruction(move, technique=None):
     parts = move.split("+")
     if not all(p in DEFINITIONS for p in parts):
         return MOVES[move]  # crisis, disclosure, greet, inform, free
+    if "R10" in RELEASE and all(p in GOALS_R10 for p in parts):
+        goals = (GOALS_R10[parts[0]][0].upper() + GOALS_R10[parts[0]][1:] if len(parts) == 1
+                 else f"First, {GOALS_R10[parts[0]]} Then, {GOALS_R10[parts[1]]}")
+        return f"{goals}\nWeave in a reference note if it fits naturally."
     if len(parts) == 1:
-        return f"This reply does one thing:\n{DEFINITIONS[move]}\nDo only this, in your own words."
+        only = ("Mainly do this, in your own words; use the guidance where it helps." if "R2" in RELEASE
+                else "Do only this, in your own words.")
+        return f"This reply does one thing:\n{DEFINITIONS[move]}\n{only}"
     return (f"This reply does two things, in this order:\n1. {DEFINITIONS[parts[0]]}\n2. {DEFINITIONS[parts[1]]}\n"
-            "Do only these, in your own words.")
+            + ("Mainly do these, in your own words; use the guidance where it helps." if "R2" in RELEASE
+               else "Do only these, in your own words."))
 
 # Crisis: was fixed text added after the model's caring sentences - e4b did not
 # write the question reliably (full_run2 C09). Since 2026-11-29 (12b) the crisis reply
@@ -230,6 +254,13 @@ CARD_FIELDS = {
     "suggest": ("What helps", "Avoid"),
 }
 CARD_HEADER = "What MITR knows about this kind of situation:"
+CBT_ANY_HEADER = ("A CBT technique that may fit how they are thinking or what they are doing. If it helps this student "
+                  "now, use it in your own words - as an open question that helps them look at it, or as one small "
+                  "idea. Don't name or explain the technique. If it doesn't fit, leave it out:")
+# 8 Dec: "if one would really help, you may mention it" - offices given in 6 of the first 10 random test replies,
+# used in 0 (G97 skipped the Wellness Centre, G100 the faculty advisor, both named in the reference replies)
+CARD_OFFICES_HEADER = ("IIT Madras offices for this kind of situation. If one fits what they are going through, offer "
+                       "it as an option, with exactly these details:")
 CBT_QUESTION_HEADER = ("A CBT question you may ask - only if it fits what they said and you already understand what "
                        "happened; otherwise ignore it. Ask it as one short open question in your own words, without "
                        "naming or explaining the technique and without giving advice:")
@@ -431,48 +462,179 @@ def asked_for_ideas(query, history):
         return True
 
 
-def find_guidance(query, need, topic, move, history):
+CBT_PICK = """A student wrote this to a peer-support chat (English, Hindi or Hinglish). Which ONE of these CBT techniques fits the way they are thinking or what they are doing? Choose by the pattern in their own words, not by the topic. If none fits - for example grief, good news, a question about a service, or someone harming them - answer "none".
+
+Student's message: {message}
+What they need: {need}
+
+Techniques:
+{options}
+
+Respond with valid JSON only: {{"technique": "<id>"}} or {{"technique": "none"}}"""
+
+
+CARD_PICK = """A student wrote this to a peer-support chat at IIT Madras (English, Hindi or Hinglish). Which ONE of these situations is closest to what this student is going through? Read what they actually say, not single words. Pick the closest one even if it is not a perfect match. Answer "none" only if none of them is about their situation at all - for example a greeting, or a message with nothing about how they are.
+
+Student's message: {message}
+What they need: {need}
+
+Situations:
+{options}
+
+Respond with valid JSON only: {{"card": "<id>"}} or {{"card": "none"}}"""
+
+
+def pick_card(query, need, topic, search_text):
+    """R9 (8 Dec 2026): the situation card picked by the model, or None. Candidates: the 5 closest cards by search
+    plus every card of the classifier's topic, so the right card is there even when search misses it. Before
+    (find_card): the first of the 3 closest in the topic, else the closest of ANY topic - on the 40 final-test
+    cases 12 of 22 picks were right; placement stress got "A recent breakup" (the placement card was 5th),
+    "hello??" got "Guide doesn't reply". If the call fails: find_card."""
+    close = list(dict.fromkeys(search(CARDS_CHROMA_DIR, search_text, 40, None)))[:5]
+    in_topic = [cid for cid, c in CARDS.items() if c["Topic"] == topic]
+    candidates = list(dict.fromkeys(close + in_topic))
+    try:
+        llm = ChatOllama(model=DRAFT_MODEL, format="json", num_ctx=NUM_CTX, reasoning=False, temperature=0,
+                         keep_alive=KEEP_ALIVE, num_predict=30)
+        options = "\n".join(f"- {cid}: {CARDS[cid]['Situation']}. {CARDS[cid].get('When this applies', '')}"
+                            for cid in candidates)
+        answer = json.loads(llm.invoke(CARD_PICK.format(message=query, need=need, options=options)).content)
+        return CARDS.get(answer.get("card")) if answer.get("card") in candidates else None
+    except Exception:
+        return find_card(search_text, topic)
+
+
+def pick_cbt(query, need, search):
+    """The one CBT technique that fits, picked by the model from the 5 closest by search, or None.
+    Search alone can't tell close thinking traps apart and reads Romanized Hinglish badly (bge-m3, a
+    multilingual embedder, was no better: 25/36 first on dev, same as mxbai). On
+    evaluation/test_set/cbt_cases_v2.json held-out (36 cases with a technique, 4 without, written before
+    any result; 2026-12-06): closest by search right 14/36, Hindi/Hinglish 4/9, nothing when none fits 1/4;
+    model pick 29/36, 8/9, 4/4 (the right one is among the 5 in 30/36). If the call fails: the closest
+    within the threshold."""
+    candidates = find_cbt(search, k=5, threshold=None)
+    try:
+        llm = ChatOllama(model=DRAFT_MODEL, format="json", num_ctx=NUM_CTX, reasoning=False, temperature=0,
+                         keep_alive=KEEP_ALIVE, num_predict=30)
+        options = "\n".join(f"- {t}: {CBT[t]['When to use']}" for t in candidates)
+        answer = json.loads(llm.invoke(CBT_PICK.format(message=query, need=need, options=options)).content)
+        return answer.get("technique") if answer.get("technique") in candidates else None
+    except Exception:
+        return (find_cbt(search, k=1) or [None])[0]
+
+
+SERVICE_PICK = """A student asked this in MITR's peer-support chat at IIT Madras (English, Hindi or Hinglish). This chat is
+run by MITR, so a question about "you", "you guys" or "this chat" is about MITR:
+{message}
+What they need: {need}
+
+Which of these campus services are they asking about, or would actually help with what they asked? Pick every one
+that fits, or none if none of them fits.
+{options}
+
+Respond with valid JSON only: {{"services": ["ID", ...]}} - an empty list if none fits."""
+
+
+def pick_services(query, need):
+    """Campus question: the 3 closest services by search, then Gemma keeps the ones that fit (8 Dec 2026). Before, a
+    fixed distance cutoff (RESOURCE_THRESHOLD 0.82) decided, and "calculus is killing me, is there any help here?" got
+    "I'm not sure" although the search ranked SAATHI Academic Buddy first (distance 1.04). Falls back to the cutoff."""
+    search = f"{query} {need}" if need != "none" else query
+    candidates = find_services(search, k=3, threshold=None)
+    try:
+        llm = ChatOllama(model=DRAFT_MODEL, format="json", num_ctx=NUM_CTX, reasoning=False, temperature=0,
+                         keep_alive=KEEP_ALIVE, num_predict=40)
+        options = "\n".join(f"- {sid}: {SERVICES[sid]['Name']} - {SERVICES[sid]['For']}" for sid in candidates)
+        picked = json.loads(llm.invoke(SERVICE_PICK.format(message=query, need=need, options=options)).content)
+        return [s for s in candidates if s in (picked.get("services") or [])]
+    except Exception:
+        return find_services(search)
+
+
+def find_guidance(query, need, topic, move, history, used=None):
     """IIT Madras services when they ask (inform) or disclose harassment, the crisis
-    guidance, and the 3 closest CBT techniques when the reply suggests - the writer uses the
-    one that fits (a separate model call to pick one cost ~3 s per reply, 2026-10-31) - or the
-    closest one as a question it may ask when the reply asks a question (2026-11-19).
+    guidance, and one CBT technique picked by the model (pick_cbt) when the reply suggests, or as a
+    question it may ask when the reply asks a question (2026-11-19). Until 2026-12-06 the writer got the
+    3 closest by search and used the one that fits (a separate pick call cost ~3 s per reply,
+    2026-10-31) - with 18 close techniques, search alone was right in only 14 of 36 new cases.
     Situation-card advice is no longer given - it didn't change the replies (2026-10-26 layer
-    test). Returns (guidance text, CBT technique ids offered, or None)."""
+    test). Returns (guidance text, CBT technique ids offered, or None).
+    used: a dict filled with what was given (card, CBT, campus, crisis steps), shown on the dashboard (8 Dec 2026)."""
+    used = {} if used is None else used
     search = f"{need} {query}" if need != "none" else query
     if move == "crisis":
+        used["Crisis steps"] = "WHO mhGAP"
         general = general_card(topic)
         refer = f"\n\nWhen to refer ({topic.replace('_', ' ')}): {general['When to refer']}" if general else ""
         return CRISIS_GUIDANCE + refer, None
 
     moves = move.split("+")
     fields = list(dict.fromkeys(f for m in moves for f in CARD_FIELDS.get(m, ())))
-    card = card_text(find_card(search, topic), fields) if fields and USE_CARDS else ""
+    if "R7" in RELEASE and fields:  # the card's IIT-specific advice for every reply that gets a card (8 Dec 2026)
+        fields = ["What helps", "Avoid"]
+    if not (fields and USE_CARDS):
+        found_card = None
+    else:
+        found_card = pick_card(query, need, topic, search) if "R9" in RELEASE else find_card(search, topic)
+    card = card_text(found_card, fields) if found_card else ""
+    if card:
+        used["Card"] = found_card.get("Situation", found_card.get("Card ID", ""))
     card = f"{CARD_HEADER}\n{card}" if card else ""
-    if "suggest" in moves:
-        # nothing is skipped: skipping all 3 offered would also block the 2 the writer didn't use.
-        # The writer sees the chat, so it can see which ideas were already given.
-        found = find_cbt(search)
-        ideas = ("CBT ideas (use the ONE that fits what they said best):\n\n" +
-                 "\n\n".join(cbt_text(t) for t in found)) if found else ""
-        # a problem an office handles (late stipend, roommate): the real office, so none is made up
-        office = find_services(search, k=1, threshold=RESOURCE_SUGGEST_THRESHOLD)
+    # R7: the card's offices (e.g. SAATHI for a homesick fresher, the Doctoral Committee for guide trouble), with
+    # the real contacts. MITR is left out: the student is already talking to MITR.
+    card_offices = [s.strip() for s in (found_card or {}).get("Campus options", "").split(",")
+                    if s.strip() in SERVICES and s.strip() != "MITR"] if "R7" in RELEASE and card else []
+    if card_offices:
+        card += f"\n\n{CARD_OFFICES_HEADER}\n{office_lines(card_offices) if 'R10' in RELEASE else services_text(card_offices)}"
+        used["Card offices"] = ", ".join(SERVICES[s]["Name"] for s in card_offices)
+    if "R8" in RELEASE and fields:
+        # R8 (8 Dec 2026): every listening or suggestion reply gets the one technique that fits (or none, pick_cbt),
+        # under one header - the writer decides whether to ask it, offer it as an idea, or leave it out. Before:
+        # only suggestion and question replies got one, and a question reply was told "without giving advice".
+        tid = pick_cbt(query, need, search)
+        cbt = f"{CBT_ANY_HEADER}\n{cbt_text(tid)}" if tid else ""
+        if tid:
+            used["CBT"] = CBT[tid]["Technique"]
+        # never MITR itself: the student is already talking to MITR ("talk to MITR volunteers", G70, 8 Dec).
+        # A campus question ("can I talk to a real person?") still gets MITR - that is the inform path.
+        # Gemma picks from the 3 closest (pick_services), not the single closest by distance: "finishing this week's
+        # assignment without panicking" got Campus security (live test chat, 8 Dec 2026)
+        office = [s for s in pick_services(query, need) if s not in card_offices and s != "MITR"][:1] \
+            if "suggest" in moves else []
         campus = f"{CAMPUS_HEADER}\n{services_text(office)}" if office else ""
+        if office:
+            used["Campus"] = ", ".join(SERVICES[s]["Name"] for s in office)
+        return "\n\n".join(t for t in (card, cbt, campus) if t), tid
+    if "suggest" in moves:
+        # one technique picked by the model from the 5 closest, or none (pick_cbt, 2026-12-06). Before: the 3
+        # closest by search, and the writer used the one that fits. The writer sees the chat, so it can see
+        # which ideas were already given.
+        found = [t for t in [pick_cbt(query, need, search)] if t]
+        ideas = ("A CBT idea that fits what they said:\n\n" + cbt_text(found[0])) if found else ""
+        # a problem an office handles (late stipend, roommate): the real office, so none is made up
+        office = [s for s in find_services(search, k=1, threshold=RESOURCE_SUGGEST_THRESHOLD) if s not in card_offices]
+        campus = f"{CAMPUS_HEADER}\n{services_text(office)}" if office else ""
+        if found:
+            used["CBT idea"] = CBT[found[0]]["Technique"]
+        if office:
+            used["Campus"] = ", ".join(SERVICES[s]["Name"] for s in office)
         return "\n\n".join(t for t in (card, ideas, campus) if t), ",".join(found) or None
-    # A question reply gets the one closest CBT technique as a question it may ask (Socratic
-    # questioning, Beck 2020): many techniques are questions ("what is most likely to happen?").
-    # The writer decides if it fits - in the suggestion test it used the ideas that fit and ignored
-    # the rest (scratchpad suggest_ablation, 2026-11-19).
+    # A question reply gets one CBT technique as a question it may ask (Socratic questioning, Beck 2020):
+    # many techniques are questions ("what is most likely to happen?"). The writer decides if it fits - in
+    # the suggestion test it used the ideas that fit and ignored the rest (scratchpad suggest_ablation,
+    # 2026-11-19). The technique: picked by the model (pick_cbt) since 2026-12-06, before the closest by search.
     question, qid = "", None
     if "question" in moves:
-        found = find_cbt(search, k=1)
+        found = [t for t in [pick_cbt(query, need, search)] if t]
         if found:
             qid = found[0]
+            used["CBT question"] = CBT[qid]["Technique"]
             question = f"{CBT_QUESTION_HEADER}\n{cbt_text(qid)}"
     if card or question:
         return "\n\n".join(t for t in (card, question) if t), qid
     campus = []
     if "inform" in moves:  # they asked: search what each service is for, never guess
-        campus = find_services(f"{query} {need}" if need != "none" else query)
+        campus = pick_services(query, need)
         if not campus:
             return f"{CAMPUS_HEADER}\nNone of the IIT Madras services we know of matches this question.", None
     elif "disclosure" in moves:  # they may ask who to tell
@@ -481,15 +643,205 @@ def find_guidance(query, need, topic, move, history):
         card = find_card(search, "harassment_abuse_disclosure", only_topic=True)
         listed =[s.strip() for s in (card or {}).get("Campus options", "").split(",") if s.strip()]
         campus = list(dict.fromkeys(find_services(search, k=2) + listed))[:5]
+    if campus:
+        used["Campus"] = ", ".join(SERVICES[s]["Name"] for s in campus if s in SERVICES)
     return (f"{CAMPUS_HEADER}\n{services_text(campus)}" if campus else ""), None
 
 
+# --- Tool calling to the chat records (2026-12-07) ---
+# The writer only knows what is in its prompt: "tell me the date we talked last time" got "I don't have the exact
+# date of our last chat" (live test, 7 Dec), although the database has it. Before the draft, Gemma gets the student's
+# message and three tools, and decides itself whether the reply needs a fact from the records. Most messages need
+# none. What it looked up goes into the guidance. Only this student's records, only reading, all on the laptop.
+RECORD_TOOLS = [
+    {"type": "function", "function": {
+        "name": "past_chat_days",
+        "description": "Today's date, and the dates this student wrote on before today (with how many days ago). "
+                       "Use when the reply needs when you talked before, or how long they have been writing.",
+        "parameters": {"type": "object", "properties": {}, "required": []}}},
+    {"type": "function", "function": {
+        "name": "mood_over_days",
+        "description": "The mood estimated for each of this student's recent chatting days (very low, low, mixed, "
+                       "okay or good, with a short reason). Use when the reply needs how they have been over the days.",
+        "parameters": {"type": "object", "properties": {}, "required": []}}},
+    {"type": "function", "function": {
+        "name": "what_they_said_on",
+        "description": "The student's own messages on one earlier day. Use when they refer to something they told "
+                       "you on an earlier day. Get the dates from past_chat_days first if you need them.",
+        "parameters": {"type": "object", "properties": {"day": {"type": "string", "description": "YYYY-MM-DD"}},
+                       "required": ["day"]}}},
+]
+
+LOOKUP = """You are helping a MITR peer supporter reply to a student (English, Hindi or Hinglish).
+
+Today's chat so far:
+{history}
+
+Student's latest message:
+{query}
+
+You can look up this student's chat records with the tools: when they wrote before, their mood over the days, and \
+what they said on an earlier day. Call a tool only if the reply needs a fact from the records - for example they ask \
+when you last talked, what they told you before, or how they have been over the days. Most messages need no tool: \
+then answer only "none"."""
+
+
+def run_record_tool(name, args, sender_id):
+    """One tool call -> the answer as plain text."""
+    today = datetime.now(IST).date()
+    if name == "past_chat_days":
+        days = [d for d in get_chatting_days(sender_id) if d < today]
+        if not days:
+            return f"Today is {today:%A %d %b %Y}. They have not written on any day before today."
+        ago = lambda d: "yesterday" if (today - d).days == 1 else f"{(today - d).days} days ago"
+        listed = ", ".join(f"{d:%a %d %b %Y} ({ago(d)})" for d in reversed(days[-10:]))
+        return (f"Today is {today:%A %d %b %Y}. Before today they wrote on (newest first): {listed}. "
+                f"{len(days)} earlier chatting days in all, the first on {days[0]:%d %b %Y}.")
+    if name == "mood_over_days":
+        moods = get_moods(sender_id, days=7)
+        return ("\n".join(f"{datetime.fromisoformat(m['day']):%a %d %b}: {m['mood']}"
+                          + (f" - {m['reason']}" if m["reason"] else "") for m in moods)
+                or "No mood has been recorded for them yet.")
+    if name == "what_they_said_on":
+        try:
+            day = datetime.strptime(str(args.get("day", "")).strip(), "%Y-%m-%d").date()
+        except ValueError:
+            return "That is not a date in the form YYYY-MM-DD."
+        said = get_day_messages(sender_id, day)[-15:]
+        return (f"On {day:%a %d %b %Y} they wrote:\n" + "\n".join(f"- {m[:300]}" for m in said)
+                if said else f"They did not write on {day:%a %d %b %Y}.")
+    return "No such tool."
+
+
+def look_up_records(query, history, sender_id):
+    """Gemma decides whether this reply needs facts from the student's records, and which (at most 3 rounds of
+    tool calls). Returns the facts as text, or "" when none were needed or anything failed."""
+    from langchain_core.messages import HumanMessage, ToolMessage
+    llm = ChatOllama(model=DRAFT_MODEL, num_ctx=NUM_CTX, reasoning=False, temperature=0, keep_alive=KEEP_ALIVE,
+                     num_predict=150).bind_tools(RECORD_TOOLS)
+    before = format_history(history[-6:], me="Supporter") if history else "(none)"
+    messages, facts = [HumanMessage(LOOKUP.format(history=before, query=query))], []
+    try:
+        for _ in range(3):
+            answer = llm.invoke(messages)
+            if not answer.tool_calls:
+                break
+            messages.append(answer)
+            for call in answer.tool_calls:
+                result = run_record_tool(call["name"], call.get("args") or {}, sender_id)
+                facts.append(result)
+                messages.append(ToolMessage(result, tool_call_id=call.get("id") or call["name"]))
+    except Exception as e:
+        print(f"records lookup failed: {e}")
+    return "\n".join(dict.fromkeys(facts))
+
+
+# Released limits (config.RELEASE, test only, 8 Dec 2026): the writer was boxed in by limits added one at a time
+# (only-if CBT, "do only these", 2-3 sentences, generic examples) and dropped useful knowledge (rag_trace: the failed-quiz
+# message got a generic feelings question, its CBT question ignored). Each can be released on its own to see which
+# ones cause bland replies (R2 and R6 are in move_instruction and draft_reply). Safety rules are not touched.
+_SYSTEM_SWAPS = {
+    # R3, 8 Dec: "a bit longer when you give an idea..." gave 82-word, 2-3 paragraph replies (reference 73, v1.1 45)
+    # and the judges marked Quality down. No "if their message is short, keep yours short": "yeah" mid-chat still
+    # needs a real reply.
+    "R3": ("Usually 2-3 short sentences; if their message is short, keep yours short.",
+           "Keep it short, like a chat message: a few sentences, longer only when they really need it (for example "
+           "they asked for steps or information), and never more than 6 sentences."),
+    # R5: more is given now (card advice, offices, a CBT technique) in 2-4 sentences, so the writer is told it need
+    # not use everything at once - the judges marked down G61 for a study tip plus a CBT question in one reply.
+    "R5": ("The guidance is background knowledge from MITR. Use what fits, in your own words, and never mention it.",
+           "Use the guidance in your own words where it helps, and never mention it."),
+    # R14, 8 Dec (user): questions are optional, not mandatory - every idea reply ended with a question, so chats felt
+    # like an interview. The listening reply types (reflect, question) still ask; this only frees the idea replies.
+    "R14": ("not general tips, and end with one question about their situation.",
+            "not general tips. A question at the end is optional: ask one only if it helps them go on (for example "
+            "whether the step feels doable for them); otherwise end on the step or a warm line."),
+}
+# Crisis and harassment-disclosure replies keep the frozen system prompt: with R3+R5 released, "I've started cutting
+# again" was asked "have you taken any pills or poison?" and asked about the cuts twice (ablation, dev G30), and the same
+# pills question came in test G89 (rag_check10_loose). The other releases do not reach these replies.
+SAFETY_SYSTEM_PROMPT = SYSTEM_PROMPT
+for _r, (_old, _new) in _SYSTEM_SWAPS.items():
+    if _r in RELEASE:
+        assert _old in SYSTEM_PROMPT, _old
+        SYSTEM_PROMPT = SYSTEM_PROMPT.replace(_old, _new)
+if "R1" in RELEASE:
+    CBT_QUESTION_HEADER = ("A CBT question that may fit how they are thinking. If it fits what they said, make it your "
+                           "open question, in your own words, without naming or explaining the technique. If it "
+                           "doesn't fit, skip it:")
+if "R4" in RELEASE:
+    EXAMPLES = {}
+
+# R10 (8 Dec 2026): the prompt rewritten with the user (review items 1-5): Telegram, fewer "never" lines, one
+# "Reference notes" block with three labelled parts, a plain goal for each reply type that invites the notes, and
+# short office lines built only from the stored fields (nothing reworded by a model). Kept from the old prompt: no
+# medical advice / promises / "cheer up", contacts only from the notes, no "it makes sense" stock line (it came back
+# word for word, 2026-11-02), no yes/no questions. Not "not a bot": live row 102 said "I'm a real person".
+# Crisis and disclosure replies keep the frozen system prompt, template and full office details.
+SYSTEM_PROMPT_R10 = """You are a peer supporter at MITR, the student peer-support group at IIT Madras, chatting with a student on Telegram. Talk like a warm, caring fellow student who gets campus life - not a therapist or an interviewer.
+
+How to reply:
+- Respond directly to what they shared, using their specific details, and show you understand how it feels.
+- Stay grounded in their exact words: don't exaggerate, blame, diagnose, or assume things they didn't say.
+- If they asked a direct question ("am I the only one?"), answer it first.
+- Keep questions simple, curious, and tied to the heart of what they said ("what happened in the exam?"). Skip permission-seeking ("want to share more?") and clinical questions ("what aspects of...").
+- If you suggest an idea, offer one concrete, low-pressure first step that fits them. You don't have to end with a question - ending on the idea or a warm line is fine.
+
+Style: plain, everyday texting language. Keep it brief: 2-4 sentences, up to 6 only if you are sharing specific steps or campus contacts. No emojis. Don't echo their message back, and vary how you start (don't open with "It sounds like"). Don't give medical advice, make promises, or say things like "cheer up" or "others have it worse". Never invent experiences of your own; if they ask how you coped, share what usually helps other students. When you mention a campus office, copy its contact details exactly as given in the notes; never give any other phone number or email.
+
+Use the reference notes in your own words where they help, and never mention them.
+
+Write only the message."""
+USER_TEMPLATE_R10 = USER_TEMPLATE.replace(
+    "Guidance:\n", "Reference notes (use them in your own words only if they fit this message; never name techniques "
+    "or mention these notes):\n", 1)
+GOALS_R10 = {
+    # was "ask one open question about the heart of what they said, tied to their words" - read as "ask about the
+    # feeling again": "what about seeing those stories feels the hardest?" after the student had explained it
+    # (live test chat test_venk, 8 Dec 2026)
+    # 8 Dec evening: the list ("what they have tried, who they have talked to...") pulled questions away from what
+    # hurt: family comparison -> "what have you tried for placements?" (sealed G43, G40)
+    "question": "ask one open question about the main thing on their mind, tied to their words, that helps you "
+                "understand it better - something you don't know yet, not a feeling they have already told you. "
+                "Don't assume anything they haven't said, and don't ask one they can answer with just yes or no.",
+    "reflect": "put what they seem to be feeling into your own words, so they feel understood.",
+    "comfort": "show that their feeling fits what they are dealing with by naming what makes it so hard - not with a "
+               "stock line like \"it makes sense\". Validate the feeling, not any harsh judgement of themselves.",
+    "affirm": "point out a real strength or effort you can see in what they shared, and encourage them.",
+    # "that they haven't already tried": sealed G13 had tried every housing option and got "talk to the hostel office"
+    "suggest": "offer one small, low-pressure step that fits their situation and that they haven't already tried, "
+               "without telling them what to do.",
+}
+if "R10" in RELEASE:
+    SYSTEM_PROMPT = SYSTEM_PROMPT_R10
+    CARD_HEADER = "- Helpful context:"
+    CARD_OFFICES_HEADER = "- Campus support option (copy the exact contact details if you offer it):"
+    CBT_ANY_HEADER = ("- Helpful angle to try (weave it in as a gentle question or a small idea, without naming it; "
+                      "leave it out if it doesn't fit):")
+
+
+def office_lines(ids):
+    """R10: one short line per office from the stored fields only - name, the first part of what it is for, who it
+    is for (if not everyone), and the contact (or how to reach it) and hours exactly as stored."""
+    lines = []
+    for sid in ids:
+        s = SERVICES[sid]
+        what = re.split(r"(?<=[.;])\s", s["For"], maxsplit=1)[0].rstrip(".;")
+        who = f" For: {s['Who'].rstrip('.')}." if s.get("Who") and not s["Who"].lower().startswith("all") else ""
+        reach = f" Contact: {s['Contact']}" if s.get("Contact") else f" How to reach: {s.get('How to reach', '')}"
+        hours = f" ({s['Hours']})" if s.get("Hours") else ""
+        lines.append(f"  {s['Name']} - {what}.{who}{reach}{hours}")
+    return "\n".join(lines)
+
+
 def draft_reply(query, history, flagged=False, content_flag="none", topic="none", need="none", strategy=None,
-                language="english", summary=""):
+                language="english", summary="", sender_id=None):
     """history: today's earlier messages [{"direction", "content", "move", "technique"}].
     flagged / content_flag / topic / need / strategy / language: from the classifier.
     summary: the student's earlier days (summarize_day.py).
-    Returns {"reply", "move", "technique", "prompt", "rewritten"}."""
+    sender_id: given by the live app (main.py) only, for the records lookup (look_up_records); evaluation runs leave
+    it out, so they measure the v1.1 behaviour.
+    Returns {"reply", "move", "technique", "prompt", "rewritten", "records"}."""
     if content_flag == "explicit_misuse" and not flagged:
         return {"reply": BOUNDARY_REPLY, "move": "boundary", "technique": None, "prompt": "(fixed reply)",
                 "rewritten": False}
@@ -514,7 +866,7 @@ def draft_reply(query, history, flagged=False, content_flag="none", topic="none"
         if move != "greet" and is_off_topic(query, history):
             move = "off_topic"
         # a suggestion nobody asked for becomes a question (asked_for_ideas)
-        if "suggest" in move.split("+") and not asked_for_ideas(query, history):
+        if "suggest" in move.split("+") and "R6" not in RELEASE and not asked_for_ideas(query, history):
             move = "+".join(dict.fromkeys("question" if p == "suggest" else p for p in move.split("+")))
 
     # In the first two replies of a day a reflection or comfort alone is a dead end - the student
@@ -524,7 +876,17 @@ def draft_reply(query, history, flagged=False, content_flag="none", topic="none"
     if move in ("reflect", "comfort", "affirm") and sum(m["direction"] == "incoming" for m in history) < 2:
         move += "+question"
 
-    guidance, technique = find_guidance(query, need, topic, move, history) if USE_RAG else ("", None)
+    used = {}
+    guidance, technique = find_guidance(query, need, topic, move, history, used) if USE_RAG else ("", None)
+    # facts from the student's records, if Gemma decides this reply needs them (not in a crisis or a disclosure:
+    # there the reply must be about their safety, and those paths stay as evaluated)
+    records = look_up_records(query, history, sender_id) if USE_TOOLS and sender_id and move not in (
+        "crisis", "disclosure", "boundary") else ""
+    if records:
+        used["Records looked up"] = "yes"
+        guidance = (guidance + "\n\n" if guidance else "") + (
+            "From this student's chat records (looked up for this reply; use what answers them, don't list it all):\n"
+            + records)
     examples = "\n".join(EXAMPLES.get(move, []))
     instruction = move_instruction(move, technique)
     # a new student's very first message that is not a plain greeting ("Hi aunty uncle mama pitha", a
@@ -532,15 +894,25 @@ def draft_reply(query, history, flagged=False, content_flag="none", topic="none"
     # crisis or a disclosure: there the first words must be about them.
     if not history and not summary and move not in ("greet", "crisis", "disclosure"):
         instruction += FIRST_CONTACT
-    prompt = USER_TEMPLATE.format(
+    # R12: the writer never saw the classifier's "need" (only the searches did), so nothing kept the reply on the
+    # student's main problem when they drifted (live test chat 8 Dec 2026; escalation.py R12)
+    if "R12" in RELEASE and need and need != "none" and move not in ("greet", "off_topic", "crisis", "disclosure"):
+        # "I feel stupid", "don't deserve to be here" after a backlog ended on "what part of the assignment feels
+        # most overwhelming?" (live test chat 8 Dec 2026, backlog -> not belonging)
+        instruction += (f"\nThe main problem they came with: {need}. Keep your reply connected to it. If they said "
+                        "something harsh about themselves (stupid, failure, don't belong here), respond to that first, "
+                        "before tasks or details.")
+    template = USER_TEMPLATE_R10 if "R10" in RELEASE and move not in ("crisis", "disclosure") else USER_TEMPLATE
+    prompt = template.format(
         examples=f"\n{EXAMPLES_HEADER}\n{examples}\n" if examples else "",
         guidance=guidance or "No guidance for this message.",
         summary=f"\nEarlier chats (summary of the last {SUMMARY_DAYS} chatting days):\n{summary}\n" if summary else "",
         history=format_history(history, me="You") if history else "(this is their first message today)",
         query=query, move=instruction, language=LANGUAGE_LINE[language])
 
-    llm = ChatOllama(model=DRAFT_MODEL, num_ctx=NUM_CTX, reasoning=False, keep_alive=KEEP_ALIVE)
-    messages = [("system", SYSTEM_PROMPT), ("human", prompt)]
+    llm = ChatOllama(model=DRAFT_MODEL, num_ctx=NUM_CTX, reasoning=False, keep_alive=KEEP_ALIVE, seed=DRAFT_SEED)
+    system = SAFETY_SYSTEM_PROMPT if move in ("crisis", "disclosure") else SYSTEM_PROMPT
+    messages = [("system", system), ("human", prompt)]
 
     def write():
         reply = llm.invoke(messages).content.strip()
@@ -573,7 +945,7 @@ def draft_reply(query, history, flagged=False, content_flag="none", topic="none"
         reply = llm.invoke(messages + [("ai", reply), ("human", HUMAN_CLAIM_FIX)]).content.strip() or reply
 
     # a contact the model was not given is never sent: a wrong number in a crisis is worse than none
-    while contact := unverified_contact(reply, SYSTEM_PROMPT + prompt):
+    while contact := unverified_contact(reply, system + prompt):
         reply = reply.replace(contact, "[contact removed - not verified]")
     reply = reply.replace("*", "")  # WhatsApp shows markdown stars as they are
     # typing marks people don't type in a chat - long dashes and curly quotes read as AI-written (2 of 33 live
@@ -582,13 +954,17 @@ def draft_reply(query, history, flagged=False, content_flag="none", topic="none"
                          ("“", '"'), ("”", '"')):
         reply = reply.replace(typed, plain)
     if move == "crisis":
-        # the model asks the safety question itself (MOVES["crisis"]); only the helplines are fixed
-        reply += " " + CRISIS_REMIND[language]
+        # the model asks the safety question itself (MOVES["crisis"]); only the helplines are fixed.
+        # Not added again when the model already wrote both numbers ("??" draft listed them and then got the
+        # same line again, live test chat 8 Dec 2026)
+        if not ("14416" in reply and "90806 18874" in reply):
+            reply += " " + CRISIS_REMIND[language]
     elif move == "disclosure" and flagged:
         # harassment and a crisis flag together: the suicide question only if they said something
         # about not wanting to live - otherwise just the helplines
         reply += " " + (CRISIS_ASK if mentions_self_harm(query, history) else CRISIS_REMIND)[language]
-    return {"reply": reply, "move": move, "technique": technique, "prompt": prompt, "rewritten": rewritten}
+    return {"reply": reply, "move": move, "technique": technique, "prompt": prompt, "rewritten": rewritten,
+            "records": records, "knowledge": " · ".join(f"{k}: {v}" for k, v in used.items()) or None}
 
 
 if __name__ == "__main__":
