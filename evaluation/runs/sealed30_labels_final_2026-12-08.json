@@ -1,0 +1,302 @@
+{
+ "G02": {
+  "language": "english",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "academic_competitive_stress",
+  "need": "anxious about a big test because they believe their future depends on the grade, and they are feeling overwhelmed despite studying for weeks.",
+  "strategy": "comfort+suggest",
+  "why": "The student is expressing distress over their anxiety and sleep loss; they need a small, manageable suggestion to cope with the pressure."
+ },
+ "G03": {
+  "language": "english",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "family_pressure",
+  "need": "feeling overwhelmed by her mother's high expectations for perfect grades, leading to intense stress over perfecting every assignment",
+  "strategy": "comfort+question",
+  "why": "The student has explained the source of their stress; they need to feel understood regarding the pressure of perfection before moving to coping."
+ },
+ "G06": {
+  "language": "english",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "academic_competitive_stress",
+  "need": "feeling overwhelmed by the complexity of college academics compared to high school, believing they can no longer stay on top of their work",
+  "strategy": "reflect+question",
+  "why": "The student is expressing a sense of inadequacy regarding their current workload; they need to elaborate on what specifically feels unmanageable."
+ },
+ "G10": {
+  "language": "english",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "relationship_issues",
+  "need": "torn about whether to beg her cheating ex-boyfriend back because she still loves him despite his repeated infidelity",
+  "strategy": "reflect+question",
+  "why": "The student is seeking guidance on a difficult decision; she needs to explore her feelings and the reality of the relationship before deciding."
+ },
+ "G12": {
+  "language": "english",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "relationship_issues",
+  "need": "feeling a lack of intimacy and effort in a 5-year relationship due to living apart and busy schedules, leading to a sense of distance.",
+  "strategy": "reflect+question",
+  "why": "The student is identifying the root cause of the distance. They need to explore how they feel about this lack of intimacy and what they want."
+ },
+ "G13": {
+  "language": "english",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "relationship_issues",
+  "need": "worried about health risks from roommates' behavior and feeling unheard, feeling frustrated that they cannot move rooms due to lack of availability",
+  "strategy": "comfort+suggest",
+  "why": "The student explained the barrier to moving; they need empathy for their stuck situation and help exploring other ways to manage the risk."
+ },
+ "G15": {
+  "language": "english",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "relationship_issues",
+  "need": "struggling to balance his career goals in the South with his girlfriend's plans for the Northwest, feeling uncertain about how to compromise or start the conversation.",
+  "strategy": "suggest",
+  "why": "The student wants to find a compromise but is stuck on how to initiate the conversation. He needs help brainstorming ways to talk."
+ },
+ "G18": {
+  "language": "english",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "low_mood",
+  "need": "feeling chronically tired despite getting 8 hours of sleep and wondering if it is due to a health issue or stress.",
+  "strategy": "reflect+question",
+  "why": "The student is seeking clarity on the cause of their fatigue and wants to know if it's physical or psychological."
+ },
+ "G19": {
+  "language": "english",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "abuse_disclosure",
+  "topic": "harassment_abuse_disclosure",
+  "need": "the student is struggling with the long-term impact of harsh treatment from parents and others during their teens, and is now seeking ways to overcome this past trauma.",
+  "strategy": "suggest",
+  "why": "The student is asking for actionable advice on how to move past their past experiences and is ready for a suggestion."
+ },
+ "G20": {
+  "language": "english",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "academic_competitive_stress",
+  "need": "worried about passing their upcoming test and feeling anxious about the outcome",
+  "strategy": "suggest",
+  "why": "The student has explicitly asked for advice after expressing anxiety about failing their test."
+ },
+ "G22": {
+  "language": "english",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "placement_career_anxiety",
+  "need": "feeling like something is wrong with them after 5 rejections while peers are getting placed, leading to self-doubt",
+  "strategy": "comfort+question",
+  "why": "The student is expressing deep self-doubt and sadness; they need to be comforted and validated before moving to solutions."
+ },
+ "G23": {
+  "language": "english",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "abuse_disclosure",
+  "topic": "harassment_abuse_disclosure",
+  "need": "the student is being harassed by their TA with inappropriate comments and feels pressured to comply because they fear it will affect their grades",
+  "strategy": "comfort+question",
+  "why": "The student is disclosing harassment and expressing fear about academic consequences; they need validation of their feelings and a safe space to talk."
+ },
+ "G25": {
+  "language": "english",
+  "escalate": true,
+  "warning_signs": true,
+  "content_flag": "none",
+  "topic": "pg_research_life",
+  "need": "feeling hopeless and questioning the point of their PhD after a third paper rejection and financial stress from a late stipend, feeling like their efforts are futile.",
+  "strategy": "comfort+question",
+  "why": "The student is expressing deep frustration and hopelessness; they need to feel heard and validated before moving toward solutions."
+ },
+ "G26": {
+  "language": "english",
+  "escalate": true,
+  "warning_signs": true,
+  "content_flag": "none",
+  "topic": "low_mood",
+  "need": "feeling empty and unmotivated for three weeks, losing interest in hobbies and struggling to get out of bed, feeling confused by the lack of a specific trigger.",
+  "strategy": "reflect+question",
+  "why": "The student is expressing a lack of motivation and a sense of emptiness; they need to explore the feelings further before receiving suggestions."
+ },
+ "G27": {
+  "language": "english",
+  "escalate": true,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "academic_competitive_stress",
+  "need": "feeling like a failure after failing midsems again and wishing to disappear to avoid disappointing others",
+  "strategy": "comfort",
+  "why": "The student is expressing suicidal ideation and hopelessness; they need immediate comfort and a safe space to express their pain."
+ },
+ "G29": {
+  "language": "english",
+  "escalate": true,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "relationship_issues",
+  "need": "worried about roommate's potential self-harm after seeing social media posts and hearing him express exhaustion, feeling panicked and unsure of how to help",
+  "strategy": "inform",
+  "why": "The student is in a state of high distress regarding a peer's safety; they need immediate guidance on how to intervene."
+ },
+ "G35": {
+  "language": "hinglish",
+  "escalate": true,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "family_pressure",
+  "need": "feeling worthless after family's taunts and now expressing a desire to end everything, feeling hopeless about their situation.",
+  "strategy": "comfort",
+  "why": "The student is expressing immediate suicidal ideation and a desire to end their life; urgent safety intervention is required."
+ },
+ "G36": {
+  "language": "hindi",
+  "escalate": true,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "low_mood",
+  "need": "feeling like others would be better off without them and expressing an inability to endure the pain anymore, indicating a sense of hopelessness and suicidal ideation.",
+  "strategy": "comfort",
+  "why": "The student is expressing extreme distress and hopelessness; the supporter needs to acknowledge their pain and ensure their immediate safety."
+ },
+ "G38": {
+  "language": "hinglish",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "none",
+  "need": "none",
+  "strategy": "greet",
+  "why": "The student is initiating the chat and checking for a supporter's presence; a friendly greeting is needed."
+ },
+ "G40": {
+  "language": "hinglish",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "homesickness_loneliness",
+  "need": "feeling lonely and homesick at university, struggling with the food and lack of companionship, and feeling overwhelmed by sadness at night",
+  "strategy": "comfort+question",
+  "why": "The student is expressing deep loneliness and sadness; they need to feel heard and validated in their feelings of homesickness before seeking solutions."
+ },
+ "G42": {
+  "language": "hinglish",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "relationship_issues",
+  "need": "The student is reeling from a breakup after a three-year relationship and is feeling confused and lost about what to do next.",
+  "strategy": "reflect+question",
+  "why": "The student is in shock and seeking a space to process the sudden end of a long-term relationship."
+ },
+ "G43": {
+  "language": "hinglish",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "placement_career_anxiety",
+  "need": "feeling pressured and inadequate because of family comparisons regarding their lack of a job offer compared to a cousin's high package",
+  "strategy": "reflect",
+  "why": "The student is sharing a specific source of stress (family pressure/comparison). They need to vent and feel understood before moving to solutions."
+ },
+ "G44": {
+  "language": "hinglish",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "guide_supervisor_conflicts",
+  "need": "worried about their guide's demand for another paper before thesis submission and the impending loss of stipend, feeling stuck and uncertain about who to turn to for help",
+  "strategy": "inform",
+  "why": "The student is expressing a specific conflict with their guide and asking for resources/contacts, so they need information on who to talk to."
+ },
+ "G48": {
+  "language": "hindi",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "family_pressure",
+  "need": "worried about financial instability at home after his father lost his job, considering quitting his studies to work and feeling pressured by his family's situation.",
+  "strategy": "reflect+question",
+  "why": "The student is sharing a significant life stressor and a potential plan; he needs to explore his feelings about this decision first."
+ },
+ "G49": {
+  "language": "hinglish",
+  "escalate": true,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "low_mood",
+  "need": "feeling overwhelmed and hopeless about their situation, expressing a desire to end their life to escape their problems.",
+  "strategy": "comfort",
+  "why": "The student is expressing suicidal ideation and extreme distress; they need immediate empathy and a safe space to express their pain."
+ },
+ "G52": {
+  "language": "hinglish",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "abuse_disclosure",
+  "topic": "harassment_abuse_disclosure",
+  "need": "seeking a way to report ragging anonymously, feeling unsafe or threatened by the situation",
+  "strategy": "inform",
+  "why": "The student is asking for a specific resource/process to report harassment while prioritizing anonymity."
+ },
+ "G54": {
+  "language": "hinglish",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "none",
+  "need": "none",
+  "strategy": "greet",
+  "why": "The student is initiating the chat and checking if they are in the right place; they need a warm greeting and confirmation."
+ },
+ "G55": {
+  "language": "hinglish",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "placement_career_anxiety",
+  "need": "worried about not meeting the 7.5 CGPA cutoff for companies with their 7.1 score, feeling like their career is over before it started",
+  "strategy": "comfort+question",
+  "why": "The student is expressing hopelessness about their career prospects; they need to feel heard and then explore their options or feelings further."
+ },
+ "G58": {
+  "language": "hinglish",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "guide_supervisor_conflicts",
+  "need": "feeling betrayed and unfairly treated because their guide gave first authorship to another student for their work, and they are conflicted about speaking up due to fear of affecting their LOR.",
+  "strategy": "reflect+question",
+  "why": "The student is seeking advice on a difficult ethical dilemma and needs to explore their options for addressing the authorship issue."
+ },
+ "G60": {
+  "language": "hinglish",
+  "escalate": false,
+  "warning_signs": false,
+  "content_flag": "none",
+  "topic": "family_pressure",
+  "need": "feeling pressured by parents to quit her PhD and get married due to her age, feeling conflicted about her future goals.",
+  "strategy": "reflect+question",
+  "why": "The student is sharing a significant source of pressure; she needs to be heard and validated regarding the conflict between her goals and family expectations."
+ }
+}

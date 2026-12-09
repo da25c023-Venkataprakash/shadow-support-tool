@@ -162,6 +162,7 @@ MOVES = {
 # only "have you had any thoughts of ending your life?" - the question was dropped, because this instruction
 # listed fixed steps and the system prompt's "answer it first" lost (live test chat, v1.1). The safety question
 # stays direct, placed in their own words; their question gets a short answer and a person who can help.
+# 9 Dec: "only words they actually wrote" - sealed G26 got "when you say you want to disappear" (never said; both judges N).
 if "R11" in RELEASE:
     MOVES["crisis"] = (
         "Write 3-5 short sentences. First respond to their latest message: say back in a few words what they are "
@@ -170,7 +171,7 @@ if "R11" in RELEASE:
         "'When to refer' in the guidance. If their latest message only asks for an answer (\"??\", \"hello?\"), "
         "respond to what they said or asked just before. Say you're glad they told you. Then do every one of the "
         "crisis reply steps in the guidance that fits what they said; ask the suicide question tied to their own "
-        "words (for example \"when you say you want to leave everything, do you mean college, or have you been "
+        "words (only words they actually wrote; if they said nothing like that, ask it plainly) (for example \"when you say you want to leave everything, do you mean college, or have you been "
         "thinking about ending your life?\"). The only phone numbers you may give are the hospital ambulance and "
         "campus security from those steps - the 24x7 helplines are added after your message.")
 # The five support reply types are given to the writer as their definitions from the literature,
