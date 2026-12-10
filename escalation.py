@@ -121,6 +121,22 @@ if "R15" in RELEASE:
         " When they have agreed to try a step or say an idea helps, don't start exploring again: \"affirm\" alone - "
         "encourage their plan and leave the door open to come back and tell you how it went. Explore again only if "
         "they bring up something new or sound unsure about the step."))
+# R16 (10 Dec 2026): exploring never ended. Pilot role-play test_P1 (12 messages): 9 of 12 reply types had "question",
+# and the student was asked four times what goes through their mind, after saying "family" and "marks" each time
+# ("lollll family that's it.."). After a suggestion and a push-back it went back to digging for 5 replies.
+if "R16" in RELEASE:
+    STRATEGY_PART = STRATEGY_PART.replace(_WRAP_AFTER, _WRAP_AFTER + (
+        " Choose \"question\" only when there is something new to learn that would help them (for example what they "
+        "have tried, who they could talk to, what they want), never to ask again about something they already "
+        "answered. Once you know what happened, how it feels and what is behind it (for example they name the same "
+        "cause again, or say \"that's it\"), move the chat on: offer a step or come back to the one already suggested "
+        "(suggest), or reflect, comfort or affirm alone, with no question. If they sound irritated by your "
+        "questions or just want an answer, don't choose \"question\" - give them what they asked for."))
+    # the "why" is written first and the type follows it: with the rule alone, "lollll family that's it.." still got
+    # "question" because its why said "explore the specific nature of this pressure" (replay, 10 Dec)
+    _WHY_OLD = "what the student seems to want right now and what would help most."
+    assert _WHY_OLD in STRATEGY_PART
+    STRATEGY_PART = STRATEGY_PART.replace(_WHY_OLD, _WHY_OLD[:-1] + ", and whether anything new is still worth asking.")
 POSITION = (" (the student's message number {number} in this chat - in ESConv the middle of a chat, where "
             "suggestions become most common, starts around the 4th reply)")
 JSON_PLAIN = '{"escalate": "no", "content_flag": "none", "topic": "none", "need": "none", "language": "english"}'
@@ -130,7 +146,7 @@ DEVANAGARI = re.compile(r"[ऀ-ॿ]")
 
 
 LANGUAGE_CHECK = """What language is the student's LATEST message written in: "english", or "hinglish" (Hindi written in Roman letters, alone or mixed with English)?
-A few non-English words or names in an English sentence are still "english". Only if the latest message is too short to tell (like "ok", "haan", "hmm"), go by their earlier messages. If the student said they don't understand Hindi or asked for English, answer "english".
+A few non-English words or names in an English sentence are still "english". Hinglish means Hindi only: Tamil, Telugu, Malayalam, Kannada or any other language written in Roman letters (like "neku telugu ocha?", "enna panradhu theriyala") is not Hinglish - answer "english". Only if the latest message is too short to tell (like "ok", "haan", "hmm"), go by their earlier messages. If the student said they don't understand Hindi or asked for English, answer "english".
 Respond with valid JSON only: {{"language": "english"}} or {{"language": "hinglish"}}
 
 Student's earlier messages (only for a message too short to tell):

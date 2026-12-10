@@ -54,9 +54,6 @@ HELP = """**Inbox.** Students who need a reply are at the top of the chat list, 
 already in the reply box: change anything, then press **Send**. The next waiting student opens by itself.
 Press **No reply needed** for messages like "ok" or "thanks".
 
-**Practise first.** Switch it on above a reply to write your own. You get feedback in about 30 seconds,
-then see the bot's draft and send yours or the bot's.
-
 **Practice.** Try past messages. Nothing is sent to anyone.
 
 **My feedback.** How your sent replies did against MITR's reply guidelines.
@@ -524,13 +521,10 @@ def reply_box(item, name, several=False):
         st.html('<div class="riskbar">⚠ Possible risk. Follow MITR\'s crisis steps and tell the coordinator now. All emergency numbers: red Emergency button at the top.</div>')
     if item["content_flag"] != "none":
         st.html(f'<div class="flagbar">{esc(FLAG_TEXT.get(item["content_flag"], item["content_flag"].replace("_", " ")))}</div>')
-    # practising on a live message only when the risk check has run and found nothing (nobody in crisis waits)
-    can_practise = item["flagged"] is False and item["content_flag"] != "not_text"
-    if can_practise and st.toggle("Practise first: write my own reply and get feedback", key=f"practise_{item['id']}"):
-        write_own(item)
-        return
+    # "Practise first" toggle removed from the inbox (user, 10 Dec): live replies are for sending; practice stays on the
+    # Practice page. write_own() below is no longer called (remove it in the rewrite).
     if item["status"] == "drafting":
-        st.html('<div class="replyto">The bot is writing a draft. It appears here in a few seconds.</div>')
+        st.html('<div class="replyto">The bot is writing a draft. It appears here in about a minute.</div>')
         st.button("No reply needed", key=f"ignore_{item['id']}", on_click=done_ignore, args=(item,))
         return
     if item["status"] == "failed":
@@ -635,7 +629,7 @@ def write_own(item):
         show_feedback(fb)
     with bots:
         section("The bot's draft")
-        st.write(item["draft_reply"] or ("(the bot is still writing its draft - it appears here in a few seconds)"
+        st.write(item["draft_reply"] or ("(the bot is still writing its draft - it appears here in about a minute)"
                                          if item["status"] == "drafting" else "(no draft for this one)"))
     final = st.text_area("Reply to send", value=fb["practice_reply"], key=f"final_{item['id']}", height=110,
                          help="Yours - change it if the feedback or the draft gave you an idea.")

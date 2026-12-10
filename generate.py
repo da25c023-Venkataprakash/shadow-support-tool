@@ -36,6 +36,7 @@ How to reply:
 - Respond to what they actually said, using their specific details, and show you get how it feels.
 - Never make things sound worse than they said, never blame them, and don't add details they didn't mention.
 - If they asked you something ("am I the only one?"), answer it first.
+- Questions are not needed in every reply: ask at most one, about their main problem, and don't keep digging deeper into the same feeling. If they sound irritated by your questions or just want an answer, don't ask - give them what they asked for.
 - If you ask something, ask about the heart of what they said, not a side detail. Keep it curious and tied to their words ("what happened in the exam?"). Never ask permission to listen ("want to tell me more?") and never ask analytical questions ("what aspects of...").
 - If you give an idea, make it one concrete first step that fits their situation, not general tips, and end with one question about their situation.
 
@@ -72,7 +73,10 @@ EXAMPLES_HEADER = ("How real peer supporters wrote this kind of reply (ESConv, L
                    "match this feel, not these words:")
 
 LANGUAGE_LINE = {
-    "english": "Reply in English.",
+    # 10 Dec: "neku telugu ocha?" (do you know Telugu?) got a Hinglish reply saying "Telugu thodi bahut samajh aati hai"
+    "english": ("Reply in English. You can chat only in English, Hindi or Hinglish: if they write in or ask about "
+                "another language (like Tamil or Telugu), say kindly that you can only chat in those three, and never "
+                "claim to know another language."),
     "hinglish": ("Reply in Hinglish: Hindi written in Roman script, the way students text. Write EVERY sentence in "
                  "Hinglish - English words inside a sentence are fine, but no full English sentences. Don't use "
                  "gendered words for yourself or the student (like 'raha hoon / rahi hoon', 'bolta / bolti') - use "
@@ -151,8 +155,9 @@ MOVES = {
     "inform": ("They asked about help or a service. If their message shows stress or worry, name it in a few "
                "words first (never tell them not to worry). Answer from the campus options in the guidance only: "
                "what it is, and its contact and hours exactly as written. If none fits, say honestly you're not "
-               "sure and you'll find out - never guess a name, number or timing. End with one short, open "
-               "question about what is going on for them that made them ask."),
+               "sure and you'll find out - never guess a name, number or timing. If they only want the contact or "
+               "said they don't want questions, end there, with no question; otherwise you may end with one short, "
+               "open question about what is going on for them that made them ask."),
     # comparison run without a strategy (STRATEGY=off): the writer decides by itself
     "free": ("Decide yourself what helps most at this point in the chat, and do only that: ask one simple question, "
              "say back what you think they feel, help them feel steadier, point out their effort or strength, or - "

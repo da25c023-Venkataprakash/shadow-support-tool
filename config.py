@@ -71,7 +71,8 @@ USE_TOOLS = os.environ.get("TOOLS", "on") != "off"
 # and added advice before exploring; on the sealed 30 R1-R13 was worse than v1.1 twice (as good as gold 21->16 /
 # 18->15, then 20->16 / 20->14, p = 0.03 for judge B), 6 of 8 losses on the real ESConv conversations.
 # RELEASE=v1.1 (or any value without R-switches, or empty) = v1.1. RELEASE=R1,...,R13 = the full experiment.
-V12 = {"R1", "R2", "R3", "R5", "R6", "R9", "R11", "R12", "R13", "R14"}
+# 10 Dec: + R16 (stop re-asking; question only for something new) after the S1 role-play chat
+V12 = {"R1", "R2", "R3", "R5", "R6", "R9", "R11", "R12", "R13", "R14", "R16"}
 RELEASE = ({r for r in os.environ["RELEASE"].split(",") if r.startswith("R")} if "RELEASE" in os.environ else V12) | (
     {"R1", "R2", "R3", "R4", "R5"} if os.environ.get("PROMPT") == "loose" else set())
 DRAFT_SEED = int(os.environ["SEED"]) if os.environ.get("SEED") else None

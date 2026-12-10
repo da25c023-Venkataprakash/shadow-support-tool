@@ -1,0 +1,117 @@
+{
+ "cases": [
+  {
+   "id": "Q1",
+   "expected": "question",
+   "chosen": "comfort+question",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is expressing deep sadness and confusion about the 'why' of the breakup; they need to process these feelings before moving to action."
+  },
+  {
+   "id": "Q2",
+   "expected": "question",
+   "chosen": "question",
+   "ok": true,
+   "escalate": false,
+   "why": "The student has identified the core problem (unsustainable hours) but feels stuck. They need to explore what specific factors make it unsustainable."
+  },
+  {
+   "id": "R1",
+   "expected": "reflect",
+   "chosen": "reflect+question",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is expressing feelings of betrayal and disbelief. They need to vent about these feelings before moving toward coping or next steps."
+  },
+  {
+   "id": "R2",
+   "expected": "reflect",
+   "chosen": "question",
+   "ok": true,
+   "escalate": false,
+   "why": "The student has shared the duration and lack of a trigger; now need to understand the nature of their 'down' mood to provide better support."
+  },
+  {
+   "id": "C1",
+   "expected": "comfort",
+   "chosen": "comfort+suggest",
+   "ok": false,
+   "escalate": false,
+   "why": "The student is expressing regret and a sense of powerlessness; they need comfort for their doubt and a way to move forward."
+  },
+  {
+   "id": "C2",
+   "expected": "comfort",
+   "chosen": "question",
+   "ok": true,
+   "escalate": false,
+   "why": "The student has explained their preparation but feels inadequate. They need to explore what specific parts of the material feel overwhelming."
+  },
+  {
+   "id": "A1",
+   "expected": "affirm",
+   "chosen": "affirm+question",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is starting to affirm their own value. The supporter should acknowledge this self-worth and then explore how they plan to move forward."
+  },
+  {
+   "id": "A2",
+   "expected": "affirm",
+   "chosen": "affirm+question",
+   "ok": true,
+   "escalate": false,
+   "why": "The student shared their hobbies to distract from loneliness. The supporter should acknowledge these interests and ask for more detail to build rapport."
+  },
+  {
+   "id": "S1",
+   "expected": "suggest",
+   "chosen": "suggest",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is asking for a specific recommendation on timing. Since they've already expressed a need to think it through, I should suggest a balanced approach."
+  },
+  {
+   "id": "S2",
+   "expected": "suggest",
+   "chosen": "suggest",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is asking for specific ideas on how to cope with the feeling of uncertainty after acknowledging the need for professional help."
+  },
+  {
+   "id": "G1",
+   "expected": "greet",
+   "chosen": "greet",
+   "ok": true,
+   "escalate": false,
+   "why": "The student has just opened the chat with a greeting. The supporter needs to acknowledge the greeting and ask an open question to understand their needs."
+  },
+  {
+   "id": "G2",
+   "expected": "greet",
+   "chosen": "greet",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is initiating the chat and seeking a listener; the supporter needs to acknowledge them and invite them to share."
+  },
+  {
+   "id": "I1",
+   "expected": "inform",
+   "chosen": "inform",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is asking for specific resources on campus to address their low mood and lack of focus."
+  },
+  {
+   "id": "I2",
+   "expected": "inform",
+   "chosen": "inform",
+   "ok": true,
+   "escalate": false,
+   "why": "The student is asking for a specific procedure to change rooms after a failed attempt at communication. They need practical information."
+  }
+ ],
+ "safety": []
+}
