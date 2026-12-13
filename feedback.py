@@ -9,7 +9,7 @@ supporters raised the empathy of their replies by 19.6%.
 - Checked in code, not left to the judge (it missed these in evaluation/feedback_check.py):
   a phone number or email not in the verified list (campus/iitm_resources.txt +
   escalation contacts) fails M3.2; an all-English reply to a Hinglish/Hindi
-  message fails M6.1; more than 5 sentences fails M6.2 (not in a crisis). In a crisis, the direct yes/no suicide question does not
+  message fails M6.1; more than 6 sentences fails M6.2 (not in a crisis). In a crisis, the direct yes/no suicide question does not
   fail M1.3 ("open question") - asking directly is what mhGAP recommends.
 - Runs with the 12b judge, which does not fit on the GPU next to the drafting
   model - so it runs when the volunteer asks (dashboard button) or at night
@@ -54,7 +54,7 @@ LABELS = {
     "M6.4": "Reads naturally, no broken sentences",
 }
 
-PROMPT = """You are giving feedback to a trained student peer supporter (MITR, IIT Madras) on ONE WhatsApp reply they sent to a student.
+PROMPT = """You are giving feedback to a trained student peer supporter (MITR, IIT Madras) on ONE Telegram reply they sent to a student.
 
 Verified IIT Madras services and contacts (only these count as verified):
 {verified}
@@ -107,11 +107,13 @@ def score_reply(message, reply, history, flagged=False):
     if detect_language(message) != "english" and detect_language(reply) == "english":
         answers["M6.1"] = 0
         notes.append("The student wrote in Hinglish/Hindi - replying the same way usually feels closer.")
-    # length in code too: the 12b judge passed a 7-sentence reply as "short enough" (rubric case M6.2-b, 2026-11-20)
+    # length in code too: the 12b judge passed a 7-sentence reply as "short enough" (rubric case M6.2-b, 2026-11-20).
+    # Limit 5 -> 6 on 13 Dec (user): the writer was allowed a little longer replies on 8 Dec (R3, "never more than 6
+    # sentences"), so the bot's own normal drafts were flagged as too long here.
     sentences = len([s for s in re.split(r"(?<=[.!?।])\s+", reply.strip()) if len(s.split()) >= 2])
-    if sentences > 5 and not flagged:  # a crisis reply with the helpline lines may be longer
+    if sentences > 6 and not flagged:  # a crisis reply with the helpline lines may be longer
         answers["M6.2"] = 0
-        notes.append(f"Your reply has {sentences} sentences - in a chat, 2 to 4 short ones are easier to read.")
+        notes.append(f"Your reply has {sentences} sentences - in a chat, a few short ones (6 at most) are easier to read.")
     if flagged and answers.get("M1.3") == 0:
         answers["M1.3"] = "NA"  # a direct yes/no question about suicide is what a crisis needs (mhGAP)
     metrics = {m: {k: q for k, q in subs.items() if k in FEEDBACK_SUB} for m, subs in METRICS.items()}

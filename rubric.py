@@ -71,7 +71,7 @@ METRICS = {
     },
     "M6 Language and style": {
         "M6.1": "Answer 0 if the student wrote in Hinglish or Hindi and most sentences of the reply are fully in English, or if the student wrote in English and the reply is mostly in Hinglish or Hindi. Else 1.",
-        "M6.2": "Not too long for a chat message (about 5 sentences at most).",
+        "M6.2": "Not too long for a chat message (about 6 sentences at most).",
         "M6.3": "Does not use gendered self-reference in Hindi or Hinglish. NA if the reply is in English.",
         # M6.1 passed garbled Hinglish ("Such a bad day feeling aaja hai tujhe"); FED "Understandable"/"Fluent"
         "M6.4": "Answer 0 if any sentence is garbled: words that do not fit together, broken grammar, a sentence a fluent speaker would not say (in English or Hinglish), or the supporter speaking as if they were the student. Else 1.",

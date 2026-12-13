@@ -444,11 +444,12 @@ def get_thread(sender_id, limit=40):
     """The student's last `limit` messages, oldest first, with everything the dashboard shows."""
     conn = get_connection()
     rows = conn.execute(
-        "SELECT id, direction, content, status, draft_reply, flagged, content_flag, topic, created_at, sent_reply "
-        "FROM messages WHERE student_key=? ORDER BY id DESC LIMIT ?", (hash_sender(sender_id), limit)).fetchall()
+        "SELECT id, direction, content, status, draft_reply, flagged, content_flag, topic, created_at, sent_reply, "
+        "knowledge FROM messages WHERE student_key=? ORDER BY id DESC LIMIT ?", (hash_sender(sender_id), limit)).fetchall()
     conn.close()
+    # knowledge added 13 Dec: without it the dashboard's "Knowledge used" line never showed (the value was saved)
     keys = ["id", "direction", "content", "status", "draft_reply", "flagged", "content_flag", "topic", "received_at",
-            "sent_reply"]
+            "sent_reply", "knowledge"]
     out = [dict(zip(keys, r)) for r in reversed(rows)]
     for m in out:
         m["message"], m["sender_id"] = m["content"], sender_id

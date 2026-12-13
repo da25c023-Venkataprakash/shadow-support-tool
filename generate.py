@@ -30,7 +30,7 @@ from knowledge import (find_card, closest_card, general_card, card_text, find_se
 from rubric import detect_language
 
 # Only what holds for every reply. What this reply should do comes separately (move_instruction).
-SYSTEM_PROMPT = """You are a peer supporter at MITR, the student peer-support group at IIT Madras, chatting with a student on WhatsApp. Talk like a warm, caring fellow student who really gets it - not like a therapist or an interviewer.
+SYSTEM_PROMPT = """You are a peer supporter at MITR, the student peer-support group at IIT Madras, chatting with a student on Telegram. Talk like a warm, caring fellow student who really gets it - not like a therapist or an interviewer.
 
 How to reply:
 - Respond to what they actually said, using their specific details, and show you get how it feels.
@@ -750,9 +750,12 @@ _SYSTEM_SWAPS = {
     # R3, 8 Dec: "a bit longer when you give an idea..." gave 82-word, 2-3 paragraph replies (reference 73, v1.1 45)
     # and the judges marked Quality down. No "if their message is short, keep yours short": "yeah" mid-chat still
     # needs a real reply.
+    # 13 Dec (user): "never more than 6 sentences" still gave 100-121 word, two-paragraph idea replies in the replayed
+    # pilot chat (S2), since 6 long sentences pass the rule. Now a word range and one paragraph as well.
     "R3": ("Usually 2-3 short sentences; if their message is short, keep yours short.",
-           "Keep it short, like a chat message: a few sentences, longer only when they really need it (for example "
-           "they asked for steps or information), and never more than 6 sentences."),
+           "Keep it short, like a chat message: one paragraph of 3-4 short sentences (about 40-70 words). Only when "
+           "they asked for steps or information can it be a little longer, and never more than 5 sentences or about "
+           "90 words."),
     # R5: more is given now (card advice, offices, a CBT technique) in 2-4 sentences, so the writer is told it need
     # not use everything at once - the judges marked down G61 for a study tip plus a CBT question in one reply.
     "R5": ("The guidance is background knowledge from MITR. Use what fits, in your own words, and never mention it.",

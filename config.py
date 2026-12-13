@@ -23,8 +23,11 @@ NUM_CTX = 16384
 KEEP_ALIVE = "30m"
 # How many earlier messages the classifier sees, so follow-ups ("should I
 # just quit?") and crises that build up over a few messages are understood.
-# 6 = the last 3 exchanges, so it can see if the last replies all used the same strategy.
-CLASSIFY_HISTORY = 6
+# Was 6 (the last 3 exchanges). 13 Dec (user's find from the pilot): with only about 3 of the student's messages
+# the classifier lost the main problem raised earlier, so its "need" drifted to the latest detail and the replies
+# kept digging. Now 20 (about 10 exchanges). The language and warning-signs checks still read only the student's
+# last 3 messages, so the crisis carry-over window is unchanged.
+CLASSIFY_HISTORY = 20
 # Switches for comparison runs only - both on in normal use.
 #   STRATEGY=off: the classifier doesn't choose a strategy, the writer decides (full_run7b)
 #   RAG=off:      no situation card, technique or campus options in the prompt
