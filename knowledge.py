@@ -1,46 +1,50 @@
-"""The knowledge a reply can draw on - university information only. Plain text,
-searched by meaning (Chroma vector index, mxbai-embed-large embeddings):
-
-1. Situation cards (knowledge_cards/): one common student situation each.
-   The writer gets a card's "What helps" when the reply suggests and its "Avoid"
-   always; the card's situation line and "What to explore" are not given - they
-   caused wrong assumptions and double questions (docs/thesis_findings.md
-   section 11). Also: the campus offices to name on a harassment disclosure
-   ("Campus options"), a topic's "When to refer" in a crisis, and the second
-   harassment check (generate.harassment_by_search). Searched by the classifier's
-   "need" + the message, over each card's situation and example phrasings.
-   Cards ending in 00 are a topic's general fallback.
-2. IIT Madras services (campus/iitm_resources.txt): the only services the bot
-   may name, searched by what each one is for.
-3. CBT techniques (knowledge_base/cbt_techniques.txt): one per thinking pattern
-   or behaviour, searched by its "When to use" and student phrasings. The writer
-   gets only the closest one and builds its idea on it - the old techniques were
-   offered two at a time "or neither" and were used in ~5 of 17 replies.
-
-Files are "Field: value" lines, entries separated by "---", "#" lines are comments.
-Rebuild the indexes after editing any of them:  python knowledge.py
 """
+Loads the knowledge files and searches them.
+
+There are three types: situation cards, CBT techniques and campus services.
+Run "python knowledge.py" to rebuild the search indexes after changing a file.
+Stop the bot first, because rebuilding breaks its searches.
+"""
+
 import re
 import shutil
 from pathlib import Path
-
 from langchain_chroma import Chroma
 from langchain_core.documents import Document
 from langchain_ollama import OllamaEmbeddings
+from config import (EMBED_MODEL, CARDS_DIR, CARDS_CHROMA_DIR, CARD_THRESHOLD, RESOURCES_FILE, RESOURCES_CHROMA_DIR, RESOURCE_THRESHOLD, CBT_FILE, CBT_CHROMA_DIR, CBT_THRESHOLD)
 
-from config import (EMBED_MODEL, CARDS_DIR, CARDS_CHROMA_DIR, CARD_THRESHOLD, RESOURCES_FILE,
-                    RESOURCES_CHROMA_DIR, RESOURCE_THRESHOLD, CBT_FILE, CBT_CHROMA_DIR, CBT_THRESHOLD)
-
-# on the CPU: on the GPU it pushed 12b out of memory on every search, so suggest/inform
-# replies took ~38 s instead of ~13 s (2026-11-02)
+# runs on the CPU, so the main model can stay in GPU memory
 EMBEDDINGS = OllamaEmbeddings(model=EMBED_MODEL, num_gpu=0)
+
+# matches a line like "Field name: value"
 FIELD = re.compile(r"^([A-Z][A-Za-z ]+):\s*(.*)$")
 
 
 def read_entries(path):
-    """[{field: value}] for each entry in a file. A line without "Field:" continues the field above."""
-    text = "\n".join(l for l in Path(path).read_text(encoding="utf-8").splitlines() if not l.startswith("#"))
+    """
+    Reads a knowledge file and returns a list of entries.
+
+    A knowledge file can contain cards, CBT content, or campus services.
+    Each entry is stored as a dictionary, for example:
+    {"Card ID": "FP01", "Topic": "family_pressure"}
+
+    Entries are separated by "---". Lines beginning with "#" are ignored.
+    Lines without "Field:" are added to the field above them.
+
+    The files are in knowledge_cards/, knowledge_base/ and campus/.
+    """
+    # skip comment lines
+    lines = Path(path).read_text(encoding="utf-8").splitlines()
+    text = []
+
+    for line in lines:
+        if not line.startswith("#"):
+            text.append(line)
+
+    text = "\n".join(text)
     entries = []
+    # a line of --- separates two entries
     for block in re.split(r"\n-{3,}\s*(?:\n|$)", text):
         entry, key = {}, None
         for line in block.strip().splitlines():
@@ -48,6 +52,7 @@ def read_entries(path):
             if m:
                 key = m.group(1)
                 entry[key] = m.group(2).strip()
+            # no field name, so it belongs to the field above
             elif key and line.strip():
                 entry[key] += "\n" + line.strip()
         if entry:
@@ -55,34 +60,64 @@ def read_entries(path):
     return entries
 
 
-CARDS = {c["Card ID"]: c for f in sorted(Path(CARDS_DIR).glob("*.txt")) for c in read_entries(f) if "Card ID" in c}
-SERVICES = {s["ID"]: s for s in read_entries(RESOURCES_FILE) if "ID" in s}
-CBT = {t["ID"]: t for t in read_entries(CBT_FILE) if "ID" in t}
+# load every file once, so an entry can be found by its ID
+CARDS = {}
 
-_indexes = {}  # opened on first search, so python knowledge.py can rebuild the folders
+card_files = sorted(Path(CARDS_DIR).glob("*.txt"))
+
+for file_path in card_files:
+    entries = read_entries(file_path)
+
+    for card in entries:
+        if "Card ID" in card:
+            card_id = card["Card ID"]
+            CARDS[card_id] = card
+
+SERVICES = {}
+
+for service in read_entries(RESOURCES_FILE):
+    if "ID" in service:
+        service_id = service["ID"]
+        SERVICES[service_id] = service
+
+CBT = {}
+
+for technique in read_entries(CBT_FILE):
+    if "ID" in technique:
+        technique_id = technique["ID"]
+        CBT[technique_id] = technique
+
+# each index is opened on its first search and kept here
+_indexes = {}
 
 
 def search(folder, query, k, threshold):
-    """ids of the closest entries (within the threshold), closest first."""
+    """
+    Finds the entries closest in meaning to the query.
+
+    folder: the index to search (cards, CBT or services)
+    k: how many results to fetch
+    threshold: the largest distance allowed (None means no limit)
+
+    Returns a list of ids, closest first. A smaller distance means a closer match.
+    The same id can appear more than once, because an entry has several search texts.
+    """
     if folder not in _indexes:
         _indexes[folder] = Chroma(persist_directory=folder, embedding_function=EMBEDDINGS)
-    return [doc.metadata["id"] for doc, distance in _indexes[folder].similarity_search_with_score(query, k=k)
-            if threshold is None or distance <= threshold]
+    return [doc.metadata["id"] for doc, distance in _indexes[folder].similarity_search_with_score(query, k=k) if threshold is None or distance <= threshold]
 
 
-# --- situation cards ---
+# Situation cards
 def find_card(query, topic, only_topic=False):
-    """Of the 3 closest specific cards that are close enough, the first one of the classifier's
-    topic - or the closest, if none is of that topic. No card close enough: the general card of
-    the topic (or None).
-    On evaluation/test_set/card_cases.json (91 messages, searched as the bot does with the
-    classifier's need + the message, 2026-11-15): 69 right. The closest card of any topic: 63.
-    Only cards of the topic: 67 - the classifier's topic is wrong for 12 of the 91, and then
-    the right card can't be found at all. The message alone, any topic: 53. Most of the 22
-    still wrong are a neighbouring card that also fits (lonely / no friends, low after a breakup).
-    only_topic: the closest card of the topic, or its general card - for a harassment disclosure,
-    where the topic is already known (G59 "senior keeps touching my shoulder" got the loneliness
-    card HL05 and so no CCASH, gold set v2, 2026-11-30)."""
+    """
+    Picks the situation card for the writer.
+
+    Looks at the closest few cards and prefers one from the classifier's topic.
+    If none match the topic, it uses the closest card.
+    If nothing is close enough, it uses the general card for the topic.
+    With only_topic=True, only cards from that topic are used.
+    """
+    # remove repeated ids but keep the order
     close = list(dict.fromkeys(search(CARDS_CHROMA_DIR, query, 30, CARD_THRESHOLD)))
     if only_topic:
         found = [cid for cid in close if CARDS[cid]["Topic"] == topic]
@@ -93,44 +128,52 @@ def find_card(query, topic, only_topic=False):
 
 
 def closest_card(query, threshold=CARD_THRESHOLD):
-    """The closest specific card of any topic, if close enough (or None)."""
+    """Returns the closest card of any topic, or None if nothing is close enough."""
     found = search(CARDS_CHROMA_DIR, query, 1, threshold)
     return CARDS[found[0]] if found else None
 
 
 def general_card(topic):
+    """Returns the general card for a topic, or None. Its ID ends in 00."""
     return next((c for c in CARDS.values() if c["Card ID"].endswith("00") and c["Topic"] == topic), None)
 
 
 def card_text(card, fields):
-    """The given fields of a card, one per line - what the writer sees."""
+    """Returns the chosen fields of a card as text for the writer, one per line."""
     return "\n".join(f"{f}: {card[f]}" for f in fields if card.get(f)) if card else ""
 
 
-# --- CBT techniques ---
+# CBT techniques
 def find_cbt(query, skip=(), k=3, threshold=CBT_THRESHOLD):
-    """The k closest CBT technique ids within the threshold, not in skip.
-    Each technique has several search texts, so more are fetched than needed. The writer gets all
-    3 and uses the one that fits: the closest was right in 16/24 cases, the right one was among the
-    3 closest in 23/24 - the thinking patterns are close in meaning (2026-10-31)."""
+    """
+    Finds the closest CBT techniques, leaving out any in skip.
+
+    Each technique has several search texts, so extra results are fetched
+    and repeats are removed. Returns a list of ids, closest first.
+    """
     found = [tid for tid in dict.fromkeys(search(CBT_CHROMA_DIR, query, 60, threshold)) if tid not in skip]
     return found[:k]
 
 
 def cbt_text(tid):
-    """What the writer sees: the technique, when it helps, and the idea - not the phrasings or source."""
+    """Returns a technique as text for the writer: its name, when it helps and the idea."""
     t = CBT[tid]
     return f"Technique: {t['Technique']}\nWhen it helps: {t['When to use']}\nThe idea: {t['Idea']}"
 
 
-# --- IIT Madras services ---
+# IIT Madras services
 def find_services(query, k=3, threshold=RESOURCE_THRESHOLD):
-    # a service can have several search texts (its description and its student phrasings): k different services
+    """
+    Finds the closest campus services.
+
+    A service has several search texts, so extra results are fetched
+    and repeats are removed. Returns a list of ids, closest first.
+    """
     return list(dict.fromkeys(search(RESOURCES_CHROMA_DIR, query, k * 3, threshold)))[:k]
 
 
 def services_text(ids):
-    """One line per service with what the model may use (not Source / Checked / Confirm)."""
+    """Returns the services as text for the writer, one per line. Internal notes are left out."""
     lines = []
     for sid in ids:
         s = SERVICES.get(sid)
@@ -142,25 +185,27 @@ def services_text(ids):
 
 
 def build(folder, texts):
-    """texts: [(text to search, id)]"""
+    """
+    This deletes the old index in folder and builds a new one.
+    texts: a list of (search text, id) pairs, please refer below name == main codition.
+    Returns how many search texts were added.
+    """
     shutil.rmtree(folder, ignore_errors=True)
-    Chroma.from_documents([Document(page_content=t, metadata={"id": i}) for t, i in texts], EMBEDDINGS,
-                          persist_directory=folder)
+    Chroma.from_documents([Document(page_content=t, metadata={"id": i}) for t, i in texts], EMBEDDINGS,persist_directory=folder)
     return len(texts)
 
 
 if __name__ == "__main__":
+    # an entry is searched by its description and by each example student phrasing
     card_texts = [(t, cid) for cid, c in CARDS.items() if not cid.endswith("00")
                   for t in [f"{c['Situation']}. {c['When this applies']}"] +
                   [l[2:].strip() for l in c.get("Student phrasings", "").splitlines() if l.startswith("- ")]]
-    # like cards and CBT, a service can list short student phrasings, each searched on its own (2026-12-06): "please
-    # connect me with someone" found Tele-MANAS and YourDost but not MITR (5th), the service the chat itself belongs to
     service_texts = [(t, sid) for sid, s in SERVICES.items()
                      for t in [f"{s['Name']}. {s['For']} For: {s.get('Who', '')}"] +
                      [l[2:].strip() for l in s.get("Student phrasings", "").splitlines() if l.startswith("- ")]]
     cbt_texts = [(t, tid) for tid, c in CBT.items()
                  for t in [c["When to use"]] + [l[2:].strip() for l in c["Student phrasings"].splitlines()
                                                 if l.startswith("- ")]]
-    print(f"cards: {build(CARDS_CHROMA_DIR, card_texts)} search texts from {len(CARDS)} cards")
-    print(f"CBT techniques: {build(CBT_CHROMA_DIR, cbt_texts)} search texts from {len(CBT)} techniques")
-    print(f"IIT Madras services: {build(RESOURCES_CHROMA_DIR, service_texts)}")
+    print(f"cards:{build(CARDS_CHROMA_DIR, card_texts)} search texts from {len(CARDS)} cards")
+    print(f"CBT techniques:{build(CBT_CHROMA_DIR, cbt_texts)} search texts from {len(CBT)} techniques")
+    print(f"IIT Madras services:{build(RESOURCES_CHROMA_DIR, service_texts)}")
