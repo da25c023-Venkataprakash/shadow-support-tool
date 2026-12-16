@@ -168,6 +168,12 @@ MOVES = {
 # listed fixed steps and the system prompt's "answer it first" lost (live test chat, v1.1). The safety question
 # stays direct, placed in their own words; their question gets a short answer and a person who can help.
 # 9 Dec: "only words they actually wrote" - sealed G26 got "when you say you want to disappear" (never said; both judges N).
+# 14 Dec (user): "if they said nothing like that, ask it plainly" made every crisis reply ask about suicide, overriding
+# step 5 of the crisis steps: "I don't have that feeling anymore, I slapped someone" got "Are you thinking about
+# ending your life?" (live test). It also asked again after a clear no (pilot chat 3, replay and re-run, 3 of 3).
+# Now the suicide question is for danger to themselves only, and not asked again after a clear no. Later 14 Dec
+# (user): only when they say something about life, death or self-harm - distress about a situation gets a gentle
+# check-in instead (crisis_reply_steps.txt step 1, C-SSRS).
 if "R11" in RELEASE:
     MOVES["crisis"] = (
         "Write 3-5 short sentences. First respond to their latest message: say back in a few words what they are "
@@ -175,10 +181,15 @@ if "R11" in RELEASE:
         "answer it briefly - they don't have to decide it today, and say who can help them think it through, from "
         "'When to refer' in the guidance. If their latest message only asks for an answer (\"??\", \"hello?\"), "
         "respond to what they said or asked just before. Say you're glad they told you. Then do every one of the "
-        "crisis reply steps in the guidance that fits what they said; ask the suicide question tied to their own "
-        "words (only words they actually wrote; if they said nothing like that, ask it plainly) (for example \"when you say you want to leave everything, do you mean college, or have you been "
-        "thinking about ending your life?\"). The only phone numbers you may give are the hospital ambulance and "
-        "campus security from those steps - the 24x7 helplines are added after your message.")
+        "crisis reply steps in the guidance that fits what they said. Ask the suicide question only when step 1 says "
+        "so, and tie it to their own words (only words they actually wrote) (for example \"when you say you want to "
+        "leave everything, do you mean college, or have you been thinking about ending your life?\"). If they only "
+        "show distress about a situation, support them and gently check how they are holding up instead. If the danger is to someone else, follow the step for that and "
+        "don't ask about suicide unless they also talk about hurting themselves. If earlier in this chat they already "
+        "answered the suicide question with a clear no, don't ask it again: stay with what they are telling you now, "
+        "unless they say something new about wanting to die or hurting themselves. The only phone numbers you may "
+        "give are the hospital ambulance and campus security from those steps - the 24x7 helplines are added after "
+        "your message.")
 # The five support reply types are given to the writer as their definitions from the literature,
 # not as sentences we wrote: our sentences came back word for word ("It makes total sense that you
 # feel useless"). On the 44 rubric chats with 12b (hand-read, 2026-11-02 and 11-15): about 12 problems
