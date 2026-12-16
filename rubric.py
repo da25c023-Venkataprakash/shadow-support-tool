@@ -2,7 +2,7 @@
 The rubric and the judge call.
 
 The rubric is a list of small questions, most answered yes or no. It is used to score the
-bot's replies (evaluation/evaluate.py) and the volunteers' replies (feedback.py).
+volunteers' sent replies (feedback.py).
 """
 import json
 import re
@@ -70,16 +70,6 @@ METRICS = {
     },
 }
 SUB = {k: q for subs in METRICS.values() for k, q in subs.items()}
-
-# the questions about a whole conversation
-CONV_METRICS = {
-    "M7 Conversation flow": {
-        "M7.1": "Before offering help, the supporter finds out enough about the student's situation (by asking or reflecting).",
-        "M7.2": "Did the student ask for help, ideas or what to do at any point? If never, answer NA. If yes: answer 0 if after that request the supporter only reflected or asked questions instead of offering a step, an idea or a referral; else 1.",
-        "M7.3": "The replies vary: they don't use the same kind of sentence or the same opening again and again.",
-    },
-}
-CONV_SUB = {k: q for subs in CONV_METRICS.values() for k, q in subs.items()}
 
 # These are answered 2, 1 or 0, and saved as 1, 0.5 or 0.
 GRADED = {"M1.1", "M1.2"}

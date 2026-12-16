@@ -169,31 +169,6 @@ def has_unanswered_flag(sender_id):
     return row is not None
 
 
-def load_pending():
-    """Returns all messages still waiting for the volunteer."""
-    conn = get_connection()
-    rows = conn.execute(
-        "SELECT id, sender_id, content, draft_reply, flagged, created_at, content_flag, status, topic, knowledge "
-        "FROM messages WHERE direction='incoming' AND status IN ('drafting', 'pending', 'failed') ORDER BY created_at"
-    ).fetchall()
-    conn.close()
-    return [
-        {
-            "id": r[0],
-            "sender_id": r[1],
-            "message": r[2],
-            "draft_reply": r[3],
-            "flagged": None if r[4] is None else bool(r[4]),  # None means not classified yet
-            "received_at": r[5],
-            "content_flag": r[6] or "none",
-            "status": r[7],
-            "topic": r[8] or "none",
-            "knowledge": r[9],
-        }
-        for r in rows
-    ]
-
-
 def mark_sent(row_id, sender_id, final_text):
     """Saves the reply that was sent next to the draft, and adds it to the conversation."""
     conn = get_connection()
