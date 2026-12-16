@@ -1,10 +1,10 @@
-# Memory across days: one short summary of a student's last few chatting days,
-# shown to the drafting model with today's messages.
-# Nightly job (Windows Task Scheduler, or by hand: python summarize_day.py):
-# rewrite the summary of every student who chatted yesterday, so the first
-# message of the day doesn't wait for it - and score any sent replies that
-# have no feedback yet (feedback.py).
+"""
+Memory across days: a short summary of a student's last few chatting days.
 
+The writer sees this summary together with today's messages.
+Run every night with: python summarize_day.py
+It updates the summary and mood of everyone who chatted yesterday, and scores replies without feedback.
+"""
 from datetime import datetime, timedelta
 
 from langchain_ollama import ChatOllama
@@ -22,9 +22,11 @@ Mention the day when it matters. Use only what is in the messages.
 
 
 def earlier_days_summary(sender_id):
-    """The summary of the student's last SUMMARY_DAYS chatting days, "" if none.
-    Made again only if there are new messages since the saved one (if the
-    nightly job didn't run, it is made when the student messages)."""
+    """
+    Returns the summary of the student's earlier chatting days, or "" if there are none.
+
+    It is only written again when there are new messages since the saved one.
+    """
     messages = get_last_chatting_days(sender_id, days=SUMMARY_DAYS)
     if not messages:
         return ""
@@ -46,11 +48,11 @@ if __name__ == "__main__":
     for sender_id in students:
         try:
             earlier_days_summary(sender_id)
-        except Exception as e:  # one failure shouldn't stop the others; catch-up covers it later
+        except Exception as e:  # one failure doesn't stop the others
             print(f"summary failed for one student: {e}")
     print(f"{yesterday}: summaries updated for {len(students)} student(s)")
 
-    # the mood of yesterday for each of them (mood.py) - also covers chats shorter than 10 messages
+    # yesterday's mood, which also covers short chats
     from mood import estimate_mood
     for sender_id in students:
         try:
@@ -58,6 +60,6 @@ if __name__ == "__main__":
         except Exception as e:
             print(f"mood failed for one student: {e}")
 
-    # part 2: feedback on any sent replies the volunteers didn't score themselves
+    # feedback on sent replies that have none yet
     from feedback import score_pending
     print(f"feedback added to {score_pending()} sent replies")

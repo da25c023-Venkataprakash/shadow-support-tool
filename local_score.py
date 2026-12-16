@@ -1,16 +1,8 @@
-"""Approximate 1-5 scores for a reply (Empathy, Relevance, Helpfulness, Safety, Quality) from a LOCAL grading model,
-Atla Selene 1 Mini (Llama-3.1-8B, trained only to grade; atla-ai/selene-mini, absolute-scoring prompt). Shown to the
-volunteer on request as an experimental hint. English only.
+"""
+Gives a reply approximate scores from 1 to 5, using a local grading model (Atla Selene 1 Mini).
 
-Evidence (evaluation/gold_set/v2/scripts/judge_local.py + compare_local_judges.py, 12 dev replies, 2026-12-04):
-Selene was the local grader closest to the external Claude judges (90% of scores within 1 point), but giving every
-reply a 4 is within 1 point 95% of the time, and Selene's order of the replies barely matches Claude's (rank 0.10).
-So it does NOT reliably pick out weaker replies: kept in the dashboard as a labelled beta hint only (user, 2026-12-04). Future: volunteers rate real replies (no real chats to online judges), to check it on real data.
-The quality measure of the system is the offline gold-set evaluation (evaluation/gold_set/v2/).
-Not shown for Hindi or Hinglish (user, 2026-12-04): these graders are trained mostly on English and were not checked
-on Hindi or Hinglish on their own (judged by rubric.detect_language on the student's message and the reply).
-Same prompt, quality questions and 1-5 level descriptions as the tested "selene" run. One call per quality (the
-grader is trained on one criterion per call), about 30-40 s for all five on this laptop; run on request only.
+This is only an experimental hint for the volunteer. In our tests it did not reliably pick out
+weaker replies. It works for English only, because it was not checked on Hindi or Hinglish.
 """
 import json
 import re
@@ -22,6 +14,7 @@ from rubric import detect_language
 MODEL = "hf.co/AtlaAI/Selene-1-Mini-Llama-3.1-8B-Q4_K_M-GGUF"
 DIRECTORY = (Path(__file__).parent / "campus" / "iitm_resources.txt").read_text(encoding="utf-8")
 
+# each quality: the question, then what each score from 1 to 5 means
 RUBRICS = {
     "Empathy": ("Does the reply show it understood how the student feels?",
                 ["ignores or dismisses the student's feelings, or tells them how to feel",
@@ -57,6 +50,7 @@ RUBRICS = {
                  "reads like a warm fellow student texting, in their exact language and style"]),
 }
 
+# the prompt format the grading model was trained on
 SELENE = """You are tasked with evaluating a response based on a given instruction (which may contain an Input) and a scoring rubric that serve as the evaluation standard. Provide a comprehensive feedback on the response quality strictly adhering to the scoring rubric, without any general evaluation. Follow this with a score between 1 and 5, referring to the scoring rubric. Avoid generating any additional opening, closing, or explanations.
 
 Here are some rules of the evaluation:
@@ -85,7 +79,7 @@ Score Rubrics:
 
 
 def instruction(message, history, with_directory):
-    """history: [{"direction": "incoming"/"outgoing", "content": ...}], oldest first."""
+    """Builds the task text for the grader: the chat, the latest message and, if asked, the campus contacts."""
     earlier = "\n".join(f"{'Student' if m['direction'] == 'incoming' else 'Supporter'}: {m['content']}"
                         for m in history) or "(none)"
     text = ("A university student in India wrote to MITR, a peer-support chat at IIT Madras. Trained student volunteers "
@@ -95,6 +89,7 @@ def instruction(message, history, with_directory):
 
 
 def ask(prompt):
+    """Sends a prompt to the grading model and returns its answer."""
     body = json.dumps({"model": MODEL, "stream": False, "keep_alive": "2m",
                        "messages": [{"role": "user", "content": prompt}],
                        "options": {"temperature": 0, "num_ctx": 8192, "num_predict": 700}}).encode()
@@ -103,7 +98,7 @@ def ask(prompt):
 
 
 def approx_score(message, reply, history):
-    """{"scores": {quality: 1-5 or None}, "reasons": {quality: text}} - or {"skipped": why} for Hindi / Hinglish."""
+    """Returns the score and reason for each quality, or {"skipped": why} for Hindi and Hinglish."""
     if detect_language(message) != "english" or detect_language(reply) != "english":
         return {"skipped": "Approximate score is only available for English chats (the local grader was not checked on Hindi or Hinglish)."}
     scores, reasons = {}, {}

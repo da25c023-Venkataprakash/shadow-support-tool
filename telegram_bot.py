@@ -1,12 +1,11 @@
-"""Telegram as a second channel - the backup while the WhatsApp account is under review (2026-11-18).
+"""
+The Telegram bot: receives student messages and queues them for drafting.
 
-Same pipeline as WhatsApp (main.py): each message is saved, classified and drafted, and the volunteer
-answers it from the dashboard, which sends it back on Telegram (channels.py). Students are saved as
-"tg_" + their chat id, so the two channels never mix.
+It uses the same steps as WhatsApp (main.py). It asks Telegram for new messages, so it needs
+no public address. The volunteer answers from the dashboard (channels.py sends the reply).
 
-No public address or ngrok: this asks Telegram for new messages (long polling) instead of being called.
-Setup: make a bot with @BotFather in Telegram, put its token in .env as TELEGRAM_BOT_TOKEN, then
-    python telegram_bot.py        (next to uvicorn / streamlit; stop with Ctrl+C)
+Setup: make a bot with @BotFather and put its token in .env as TELEGRAM_BOT_TOKEN.
+Run with: python telegram_bot.py
 """
 import os
 import queue
@@ -22,24 +21,25 @@ from storage import save_incoming, save_classification, save_draft_failed, messa
 
 load_dotenv()
 API = f"https://api.telegram.org/bot{os.environ.get('TELEGRAM_BOT_TOKEN')}/"
-# Telegram's message kinds that are not text, as the volunteer should read them
+# message types the bot can't read, with the name shown to the volunteer
 NON_TEXT = {"voice": "voice note", "audio": "audio file", "photo": "photo", "sticker": "sticker", "video": "video",
             "video_note": "video note", "document": "file", "location": "location", "contact": "contact card"}
-drafts = queue.Queue()  # one message drafted at a time, in order - the GPU holds one model
+drafts = queue.Queue()  # one draft at a time, in order
 
 
 def drafter():
-    from main import do_the_slow_work  # imported here: it loads the models' code
+    """Drafts the queued messages one by one, in the background."""
+    from main import do_the_slow_work
     while True:
         row_id, sender_id, text = drafts.get()
         try:
             do_the_slow_work(row_id, sender_id, text)
-        except Exception as e:  # do_the_slow_work already handles its own failures; this is a last guard
+        except Exception as e:  # one failure doesn't stop the bot
             print(f"drafting failed for row {row_id}: {e}", flush=True)
 
 
 def handle(message):
-    """One incoming Telegram message -> saved, and queued for drafting if it is text."""
+    """Saves one Telegram message, and queues it for drafting if it is text."""
     chat = message["chat"]["id"]
     sender_id, message_id = f"{TELEGRAM_PREFIX}{chat}", f"tg-{chat}-{message['message_id']}"
     if message_seen(message_id):
@@ -50,20 +50,21 @@ def handle(message):
     received_at = datetime.fromtimestamp(message["date"], tz=timezone.utc).isoformat()
     text = message.get("text")
     if text is None:
-        # no classification or draft - the volunteer sees what came in and writes the reply
+        # the bot can't read voice notes or photos, so the volunteer answers these
         kind = next((NON_TEXT[k] for k in NON_TEXT if k in message), "message the bot can't read")
         row_id = save_incoming(sender_id, f"[the student sent a {kind} - the dashboard can't show it]",
                                message_id=message_id, received_at=received_at)
         save_classification(row_id, False, "not_text")
         save_draft_failed(row_id)
         return
-    if text.strip().lower().startswith("/start"):  # Telegram's "open the chat" button
+    if text.strip().lower().startswith("/start"):  # the button that opens the chat
         text = "hi"
     row_id = save_incoming(sender_id, text, message_id=message_id, received_at=received_at)
     drafts.put((row_id, sender_id, text))
 
 
 def main():
+    """Keeps asking Telegram for new messages until it is stopped."""
     if not os.environ.get("TELEGRAM_BOT_TOKEN"):
         raise SystemExit("TELEGRAM_BOT_TOKEN is not set in .env")
     me = requests.get(API + "getMe", timeout=20).json()
@@ -83,7 +84,7 @@ def main():
             time.sleep(10)
             continue
         for update in r["result"]:
-            offset = update["update_id"] + 1  # tells Telegram this one is done
+            offset = update["update_id"] + 1  # tells Telegram this one is handled
             if "message" in update:
                 handle(update["message"])
 

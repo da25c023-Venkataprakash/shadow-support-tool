@@ -1,17 +1,26 @@
+"""
+Everything that is saved: messages, drafts, summaries, moods and student notes.
+
+It is one SQLite file on this laptop (data/conversations.db).
+"""
 import sqlite3
 import hashlib
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+# India time
 IST = timezone(timedelta(hours=5, minutes=30))
 
 DB_FILE = Path("data/conversations.db")
 
 
 def get_connection():
-    """Every call opens and closes its own connection - simplest way to avoid
-    sqlite3's not-thread-safe-by-default connections causing issues between
-    FastAPI's background tasks and Streamlit's separate process."""
+    """
+    Opens the database and creates any missing tables.
+
+    Every function opens and closes its own connection, so the server and the
+    dashboard can use the file at the same time.
+    """
     DB_FILE.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(DB_FILE)
     conn.execute("""
@@ -29,17 +38,14 @@ def get_connection():
             content_flag TEXT
         )
     """)
-    # sent_reply: what the volunteer actually sent (draft_reply stays the AI draft)
-    # feedback: rubric scores for the sent reply, as JSON (feedback.py)
-    # knowledge: what RAG gave the draft (card, CBT, campus...), shown on the dashboard (8 Dec 2026)
+    # columns added later: sent_reply is what the volunteer sent, knowledge is what the draft was given
     for column in ("content_flag", "topic", "technique", "move", "sent_reply", "feedback", "knowledge"):
         try:
             conn.execute(f"ALTER TABLE messages ADD COLUMN {column} TEXT")
             conn.commit()
         except sqlite3.OperationalError:
-            pass  # column already exists - fine, this is just for tables created before this field existed
-    # one summary per student of their last few chatting days (see generate.py),
-    # rewritten every night. covered_until = created_at of the newest message in it.
+            pass  # the column already exists
+    # one summary per student. covered_until is the time of the newest message in it.
     conn.execute("""
         CREATE TABLE IF NOT EXISTS running_summaries (
             student_key TEXT PRIMARY KEY,
@@ -47,8 +53,7 @@ def get_connection():
             covered_until TEXT NOT NULL
         )
     """)
-    # the bot's estimate of a student's mood on a day they chatted (mood.py), for the volunteer.
-    # corrected = 1 when a volunteer changed it on the dashboard - then it is not estimated again.
+    # one mood per student per day. corrected is 1 when a volunteer changed it.
     conn.execute("""
         CREATE TABLE IF NOT EXISTS moods (
             student_key TEXT NOT NULL,
@@ -60,8 +65,7 @@ def get_connection():
             PRIMARY KEY (student_key, day)
         )
     """)
-    # a small profile per student, for the volunteer only (not given to the bot): the name the student
-    # set in Telegram / WhatsApp, and notes a volunteer writes (2026-11-19)
+    # the student's name and the volunteer's notes. The bot doesn't see these.
     conn.execute("""
         CREATE TABLE IF NOT EXISTS students (
             student_key TEXT PRIMARY KEY,
@@ -75,21 +79,17 @@ def get_connection():
 
 
 def hash_sender(sender_id):
-    """Turns the raw WhatsApp number into a stable, one-way key. Used for
-    grouping a student's conversation history and for anything displayed -
-    the raw number is kept separately, only where actually needed to send."""
+    """Turns a phone number or chat id into a key, used to group a student's messages."""
     return hashlib.md5(sender_id.encode("utf-8")).hexdigest()
 
 
-# One incoming message = one row, written in 3 steps:
-#   save_incoming       -> as soon as it arrives, status 'drafting'
-#   save_classification -> once escalation check is done (flag shows early)
-#   save_draft          -> once the draft is ready, status 'pending'
+# One incoming message is one row, filled in step by step:
+#   save_incoming: when it arrives (status 'drafting')
+#   save_classification: when the classifier is done
+#   save_draft: when the draft is ready (status 'pending')
 # Then the volunteer sends it ('sent') or ignores it ('ignored').
-
 def save_incoming(sender_id, message_text, message_id=None, received_at=None):
-    """Saves the message right away (no draft yet) and returns the row id,
-    so the later steps can update this same row."""
+    """Saves a new message without a draft and returns its row id."""
     conn = get_connection()
     cursor = conn.execute(
         "INSERT INTO messages (student_key, sender_id, direction, content, status, message_id, created_at) "
@@ -109,8 +109,7 @@ def save_incoming(sender_id, message_text, message_id=None, received_at=None):
 
 
 def message_seen(message_id):
-    """True if this WhatsApp message id is already saved. Meta sometimes delivers
-    the same message twice, which would show the student twice and draft twice."""
+    """True if this message is already saved, because the app can deliver it twice."""
     conn = get_connection()
     row = conn.execute("SELECT 1 FROM messages WHERE message_id=? LIMIT 1", (message_id,)).fetchone()
     conn.close()
@@ -118,6 +117,7 @@ def message_seen(message_id):
 
 
 def save_classification(row_id, flagged, content_flag="none", topic="none"):
+    """Saves the classifier's results for a message."""
     conn = get_connection()
     conn.execute(
         "UPDATE messages SET flagged=?, content_flag=?, topic=? WHERE id=?",
@@ -128,11 +128,7 @@ def save_classification(row_id, flagged, content_flag="none", topic="none"):
 
 
 def save_draft(row_id, draft, technique=None, move=None, knowledge=None):
-    """Only moves 'drafting' -> 'pending'. If the volunteer already ignored
-    this message while it was drafting, it stays ignored. technique = the
-    technique file the draft was given (so it isn't offered again the same day).
-    move = what the draft was asked to do (reflect, suggest, ...), so the
-    classifier can see the last few strategies and vary them."""
+    """Saves the draft. A message the volunteer already ignored stays ignored."""
     conn = get_connection()
     conn.execute(
         "UPDATE messages SET draft_reply=?, technique=?, move=?, knowledge=?, "
@@ -145,8 +141,7 @@ def save_draft(row_id, draft, technique=None, move=None, knowledge=None):
 
 
 def save_draft_failed(row_id):
-    """No draft text is saved, so an error message can never be sent to a
-    student by accident - the volunteer writes the reply themselves."""
+    """Marks the draft as failed. No text is saved, so an error can never be sent to a student."""
     conn = get_connection()
     conn.execute(
         "UPDATE messages SET status = CASE WHEN status='drafting' THEN 'failed' ELSE status END WHERE id=?",
@@ -157,9 +152,11 @@ def save_draft_failed(row_id):
 
 
 def has_unanswered_flag(sender_id):
-    """True if any message from this student since the last sent reply was
-    flagged for escalation - so a later 'nvm' message can't hide an earlier
-    crisis message from the draft."""
+    """
+    True if any message since the last sent reply was flagged as a risk.
+
+    So a later "never mind" can't hide an earlier crisis message.
+    """
     key = hash_sender(sender_id)
     conn = get_connection()
     row = conn.execute(
@@ -173,8 +170,7 @@ def has_unanswered_flag(sender_id):
 
 
 def load_pending():
-    """All incoming messages still awaiting a volunteer's decision, including
-    ones whose draft is still being made."""
+    """Returns all messages still waiting for the volunteer."""
     conn = get_connection()
     rows = conn.execute(
         "SELECT id, sender_id, content, draft_reply, flagged, created_at, content_flag, status, topic, knowledge "
@@ -187,7 +183,7 @@ def load_pending():
             "sender_id": r[1],
             "message": r[2],
             "draft_reply": r[3],
-            "flagged": None if r[4] is None else bool(r[4]),  # None = not classified yet
+            "flagged": None if r[4] is None else bool(r[4]),  # None means not classified yet
             "received_at": r[5],
             "content_flag": r[6] or "none",
             "status": r[7],
@@ -199,9 +195,7 @@ def load_pending():
 
 
 def mark_sent(row_id, sender_id, final_text):
-    """Records what was actually sent next to the AI draft (both are kept, so
-    draft vs sent can be compared), and adds it to the conversation history as
-    an outgoing message."""
+    """Saves the reply that was sent next to the draft, and adds it to the conversation."""
     conn = get_connection()
     conn.execute(
         "UPDATE messages SET status='sent', sent_reply=? WHERE id=?",
@@ -217,6 +211,7 @@ def mark_sent(row_id, sender_id, final_text):
 
 
 def save_feedback(row_id, feedback_json):
+    """Saves the feedback for a sent reply."""
     conn = get_connection()
     conn.execute("UPDATE messages SET feedback=? WHERE id=?", (feedback_json, row_id))
     conn.commit()
@@ -224,8 +219,7 @@ def save_feedback(row_id, feedback_json):
 
 
 def load_sent(limit=20, unscored_only=False):
-    """Most recent sent replies, newest first: the student's message, the AI
-    draft, what was sent, and the feedback JSON (None until scored)."""
+    """Returns the most recent sent replies, newest first, with the draft and any feedback."""
     conn = get_connection()
     rows = conn.execute(
         "SELECT id, sender_id, content, draft_reply, sent_reply, feedback, flagged, created_at FROM messages "
@@ -239,10 +233,7 @@ def load_sent(limit=20, unscored_only=False):
 
 
 def load_draft_use(limit=200):
-    """The live measure of the drafts (2026-12-06): for the most recent messages that had a draft and were
-    answered or closed, the draft, what the volunteer sent (None if closed without sending) and the status.
-    Same idea as the "edit rate" of agent-assist tools (Google Agent Assist, Zendesk, Front) and Koko's
-    send / edit / discard of GPT-3 drafts."""
+    """Returns recent drafts with what the volunteer sent, to show how often drafts are used or edited."""
     conn = get_connection()
     rows = conn.execute(
         "SELECT draft_reply, sent_reply, status FROM messages WHERE direction='incoming' AND draft_reply IS NOT NULL "
@@ -252,7 +243,7 @@ def load_draft_use(limit=200):
 
 
 def get_history_before(sender_id, row_id, limit=10):
-    """The conversation as it was when message row_id arrived (oldest first)."""
+    """Returns the conversation as it was when a message arrived, oldest first."""
     conn = get_connection()
     rows = conn.execute(
         "SELECT direction, content FROM messages WHERE student_key=? AND id < ? ORDER BY id DESC LIMIT ?",
@@ -263,6 +254,7 @@ def get_history_before(sender_id, row_id, limit=10):
 
 
 def mark_ignored(row_id):
+    """Marks a message as ignored by the volunteer."""
     conn = get_connection()
     conn.execute("UPDATE messages SET status='ignored' WHERE id=?", (row_id,))
     conn.commit()
@@ -270,12 +262,11 @@ def mark_ignored(row_id):
 
 
 def get_conversation(sender_id, limit=15, exclude_id=None):
-    """Most recent `limit` messages for one student, in chronological order -
-    both what they said and what was actually sent to them. exclude_id leaves
-    out the message currently being drafted, since it's already saved now and
-    would otherwise show up twice in the prompt. Messages that came AFTER it are left out too: a student
-    who sends two quick messages has both saved before the first is drafted (2026-11-20 test: the first
-    message's draft saw the second as earlier chat)."""
+    """
+    Returns a student's last messages, oldest first: what they wrote and what was sent.
+
+    exclude_id: the message being drafted. It and anything after it are left out.
+    """
     conn = get_connection()
     rows = conn.execute(
         "SELECT direction, content, created_at, technique, move FROM messages WHERE student_key=? AND id < ? "
@@ -283,30 +274,33 @@ def get_conversation(sender_id, limit=15, exclude_id=None):
         (hash_sender(sender_id), exclude_id if exclude_id is not None else 2 ** 62, limit),
     ).fetchall()
     conn.close()
-    rows.reverse()  # DESC got us the most recent ones; flip back to chronological order
+    rows.reverse()  # oldest first
     return [{"direction": r[0], "content": r[1], "created_at": r[2], "technique": r[3], "move": r[4]} for r in rows]
 
 
 def today_start():
-    """Midnight today in India time, as a UTC timestamp string like the ones stored."""
+    """Returns midnight today in India time, in the format the times are stored in."""
     midnight = datetime.now(IST).replace(hour=0, minute=0, second=0, microsecond=0)
     return midnight.astimezone(timezone.utc).isoformat()
 
 
 def get_today_conversation(sender_id, limit=10, exclude_id=None):
-    """Today's last `limit` messages for one student (fewer if there aren't that many)."""
+    """Returns a student's messages from today, oldest first."""
     return [m for m in get_conversation(sender_id, limit=limit, exclude_id=exclude_id)
             if m["created_at"] >= today_start()]
 
 
 def ist_day(created_at):
+    """Returns the India date of a stored time."""
     return datetime.fromisoformat(created_at).astimezone(IST).date()
 
 
 def get_last_chatting_days(sender_id, days=5, max_messages=80):
-    """Messages from the student's last `days` chatting days before today (the
-    dates they actually messaged, which can be spread over weeks), oldest first.
-    At most `max_messages`, keeping the newest, so the summary prompt stays small."""
+    """
+    Returns the messages from the student's last few chatting days before today, oldest first.
+
+    Chatting days are the days they wrote on, so they can be weeks apart.
+    """
     conn = get_connection()
     rows = conn.execute(
         "SELECT direction, content, created_at FROM messages WHERE student_key=? AND created_at < ? "
@@ -328,7 +322,7 @@ def get_last_chatting_days(sender_id, days=5, max_messages=80):
 
 
 def students_who_chatted_on(day):
-    """sender_ids of everyone who sent or got a message on that date (India time)."""
+    """Returns the ids of everyone who sent or got a message on that day."""
     start = datetime(day.year, day.month, day.day, tzinfo=IST)
     end = start + timedelta(days=1)
     conn = get_connection()
@@ -341,7 +335,7 @@ def students_who_chatted_on(day):
 
 
 def get_running_summary(sender_id):
-    """(summary, covered_until) or (None, "") if the student has no summary yet."""
+    """Returns the saved summary and the time it covers, or (None, "") if there is none."""
     conn = get_connection()
     row = conn.execute("SELECT summary, covered_until FROM running_summaries WHERE student_key=?",
                        (hash_sender(sender_id),)).fetchone()
@@ -350,6 +344,7 @@ def get_running_summary(sender_id):
 
 
 def save_running_summary(sender_id, summary, covered_until):
+    """Saves the summary, replacing the old one."""
     conn = get_connection()
     conn.execute("INSERT OR REPLACE INTO running_summaries (student_key, summary, covered_until) VALUES (?, ?, ?)",
                  (hash_sender(sender_id), summary, covered_until))
@@ -357,9 +352,9 @@ def save_running_summary(sender_id, summary, covered_until):
     conn.close()
 
 
-# --- mood per day (mood.py) ---
+# Moods
 def get_day_messages(sender_id, day):
-    """The student's own messages on that date (India time), oldest first."""
+    """Returns the student's own messages from one day, oldest first."""
     start = datetime(day.year, day.month, day.day, tzinfo=IST)
     end = start + timedelta(days=1)
     conn = get_connection()
@@ -373,7 +368,7 @@ def get_day_messages(sender_id, day):
 
 
 def save_mood(sender_id, day, mood, reason, corrected=False):
-    """One mood per student per day. An estimate never replaces a volunteer's correction."""
+    """Saves the mood of a day. An estimate never replaces a volunteer's correction."""
     conn = get_connection()
     key = hash_sender(sender_id)
     row = conn.execute("SELECT corrected FROM moods WHERE student_key=? AND day=?", (key, day.isoformat())).fetchone()
@@ -386,7 +381,7 @@ def save_mood(sender_id, day, mood, reason, corrected=False):
 
 
 def get_moods(sender_id, days=7):
-    """The student's last `days` recorded moods, oldest first: [{"day", "mood", "reason", "corrected"}]."""
+    """Returns the student's most recent saved moods, oldest first."""
     conn = get_connection()
     rows = conn.execute("SELECT day, mood, reason, corrected FROM moods WHERE student_key=? ORDER BY day DESC LIMIT ?",
                         (hash_sender(sender_id), days)).fetchall()
@@ -394,9 +389,9 @@ def get_moods(sender_id, days=7):
     return [{"day": r[0], "mood": r[1], "reason": r[2] or "", "corrected": bool(r[3])} for r in reversed(rows)]
 
 
-# --- student profile and the dashboard's student list (2026-11-19) ---
+# Student profiles and the dashboard's student list
 def save_student_name(sender_id, name):
-    """The name the student set in Telegram / WhatsApp, kept up to date (notes are left alone)."""
+    """Saves the name the student uses on Telegram or WhatsApp."""
     if not name:
         return
     conn = get_connection()
@@ -408,6 +403,7 @@ def save_student_name(sender_id, name):
 
 
 def save_student_notes(sender_id, notes):
+    """Saves the volunteer's notes about a student."""
     conn = get_connection()
     conn.execute("INSERT INTO students (student_key, sender_id, notes, updated_at) VALUES (?, ?, ?, ?) "
                  "ON CONFLICT(student_key) DO UPDATE SET notes=excluded.notes, updated_at=excluded.updated_at",
@@ -417,6 +413,7 @@ def save_student_notes(sender_id, notes):
 
 
 def get_student(sender_id):
+    """Returns a student's name and notes."""
     conn = get_connection()
     row = conn.execute("SELECT name, notes FROM students WHERE student_key=?", (hash_sender(sender_id),)).fetchone()
     conn.close()
@@ -424,8 +421,12 @@ def get_student(sender_id):
 
 
 def list_students(limit=100):
-    """Every student who wrote, newest activity first: waiting = messages still needing a reply
-    (drafting / pending / failed), risk = one of those is flagged."""
+    """
+    Returns every student, newest activity first.
+
+    waiting: how many messages still need a reply
+    risk: True if one of those is flagged
+    """
     conn = get_connection()
     rows = conn.execute("""
         SELECT m.sender_id, MAX(m.created_at),
@@ -441,13 +442,12 @@ def list_students(limit=100):
 
 
 def get_thread(sender_id, limit=40):
-    """The student's last `limit` messages, oldest first, with everything the dashboard shows."""
+    """Returns a student's last messages, oldest first, with everything the dashboard shows."""
     conn = get_connection()
     rows = conn.execute(
         "SELECT id, direction, content, status, draft_reply, flagged, content_flag, topic, created_at, sent_reply, "
         "knowledge FROM messages WHERE student_key=? ORDER BY id DESC LIMIT ?", (hash_sender(sender_id), limit)).fetchall()
     conn.close()
-    # knowledge added 13 Dec: without it the dashboard's "Knowledge used" line never showed (the value was saved)
     keys = ["id", "direction", "content", "status", "draft_reply", "flagged", "content_flag", "topic", "received_at",
             "sent_reply", "knowledge"]
     out = [dict(zip(keys, r)) for r in reversed(rows)]
@@ -459,7 +459,7 @@ def get_thread(sender_id, limit=40):
 
 
 def save_outgoing(sender_id, text):
-    """A message the volunteer sends without a waiting message to answer (e.g. a check-in)."""
+    """Saves a message the volunteer sent on their own, like a check-in."""
     conn = get_connection()
     conn.execute("INSERT INTO messages (student_key, sender_id, direction, content, created_at) "
                  "VALUES (?, ?, 'outgoing', ?, ?)",
@@ -469,7 +469,7 @@ def save_outgoing(sender_id, text):
 
 
 def get_chatting_days(sender_id):
-    """The dates (India time) the student wrote on, oldest first - for the bot's records lookup (2026-12-07)."""
+    """Returns the days the student wrote on, oldest first."""
     conn = get_connection()
     rows = conn.execute("SELECT created_at FROM messages WHERE student_key=? AND direction='incoming'",
                         (hash_sender(sender_id),)).fetchall()
@@ -478,7 +478,7 @@ def get_chatting_days(sender_id):
 
 
 def student_stats(sender_id):
-    """For the chat header: (messages in all, days the student wrote, last day they wrote) - 2026-12-06."""
+    """Returns the number of messages, the number of chatting days and the last day they wrote."""
     conn = get_connection()
     rows = conn.execute("SELECT direction, created_at FROM messages WHERE student_key=?",
                         (hash_sender(sender_id),)).fetchall()

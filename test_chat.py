@@ -1,15 +1,18 @@
+"""
+A test page that plays the student's phone.
+
+It sends messages to the server and shows the replies the volunteer sent from the dashboard.
+The server must be running: uvicorn main:app --port 8000
+Run with: streamlit run test_chat.py
+"""
 import requests
 import streamlit as st
 
 from storage import get_conversation
 
-# Testing only - plays the student's phone. Sends to /message (same pipeline as
-# whatsapp) and shows whatever the volunteer actually sent back from the dashboard.
-# Needs the API running: uvicorn main:app --port 8000
 API_URL = "http://127.0.0.1:8000/message"
 
-# Ready-made demo students (7 Dec): pick one, press "Send next message", answer it from the dashboard,
-# then send the next one. Written for the demo, not taken from the gold set.
+# made-up demo students, with the messages to send in order
 DEMO = {
     "1. Greeting, then exam panic (English)": ("test_demo01", [
         "hi",
@@ -55,6 +58,7 @@ if not sender_id.startswith("test_"):
 
 
 def send(text):
+    """Sends one message to the server as the test student."""
     try:
         response = requests.post(API_URL, json={"sender_id": sender_id, "message": text}, timeout=10)
     except requests.RequestException:

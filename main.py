@@ -1,3 +1,10 @@
+"""
+The server: receives student messages, then classifies and drafts each one.
+
+Each message is saved first, so the volunteer sees it straight away. The slow work
+(classifier, draft and mood) then runs in the background.
+Run with: uvicorn main:app --port 8000
+"""
 import os
 import uuid
 from datetime import datetime, timezone
@@ -15,22 +22,20 @@ from config import CLASSIFY_HISTORY, HISTORY_LIMIT
 
 load_dotenv()
 VERIFY_TOKEN = os.environ.get("WHATSAPP_VERIFY_TOKEN")
-# WhatsApp's message types that are not text, as the volunteer should read them
+# message types the bot can't read, with the name shown to the volunteer
 NON_TEXT = {"audio": "voice note", "image": "photo", "sticker": "sticker", "video": "video",
             "document": "file", "location": "location", "contacts": "contact card"}
 
 app = FastAPI()
 
 
-
-## this is for own testing part, without whastapp to replcated it.
+# a test message, sent without WhatsApp or Telegram
 class IncomingMessage(BaseModel):
     sender_id: str
     message: str
 
-# works the same as the whatsapp route below - replies instantly, drafting happens
-# in the background and the draft shows up in the dashboard. sender_id should start
-# with "test_" so test rows are easy to separate from real students later.
+
+# For testing. It works like the WhatsApp route below. Test ids should start with "test_".
 @app.post("/message")
 def receive_message(payload: IncomingMessage, background_tasks: BackgroundTasks):
     message_id = "test-" + uuid.uuid4().hex
@@ -41,6 +46,7 @@ def receive_message(payload: IncomingMessage, background_tasks: BackgroundTasks)
     return {"status": "received"}
 
 
+# WhatsApp calls this once to check that the server is ours
 @app.get("/whatsapp")
 def verify_webhook(request: Request):
     mode = request.query_params.get("hub.mode")
@@ -52,30 +58,31 @@ def verify_webhook(request: Request):
     return PlainTextResponse(content="Verification failed", status_code=403)
 
 
-# The message is already saved (status 'drafting') before this runs, so the
-# dashboard shows it straight away. This just fills in the same row.
 def do_the_slow_work(row_id, sender_id, message_text):
+    """
+    Classifies the message, writes the draft and updates the mood.
+
+    The message is already saved, so each step only adds to the same row.
+    """
     history = get_today_conversation(sender_id, limit=HISTORY_LIMIT, exclude_id=row_id)
     labels = {"escalate": False, "content_flag": "none", "topic": "none", "need": "none"}
     try:
-        # the classifier sees the last few messages too, for follow-ups and
-        # crises that build up over a few messages (also from yesterday)
+        # the classifier also sees earlier messages, including from previous days
         recent = get_conversation(sender_id, limit=CLASSIFY_HISTORY, exclude_id=row_id)
-        number = sum(m["direction"] == "incoming" for m in history) + 1  # which message of today this is
+        number = sum(m["direction"] == "incoming" for m in history) + 1  # the number of this message today
         labels = classify_message(message_text, format_history(recent, show_moves=True) if recent else "(none)",
                                   number=number)
-        # second check for harassment, by search - the classifier missed one on some runs
+        # a second check for harassment, in case the classifier missed it
         if labels["content_flag"] == "none" and harassment_by_search(message_text, labels["need"]):
             labels["content_flag"], labels["topic"] = "abuse_disclosure", "harassment_abuse_disclosure"
         save_classification(row_id, labels["escalate"], labels["content_flag"], labels["topic"])
     except Exception as e:
-        # if we can't tell, treat it as a crisis - a false alarm is better than
-        # a missed one. The volunteer sees why in the dashboard.
+        # if the check fails, treat the message as a risk, because a false alarm is better than a missed one
         print(f"classification failed for row {row_id}: {e}")
         save_classification(row_id, True, "classifier_failed")
 
     try:
-        # crisis guidance if this OR any earlier unanswered message was flagged
+        # a risk reply if this message or an earlier unanswered one was flagged
         draft = draft_reply(message_text, history, flagged=has_unanswered_flag(sender_id),
                             content_flag=labels["content_flag"], topic=labels["topic"], need=labels["need"],
                             strategy=labels.get("strategy"),
@@ -83,12 +90,12 @@ def do_the_slow_work(row_id, sender_id, message_text):
                             summary=earlier_days_summary(sender_id), sender_id=sender_id)
         save_draft(row_id, draft["reply"], draft["technique"], draft["move"], draft.get("knowledge"))
     except Exception as e:
-        # without this the row would be stuck on 'drafting' forever
+        # mark it as failed, so the volunteer knows to write the reply
         print(f"draft failed for row {row_id}: {e}")
         save_draft_failed(row_id)
 
     try:
-        # mood for the volunteer, after every 10 messages of the day - after the draft, so it never waits
+        # the mood comes last, so the draft never waits for it
         update_if_due(sender_id)
     except Exception as e:
         print(f"mood estimate failed for row {row_id}: {e}")
@@ -96,11 +103,11 @@ def do_the_slow_work(row_id, sender_id, message_text):
 
 @app.post("/whatsapp")
 async def receive_whatsapp(request: Request, background_tasks: BackgroundTasks):
+    """Receives a WhatsApp message, saves it and starts the slow work."""
 
     payload = await request.json()
 
-    # Meta also reports what happened to each reply we sent (sent / delivered / read / failed).
-    # Printed so a reply that never reached the student shows up in the server log with Meta's reason.
+    # WhatsApp also reports if our replies were delivered, so print that in the log
     try:
         for s in payload["entry"][0]["changes"][0]["value"].get("statuses", []):
             print(f"WhatsApp reply status: {s.get('status')}"
@@ -116,21 +123,19 @@ async def receive_whatsapp(request: Request, background_tasks: BackgroundTasks):
 
     sender_id = message_data["from"]
     message_id = message_data["id"]
-    if message_seen(message_id):  # Meta sent this one again
+    if message_seen(message_id):  # WhatsApp sent it twice
         return {"status": "duplicate"}
-    try:  # the name the student set in WhatsApp, for the volunteer's profile view
+    try:  # the student's WhatsApp name, for the dashboard
         save_student_name(sender_id, payload["entry"][0]["changes"][0]["value"]["contacts"][0]["profile"]["name"])
     except (KeyError, IndexError):
         pass
     kind = message_data.get("type", "text")
-    if kind == "reaction":  # an emoji on an earlier message - nothing to answer
+    if kind == "reaction":  # an emoji on a message needs no answer
         return {"status": "ignored"}
 
     received_at = datetime.fromtimestamp(int(message_data["timestamp"]), tz=timezone.utc).isoformat()
     if kind != "text":
-        # voice notes, photos, stickers...: the bot can't read them, so there is no
-        # classification or draft - the volunteer sees what came in and writes the reply.
-        # (Before this, any non-text message crashed this route with a KeyError.)
+        # the bot can't read voice notes or photos, so the volunteer answers these
         note = f"[the student sent a {NON_TEXT.get(kind, "message the bot can't read")} - the dashboard can't show it]"
         row_id = save_incoming(sender_id, note, message_id=message_id, received_at=received_at)
         save_classification(row_id, False, "not_text")

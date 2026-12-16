@@ -1,17 +1,11 @@
-"""Mood tracker: the bot's estimate of how a student was feeling on a day they chatted,
-for the volunteer only (dashboard) - the student never sees it.
+"""
+The mood tracker: estimates how a student felt on a day they chatted.
 
-One LLM call reads the student's own messages of that day and picks one of five moods
-with a short reason. It is an estimate from text, not a measurement or a diagnosis, and
-it does not replace the crisis flag. A volunteer can correct it on the dashboard; a
-corrected mood is not estimated again.
+Only the volunteer sees it, on the dashboard. It is an estimate from text, not a diagnosis,
+and it doesn't replace the risk flag. If a volunteer corrects it, it is not estimated again.
+It runs after every few messages in a day, and at night for everyone who chatted (summarize_day.py).
 
-When it runs:
-- after every MOOD_EVERY student messages in a day (main.py, after the draft is saved,
-  so the draft never waits for it)
-- in the nightly job for everyone who chatted yesterday (summarize_day.py), so short
-  chats get a mood too
-By hand, for today:  python mood.py <sender_id>
+Run with: python mood.py <sender_id>
 """
 import json
 import sys
@@ -23,7 +17,7 @@ from config import DRAFT_MODEL, NUM_CTX, KEEP_ALIVE
 from storage import IST, get_day_messages, save_mood
 
 MOODS = ["very low", "low", "mixed", "okay", "good"]
-MOOD_EVERY = 10  # student messages in a day between two estimates
+MOOD_EVERY = 10  # student messages between two estimates
 
 MOOD_PROMPT = """Below are the messages one student sent to a peer-support chat in one day, oldest first. Messages can be in English, Hindi or Hinglish.
 
@@ -44,8 +38,7 @@ Messages:
 
 
 def estimate_mood(sender_id, day=None):
-    """Estimates and saves the mood of that day (today if None). Returns (mood, reason),
-    or None if the student sent nothing that day."""
+    """Estimates and saves the mood of a day (today if None). Returns the mood and reason, or None if there are no messages."""
     day = day or datetime.now(IST).date()
     messages = get_day_messages(sender_id, day)
     if not messages:
@@ -60,7 +53,7 @@ def estimate_mood(sender_id, day=None):
 
 
 def update_if_due(sender_id):
-    """Called after each draft: a new estimate after every MOOD_EVERY student messages today."""
+    """Makes a new estimate after every MOOD_EVERY student messages today."""
     count = len(get_day_messages(sender_id, datetime.now(IST).date()))
     if count and count % MOOD_EVERY == 0:
         return estimate_mood(sender_id)

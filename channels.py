@@ -1,9 +1,7 @@
-"""Sending a reply to the student on the channel they wrote from (used by the dashboard).
+"""
+Sends a reply to the student on the app they wrote from.
 
-- WhatsApp: sender_id is the phone number (WhatsApp Cloud API, tokens in .env).
-- Telegram: sender_id is "tg_" + the chat id (telegram_bot.py, token in .env) - the backup channel
-  while the WhatsApp account is under review (2026-11-18).
-Returns {} if sent, else {"error": {"message": ...}}.
+Telegram ids start with "tg_". Any other id is a WhatsApp phone number. The tokens are in .env.
 """
 import os
 
@@ -15,11 +13,13 @@ TELEGRAM_PREFIX = "tg_"
 
 
 def is_telegram(sender_id):
+    """True if this student wrote on Telegram."""
     return sender_id.startswith(TELEGRAM_PREFIX)
 
 
 def send(sender_id, text):
-    if sender_id.startswith("test_"):  # test_chat.py students: the reply is only saved, test_chat.py shows it
+    """Sends the text. Returns {} if it was sent, otherwise {"error": {"message": ...}}."""
+    if sender_id.startswith("test_"):  # a test student, so nothing is really sent
         return {}
     try:
         if is_telegram(sender_id):
