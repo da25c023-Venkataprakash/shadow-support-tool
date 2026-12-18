@@ -1,112 +1,150 @@
 # Shadow Support Tool
 
-**Author:** Venkata Prakash
-**Supervisors:** Dr. Sudarsun Santhiappan, Jian Lu
-**Timeline:** July – December 2026
+A local language-model assistant that drafts replies for university peer-support volunteers, in English, Hindi and Hinglish.
 
-## 1. What This Project Does
+**Author:** Venkata Prakash Nallamothula
+**Programme:** Joint MSc in Data Science and Artificial Intelligence, IIT Madras and the University of Birmingham
+**Supervisors:** Dr. Sudarsun Santhiappan and Jian Lu
+**Period:** July to December 2026
 
-A student sends a message to a peer-support volunteer on WhatsApp. Before the
-volunteer sees it, this system reads the message, finds relevant guidance
-from a knowledge base, and writes a draft reply using a local LLM. It also
-checks if the message looks like a serious risk case. Nothing is ever sent to
-the student automatically — a human volunteer sees the draft and the risk
-flag on a separate dashboard, and only what they choose to send actually goes
-back to the student.
+## What it does
 
-The core idea is retrieval-augmented generation (RAG): instead of training a
-model on conversation data (which we don't have), every draft is grounded in
-specific guideline text pulled at the moment of generation. This means a
-reply can be traced back to the guidance it came from, and the knowledge base
-can be updated without retraining anything.
+A student writes to a peer-support service on Telegram. The system reads the message, checks it for suicide risk, harassment and misuse, finds guidance from a small knowledge base, and writes a draft reply. A volunteer sees the whole chat, the draft and any risk warning on a dashboard, and decides what is sent. **Nothing is ever sent to a student automatically.**
 
-This is a research project, not something deployed to real students yet.
+The language model, Gemma 4 12B, runs on the laptop through Ollama, so no conversation is sent to an online AI service. IIT Madras and its student support group MITR are used as a case study. MITR has not reviewed or used the system, and no real students took part in testing.
 
-## 2. Research Questions
+## Screenshots
 
+The volunteer Inbox. The left column lists the chats, the middle shows the conversation with a risk warning and the draft reply, and the right column shows notes, mood and a summary of earlier days. Names are hidden.
 
+![Inbox](docs/screenshots/inbox.png)
 
+The Practice page. A volunteer writes their own reply to a past or training message, then sees the checklist feedback, the bot's draft and the reply that was sent.
 
-## 3. How It Works, Step by Step
+![Practice](docs/screenshots/practice.png)
 
-1. A student sends a WhatsApp message.
-2. WhatsApp delivers it to our server through a webhook (a URL Meta calls
-   whenever a message arrives).
-3. The server searches the knowledge base for the most relevant guidance —
-   this is a meaning-based search, not just matching keywords.
-4. A local LLM (Gemma, run through Ollama) writes a draft reply, using that
-   guidance as context.
-5. A separate check looks at the message and flags it if it sounds like a
-   serious risk situation.
-6. The message, the draft, and the risk flag are saved to a queue.
-7. A volunteer opens a dashboard, reads the message and the draft, and can
-   edit it, send it, or ignore it.
-8. Only the volunteer's own decision ever reaches the student. The system
-   never sends anything by itself.
+## How a message is handled
 
-Everything runs locally — no message content or model calls leave the
-machine.
+1. **Classifier** (`escalation.py`). Gemma reads the new message and up to 20 earlier messages. In one call it decides crisis, content flag (misuse or harassment disclosure), topic, the student's need, language, a short reason and the reply type.
+2. **Smaller checks** (`escalation.py`, `generate.py`). A language check (English or Hinglish), a warning-signs check for hinted suicide risk (only when the classifier found no crisis), and a second harassment check.
+3. **Path.** Misuse, harassment disclosure, crisis or an ordinary reply, in that order.
+4. **Knowledge search** (`knowledge.py`). 51 situation cards, 18 CBT techniques and 18 campus services, searched with `mxbai-embed-large` and Chroma. Gemma picks the best entry from the closest few.
+5. **Record lookup** (`generate.py`). When a reply needs a fact from an earlier day, Gemma can call three tools that read only this student's stored chats.
+6. **Writer** (`generate.py`). Gemma writes the reply from the guidance, the chat, the reply type's definition and two real example replies from ESConv. Crisis replies follow steps based on the WHO mhGAP guide.
+7. **Checks** (`generate.py`). Contacts not on the verified list, replies in the wrong language, blame and length.
+8. **Dashboard** (`dashboard.py`). The volunteer sends, edits or ignores the draft.
 
-## 4. Repository Structure
+## Requirements
 
-```text
-researchproject/
-├── README.md
-├── docs/
-│   ├── limitations.md         (real constraints in the current design)
-│   └── future_work.md         (deferred work, revisit later)
-├── knowledge_base/
-│   ├── example_guideline.txt      (sample, real content not collected yet)
-│   └── escalation_guidelines.txt  (sample guidelines, adapted from WHO)
-├── data/
-│   ├── chroma_db/              (the vector database, built by ingest.py)
-│   └── pending_messages.json   (queue of messages waiting for a volunteer)
-├── ingest.py           (loads, chunks, embeds, and stores the knowledge base)
-├── generate.py         (retrieves guidance and drafts a reply)
-├── escalation.py       (checks a message for serious risk)
-├── storage.py          (reads/writes the pending-message queue)
-├── whatsapp_send.py    (sends an approved reply out through WhatsApp)
-├── main.py             (the server: WhatsApp webhook + a manual test route)
-├── dashboard.py         (the volunteer's review screen, built with Streamlit)
-└── requirements.txt
+- Windows, macOS or Linux with Python 3.13 (3.11 or newer should work)
+- [Ollama](https://ollama.com), and a graphics card with about 8 GB of memory for Gemma 4 12B (it was built on an RTX 3070 Ti laptop)
+- A Telegram bot token from [@BotFather](https://t.me/BotFather), only if you want to chat through Telegram
+
+## How to install
+
+```bash
+git clone https://github.com/da25c023-Venkataprakash/shadow-support-tool.git
+cd shadow-support-tool
+python -m venv venv
+venv\Scripts\activate          # on macOS or Linux: source venv/bin/activate
+pip install -r requirements.txt
+
+ollama pull gemma4:12b
+ollama pull mxbai-embed-large
 ```
 
-## 5. Status Log
+Create a file called `.env` in the project folder. It is never committed.
 
-- Retrieval pipeline: built and verified. Knowledge base is chunked, embedded
-  with `mxbai-embed-large` via Ollama, and stored in a local Chroma vector
-  database. Checked by confirming a genuinely relevant chunk scores closer
-  than an irrelevant one.
-- Draft generation: built. Retrieved guidance is grounded into a prompt sent
-  to a local Gemma model, producing a draft reply written like a counselor,
-  not a chatbot.
-- Escalation checking: built, using the same local LLM to judge risk. Still
-  early — treated as a first pass, not a final version.
-- Storage: built, a simple JSON queue holding each message, its draft, its
-  risk flag, and whether a volunteer has acted on it yet.
-- Volunteer dashboard: built with Streamlit. Shows pending messages with
-  timestamps, lets a volunteer edit and send a reply, or ignore it.
-- Real WhatsApp connection: built and tested with real messages, using
-  Meta's WhatsApp Business API and a webhook (tunnelled through ngrok during
-  development).
-- Not done yet: real knowledge base content (still just 2 sample files),
-  version control / GitHub setup, and a CI/CD pipeline.
+```text
+TELEGRAM_BOT_TOKEN=your-telegram-bot-token
+# only for WhatsApp, which is built but not in use:
+WHATSAPP_VERIFY_TOKEN=
+WHATSAPP_ACCESS_TOKEN=
+WHATSAPP_PHONE_NUMBER_ID=
+```
 
-## 6. Tools and Methodology Notes
+Build the search indexes from the knowledge files. Run this again after changing any knowledge file.
 
-Built with LangChain (chunking, embedding, retrieval), ChromaDB (vector
-storage), and Ollama (running models locally — `mxbai-embed-large` for
-embeddings, `gemma4:e2b` for drafting). FastAPI handles the webhook and
-server logic; Streamlit runs the volunteer dashboard. Everything runs
-offline — no data leaves the machine.
+```bash
+python knowledge.py
+```
 
-LangChain was chosen over a fully hand-written pipeline to move faster, at
-the cost of being less line-by-line defensible than custom code — a
-deliberate tradeoff, not an oversight.
+The models, limits and file paths can be changed in `config.py`.
 
-Considering `bge-m3` for cross-lingual (Hindi) retrieval later — see
-[`docs/future_work.md`](docs/future_work.md).
+## How to run
 
-See [`docs/limitations.md`](docs/limitations.md) and
-[`docs/future_work.md`](docs/future_work.md) for what's deliberately out of
-scope right now, and why.
+Start Ollama, then open two terminals in the project folder.
+
+```bash
+# terminal 1: receives Telegram messages and writes the drafts
+python telegram_bot.py
+
+# terminal 2: the volunteer dashboard, opens at http://localhost:8501
+streamlit run dashboard.py
+```
+
+Now write to your bot on Telegram. The message appears on the dashboard, and the draft follows when the model has finished.
+
+**Without Telegram.** You can play the student from a test page instead:
+
+```bash
+uvicorn main:app --port 8000       # the server
+streamlit run test_chat.py --server.port 8502   # the student's side, with ready-made demo messages
+streamlit run dashboard.py         # the volunteer's side
+```
+
+Test students have ids starting with `test_`.
+
+**Volunteer feedback.** `python feedback.py` scores every sent reply against the 18-check checklist in `rubric.py`, and the result appears on the dashboard's My feedback page.
+
+## Folders
+
+```text
+├── main.py               the server (test route and WhatsApp webhook) and the work done for each message
+├── telegram_bot.py       receives Telegram messages
+├── channels.py           sends a reply back on Telegram or WhatsApp
+├── escalation.py         the classifier and the smaller checks
+├── generate.py           knowledge search, record lookup, the writer and the reply checks
+├── knowledge.py          loads the knowledge files and builds the search indexes
+├── mood.py               the daily mood shown on the dashboard
+├── summarize_day.py      the summary of earlier days given to the writer
+├── rubric.py, feedback.py the 18-check checklist and the volunteer feedback
+├── local_score.py        an experimental 1 to 5 score from a small local grading model (English only, not reliable; see Section 5.4 of the report)
+├── dashboard.py          the volunteer dashboard (Streamlit)
+├── test_chat.py          a test page that plays the student
+├── config.py             all settings
+├── knowledge_cards/      51 situation cards, one file per topic
+├── knowledge_base/       CBT techniques, crisis steps, reply types and their sources
+├── campus/               18 IIT Madras services
+├── datasets/             the test sets used in the report (see datasets/README.md)
+├── evaluation/           test scripts, the gold set, judge files and every run's results
+└── docs/                 screenshots and project notes
+```
+
+## Results
+
+From the report. Full details and where each number comes from are in the report's Appendix B.
+
+| What was tested | Result |
+|---|---|
+| Replies as good as a checked example, 70 cases never used for a change | 27 to 43 (judge A), 23 to 41 (judge B) |
+| Risk messages flagged (gold set and warning-signs set) | 50 of 51, with 9 false alarms among 109 safe messages |
+| Re-check on the final version | 19 of 20 risk messages, the same as before |
+| Role-play pilot, 10 chats | no crisis missed, 7 ended with an agreed step, 8 of 60 replies broke a design rule |
+| CBT technique picked correctly | 29 of 36 |
+| Campus questions answered correctly | 9 of 9 |
+
+## Data and privacy
+
+- Real conversations are stored only in `data/conversations.db` on the laptop. Databases, tokens and search indexes are excluded by `.gitignore`.
+- The test sets contain no real student messages. They were taken from ESConv or generated with a language model, and checked by hand.
+- [ESConv](https://github.com/thu-coai/Emotional-Support-Conversation) (Liu et al., 2021) is used for academic research only, under its CC BY-NC 4.0 licence. It is not included in this repository.
+- Messages sent through Telegram pass through Telegram's servers.
+
+## Limitations
+
+This is a research prototype, not a service for real students. The replies were judged by AI models and checked by hand in part, but not rated by a counsellor. The test sets are small. See Chapter 6 of the report.
+
+## Use of AI tools
+
+The core pipeline (classifier, checks, knowledge search and writer) was designed and written by me, and an AI assistant (Claude) helped to improve and restructure the code and add improvements. The dashboard and the evaluation scripts were built mostly with AI help, over several rounds in which I reviewed and changed them.

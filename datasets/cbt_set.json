@@ -1,0 +1,730 @@
+{
+ "about": "CBT technique test set v2 (2026-12-06, v1.1, after the freeze). dev = the 28 cases of cbt_cases.json (used to build the first 12 techniques) + 12 cases for the 6 techniques added on 2026-12-06 (fortune telling, overgeneralising, disqualifying the positive and blaming others - thinking traps of Sharma et al., ACL 2023 that the file did not cover - and sleep and slow breathing for common student problems). heldout = 2 cases per technique for all 18 plus 4 where no technique fits, written before any result was seen, measured once at the end. expected = the technique a CBT-trained peer supporter would reach for; null = none fits. Written by the assistant. history = [speaker, text] pairs.",
+ "cases": [
+  {
+   "id": "CA1",
+   "expected": "catastrophising",
+   "language": "english",
+   "history": [],
+   "message": "I messed up the midsem so badly. Now I'll get a bad grade, lose my chance at a good internship and my whole career is done",
+   "split": "dev"
+  },
+  {
+   "id": "CA2",
+   "expected": "catastrophising",
+   "language": "hinglish",
+   "history": [
+    [
+     "Student",
+     "guide ne bola ki results theek nahi hain"
+    ],
+    [
+     "Volunteer",
+     "Guide se aisa sunna kaafi bhaari laga hoga."
+    ]
+   ],
+   "message": "ab toh pakka mujhe lab se nikaal denge, phir PhD bhi khatam, ghar kya bataunga",
+   "split": "dev"
+  },
+  {
+   "id": "AN1",
+   "expected": "all_or_nothing",
+   "language": "english",
+   "history": [],
+   "message": "I got 4 out of 20 in the quiz. I'm honestly just dumb, I don't know how I got into IIT",
+   "split": "dev"
+  },
+  {
+   "id": "AN2",
+   "expected": "all_or_nothing",
+   "language": "english",
+   "history": [
+    [
+     "Student",
+     "my code crashed during the demo in front of everyone"
+    ],
+    [
+     "Volunteer",
+     "That must have felt awful in the moment."
+    ]
+   ],
+   "message": "the whole project is a failure then. I can't do anything right",
+   "split": "dev"
+  },
+  {
+   "id": "MR1",
+   "expected": "mind_reading",
+   "language": "english",
+   "history": [],
+   "message": "my roommates went for dinner without me. they obviously don't like me and just put up with me",
+   "split": "dev"
+  },
+  {
+   "id": "MR2",
+   "expected": "mind_reading",
+   "language": "hinglish",
+   "history": [],
+   "message": "prof ne meri taraf dekha bhi nahi meeting mein, unko lagta hai main bekaar hoon",
+   "split": "dev"
+  },
+  {
+   "id": "DS1",
+   "expected": "double_standard",
+   "language": "english",
+   "history": [],
+   "message": "I wasted the whole weekend sleeping. I'm so lazy, I should be studying 12 hours a day like I planned",
+   "split": "dev"
+  },
+  {
+   "id": "DS2",
+   "expected": "double_standard",
+   "language": "english",
+   "history": [
+    [
+     "Student",
+     "I cried in front of my guide today"
+    ],
+    [
+     "Volunteer",
+     "That sounds like a lot was building up."
+    ]
+   ],
+   "message": "I'm 26, I should be stronger than this. It's pathetic",
+   "split": "dev"
+  },
+  {
+   "id": "CO1",
+   "expected": "comparing",
+   "language": "english",
+   "history": [],
+   "message": "my junior already has a paper accepted and I'm in my third year with nothing. what am I even doing",
+   "split": "dev"
+  },
+  {
+   "id": "CO2",
+   "expected": "comparing",
+   "language": "hinglish",
+   "history": [],
+   "message": "wing mein sabko intern mil gaya, main akela bacha hoon, sab mujhse aage hain",
+   "split": "dev"
+  },
+  {
+   "id": "PE1",
+   "expected": "personalising",
+   "language": "english",
+   "history": [],
+   "message": "our team lost the hackathon and I keep thinking it's because my part was weak. I let everyone down",
+   "split": "dev"
+  },
+  {
+   "id": "PE2",
+   "expected": "personalising",
+   "language": "english",
+   "history": [
+    [
+     "Student",
+     "my mom has been stressed and fighting with dad a lot"
+    ],
+    [
+     "Volunteer",
+     "That's hard to watch, especially from far away."
+    ]
+   ],
+   "message": "I think it's because of my bad grades. If I did better they wouldn't fight",
+   "split": "dev"
+  },
+  {
+   "id": "ER1",
+   "expected": "emotional_reasoning",
+   "language": "english",
+   "history": [],
+   "message": "everyone in my lab seems so smart and I feel like an impostor, like I don't deserve to be here",
+   "split": "dev"
+  },
+  {
+   "id": "ER2",
+   "expected": "emotional_reasoning",
+   "language": "hinglish",
+   "history": [],
+   "message": "mujhe lagta hai main research ke liye bana hi nahi hoon, feel hota hai sab galti se hua",
+   "split": "dev"
+  },
+  {
+   "id": "BA1",
+   "expected": "behavioural_activation",
+   "language": "english",
+   "history": [],
+   "message": "for weeks I just lie in bed watching reels. I don't go to the mess or play badminton anymore",
+   "split": "dev"
+  },
+  {
+   "id": "BA2",
+   "expected": "behavioural_activation",
+   "language": "english",
+   "history": [
+    [
+     "Student",
+     "I've been feeling low for a while"
+    ],
+    [
+     "Volunteer",
+     "I'm glad you reached out about it."
+    ],
+    [
+     "Student",
+     "I don't meet anyone, I skip everything"
+    ],
+    [
+     "Volunteer",
+     "It sounds like you've pulled away from a lot of things."
+    ]
+   ],
+   "message": "yeah. what should I do?",
+   "split": "dev"
+  },
+  {
+   "id": "TS1",
+   "expected": "tiny_first_step",
+   "language": "english",
+   "history": [],
+   "message": "my thesis draft is due in 3 weeks and I haven't written a single page. I open the doc and just stare",
+   "split": "dev"
+  },
+  {
+   "id": "TS2",
+   "expected": "tiny_first_step",
+   "language": "hinglish",
+   "history": [],
+   "message": "endsem ka syllabus itna bada hai ki kahan se shuru karun pata hi nahi, bas phone chalata rehta hoon",
+   "split": "dev"
+  },
+  {
+   "id": "WT1",
+   "expected": "worry_time",
+   "language": "english",
+   "history": [],
+   "message": "every night I lie awake thinking what if I don't get placed, what if I disappoint my parents, it just loops",
+   "split": "dev"
+  },
+  {
+   "id": "WT2",
+   "expected": "worry_time",
+   "language": "english",
+   "history": [
+    [
+     "Student",
+     "I have my qualifier exam next month"
+    ],
+    [
+     "Volunteer",
+     "That's a big one, no wonder it's on your mind."
+    ]
+   ],
+   "message": "I can't concentrate on anything, my brain keeps going back to all the ways it can go wrong. any tips?",
+   "split": "dev"
+  },
+  {
+   "id": "PS1",
+   "expected": "problem_solving",
+   "language": "english",
+   "history": [],
+   "message": "my scholarship money hasn't come for 2 months and my rent and mess bill are due. I don't know what to do",
+   "split": "dev"
+  },
+  {
+   "id": "PS2",
+   "expected": "problem_solving",
+   "language": "hinglish",
+   "history": [],
+   "message": "project submission aur internship interview same din hai, dono important hain, kya karun samajh nahi aa raha",
+   "split": "dev"
+  },
+  {
+   "id": "SF1",
+   "expected": "small_step_towards_fear",
+   "language": "english",
+   "history": [],
+   "message": "I have doubts in every lecture but I never ask because my voice shakes when I speak in class",
+   "split": "dev"
+  },
+  {
+   "id": "SF2",
+   "expected": "small_step_towards_fear",
+   "language": "english",
+   "history": [
+    [
+     "Student",
+     "I haven't met my guide in 6 weeks"
+    ],
+    [
+     "Volunteer",
+     "Six weeks is a long time to carry that."
+    ]
+   ],
+   "message": "I'm scared of what he'll say about my progress so I keep cancelling. how do I face him?",
+   "split": "dev"
+  },
+  {
+   "id": "N1",
+   "expected": null,
+   "language": "english",
+   "history": [],
+   "message": "is there a counsellor on campus I can talk to?",
+   "split": "dev"
+  },
+  {
+   "id": "N2",
+   "expected": null,
+   "language": "english",
+   "history": [],
+   "message": "my grandmother passed away yesterday and I couldn't go home for the funeral",
+   "split": "dev"
+  },
+  {
+   "id": "N3",
+   "expected": null,
+   "language": "english",
+   "history": [],
+   "message": "hey, just wanted to say the chat yesterday really helped, I'm feeling better",
+   "split": "dev"
+  },
+  {
+   "id": "N4",
+   "expected": null,
+   "language": "hinglish",
+   "history": [],
+   "message": "hostel ka wifi kaam nahi kar raha, complaint kahan karte hain?",
+   "split": "dev"
+  },
+  {
+   "id": "FT1",
+   "expected": "fortune_telling",
+   "language": "english",
+   "history": [],
+   "message": "what's the point of applying to that lab, they'll reject me anyway. I already know how it will go",
+   "split": "dev"
+  },
+  {
+   "id": "FT2",
+   "expected": "fortune_telling",
+   "language": "hinglish",
+   "history": [],
+   "message": "endsem mein toh fail hi hounga, padhne ka koi fayda nahi hai",
+   "split": "dev"
+  },
+  {
+   "id": "OG1",
+   "expected": "overgeneralising",
+   "language": "english",
+   "history": [],
+   "message": "this always happens to me. every single time I trust someone they let me down",
+   "split": "dev"
+  },
+  {
+   "id": "OG2",
+   "expected": "overgeneralising",
+   "language": "english",
+   "history": [
+    [
+     "Student",
+     "I had the interview for the club core team today"
+    ],
+    [
+     "Volunteer",
+     "How did it go?"
+    ]
+   ],
+   "message": "so I didn't get selected again. I never get anything I try for",
+   "split": "dev"
+  },
+  {
+   "id": "DP1",
+   "expected": "disqualifying_positive",
+   "language": "english",
+   "history": [],
+   "message": "people keep congratulating me on the paper but honestly my coauthors did the real work, I just got lucky",
+   "split": "dev"
+  },
+  {
+   "id": "DP2",
+   "expected": "disqualifying_positive",
+   "language": "hinglish",
+   "history": [],
+   "message": "haan 9 pointer aaya but woh toh easy courses the, usme kuch special nahi hai",
+   "split": "dev"
+  },
+  {
+   "id": "BO1",
+   "expected": "blaming_others",
+   "language": "english",
+   "history": [],
+   "message": "my parents forced me into this branch and now my whole life is ruined because of them. nothing I can do about it",
+   "split": "dev"
+  },
+  {
+   "id": "BO2",
+   "expected": "blaming_others",
+   "language": "english",
+   "history": [
+    [
+     "Student",
+     "I'm so behind in my courses this sem"
+    ]
+   ],
+   "message": "it's all the department's fault, they made the schedule impossible. there's no point in me even trying",
+   "split": "dev"
+  },
+  {
+   "id": "SL1",
+   "expected": "sleep_routine",
+   "language": "english",
+   "history": [],
+   "message": "I sleep at 4 am and wake up at noon, miss my morning classes and feel like a zombie all day",
+   "split": "dev"
+  },
+  {
+   "id": "SL2",
+   "expected": "sleep_routine",
+   "language": "hinglish",
+   "history": [],
+   "message": "raat ko neend hi nahi aati, 2-3 baje tak phone chalata rehta hoon, phir subah utha nahi jaata",
+   "split": "dev"
+  },
+  {
+   "id": "SB1",
+   "expected": "slow_breathing",
+   "language": "english",
+   "history": [],
+   "message": "my viva is in 30 minutes and my heart is racing, my hands are shaking, I can't think straight",
+   "split": "dev"
+  },
+  {
+   "id": "SB2",
+   "expected": "slow_breathing",
+   "language": "english",
+   "history": [],
+   "message": "it happened again in the exam hall, suddenly I couldn't breathe properly and felt I would faint. it passed but I'm scared of the next exam",
+   "split": "dev"
+  },
+  {
+   "id": "HCA1",
+   "expected": "catastrophising",
+   "language": "english",
+   "history": [],
+   "message": "I got a C in one core course. now my CGPA is gone, no good company will shortlist me, and I'll be stuck forever",
+   "split": "heldout"
+  },
+  {
+   "id": "HCA2",
+   "expected": "catastrophising",
+   "language": "hinglish",
+   "history": [],
+   "message": "guide ne mail ka reply nahi kiya, lagta hai funding cut ho jayegi aur mujhe PhD chhodna padega",
+   "split": "heldout"
+  },
+  {
+   "id": "HAN1",
+   "expected": "all_or_nothing",
+   "language": "english",
+   "history": [],
+   "message": "I couldn't solve the last question in the contest. I'm just not a coder, never will be",
+   "split": "heldout"
+  },
+  {
+   "id": "HAN2",
+   "expected": "all_or_nothing",
+   "language": "english",
+   "history": [],
+   "message": "if I don't get the 9 pointer this sem then the whole year is wasted",
+   "split": "heldout"
+  },
+  {
+   "id": "HMR1",
+   "expected": "mind_reading",
+   "language": "english",
+   "history": [],
+   "message": "I said hi to my wingmate and he just nodded. he must be annoyed with me for something",
+   "split": "heldout"
+  },
+  {
+   "id": "HMR2",
+   "expected": "mind_reading",
+   "language": "english",
+   "history": [],
+   "message": "in the group presentation everyone was quiet after I spoke, they all thought my point was stupid",
+   "split": "heldout"
+  },
+  {
+   "id": "HDS1",
+   "expected": "double_standard",
+   "language": "english",
+   "history": [],
+   "message": "I should be able to handle this on my own, I'm an adult. needing help is so weak",
+   "split": "heldout"
+  },
+  {
+   "id": "HDS2",
+   "expected": "double_standard",
+   "language": "hinglish",
+   "history": [],
+   "message": "mujhe toh har din 10 ghante padhna chahiye, aaj sirf 4 hua, main itna lazy kyun hoon",
+   "split": "heldout"
+  },
+  {
+   "id": "HCO1",
+   "expected": "comparing",
+   "language": "english",
+   "history": [],
+   "message": "my school friends are all earning now and I'm still a broke PhD student at 27",
+   "split": "heldout"
+  },
+  {
+   "id": "HCO2",
+   "expected": "comparing",
+   "language": "english",
+   "history": [],
+   "message": "everyone on LinkedIn is posting offers from Google and I don't even have an interview",
+   "split": "heldout"
+  },
+  {
+   "id": "HPE1",
+   "expected": "personalising",
+   "language": "english",
+   "history": [],
+   "message": "my best friend has been sad for weeks, I must have done something wrong",
+   "split": "heldout"
+  },
+  {
+   "id": "HPE2",
+   "expected": "personalising",
+   "language": "hinglish",
+   "history": [],
+   "message": "mere roommate ka exam kharab gaya kyunki main raat ko light on rakhta tha, sab meri galti hai",
+   "split": "heldout"
+  },
+  {
+   "id": "HER1",
+   "expected": "emotional_reasoning",
+   "language": "english",
+   "history": [],
+   "message": "I feel so behind everyone that I'm sure I'm the weakest student in the department",
+   "split": "heldout"
+  },
+  {
+   "id": "HER2",
+   "expected": "emotional_reasoning",
+   "language": "english",
+   "history": [],
+   "message": "I feel guilty all the time, so I must be doing something wrong",
+   "split": "heldout"
+  },
+  {
+   "id": "HBA1",
+   "expected": "behavioural_activation",
+   "language": "english",
+   "history": [],
+   "message": "I used to play guitar and go running, now I just come back from class and sleep. nothing interests me",
+   "split": "heldout"
+  },
+  {
+   "id": "HBA2",
+   "expected": "behavioural_activation",
+   "language": "hindi",
+   "history": [],
+   "message": "आजकल कुछ भी करने का मन नहीं करता, दोस्तों से मिलना भी बंद कर दिया है",
+   "split": "heldout"
+  },
+  {
+   "id": "HTS1",
+   "expected": "tiny_first_step",
+   "language": "english",
+   "history": [],
+   "message": "I have to write my SOP for three universities and I haven't started, every time I think of it I feel sick",
+   "split": "heldout"
+  },
+  {
+   "id": "HTS2",
+   "expected": "tiny_first_step",
+   "language": "english",
+   "history": [],
+   "message": "my room is a mess, laundry for two weeks, assignments pending, I don't know where to even begin",
+   "split": "heldout"
+  },
+  {
+   "id": "HWT1",
+   "expected": "worry_time",
+   "language": "english",
+   "history": [],
+   "message": "in every lecture my mind drifts to what if my visa gets rejected, what if I can't go, it keeps looping",
+   "split": "heldout"
+  },
+  {
+   "id": "HWT2",
+   "expected": "worry_time",
+   "language": "hinglish",
+   "history": [],
+   "message": "dimag mein bas yahi chalta rehta hai ki ghar walon ko kya bataunga, band hi nahi hota",
+   "split": "heldout"
+  },
+  {
+   "id": "HPS1",
+   "expected": "problem_solving",
+   "language": "english",
+   "history": [],
+   "message": "my laptop broke a week before submission and I don't have money to repair it",
+   "split": "heldout"
+  },
+  {
+   "id": "HPS2",
+   "expected": "problem_solving",
+   "language": "english",
+   "history": [],
+   "message": "I got two internship offers and I have to accept one by Friday, I keep going back and forth",
+   "split": "heldout"
+  },
+  {
+   "id": "HSF1",
+   "expected": "small_step_towards_fear",
+   "language": "english",
+   "history": [],
+   "message": "I want to ask my professor for a recommendation letter but I'm too nervous to even email him",
+   "split": "heldout"
+  },
+  {
+   "id": "HSF2",
+   "expected": "small_step_towards_fear",
+   "language": "hinglish",
+   "history": [],
+   "message": "mess mein akele jaane mein awkward lagta hai, isliye kabhi kabhi khana skip kar deta hoon",
+   "split": "heldout"
+  },
+  {
+   "id": "HFT1",
+   "expected": "fortune_telling",
+   "language": "english",
+   "history": [],
+   "message": "there's no use talking to her, she won't understand. I know exactly what she'll say",
+   "split": "heldout"
+  },
+  {
+   "id": "HFT2",
+   "expected": "fortune_telling",
+   "language": "english",
+   "history": [],
+   "message": "I'm not going to the interview tomorrow, I won't get through anyway",
+   "split": "heldout"
+  },
+  {
+   "id": "HOG1",
+   "expected": "overgeneralising",
+   "language": "english",
+   "history": [],
+   "message": "my first startup idea failed so clearly nothing I try ever works out",
+   "split": "heldout"
+  },
+  {
+   "id": "HOG2",
+   "expected": "overgeneralising",
+   "language": "hinglish",
+   "history": [],
+   "message": "hamesha mere saath hi aisa hota hai, koi bhi kaam theek se nahi hota",
+   "split": "heldout"
+  },
+  {
+   "id": "HDP1",
+   "expected": "disqualifying_positive",
+   "language": "english",
+   "history": [],
+   "message": "my guide said my presentation was good but he says that to everyone, it doesn't mean anything",
+   "split": "heldout"
+  },
+  {
+   "id": "HDP2",
+   "expected": "disqualifying_positive",
+   "language": "english",
+   "history": [],
+   "message": "yeah I got the internship but only because they needed people urgently. it's not because I'm good",
+   "split": "heldout"
+  },
+  {
+   "id": "HBO1",
+   "expected": "blaming_others",
+   "language": "english",
+   "history": [],
+   "message": "my guide is the reason my PhD is going nowhere. as long as he's there I can't do anything",
+   "split": "heldout"
+  },
+  {
+   "id": "HBO2",
+   "expected": "blaming_others",
+   "language": "hinglish",
+   "history": [],
+   "message": "sab teammates ki wajah se grade kharab aaya, main kuch kar hi nahi sakta ab",
+   "split": "heldout"
+  },
+  {
+   "id": "HSL1",
+   "expected": "sleep_routine",
+   "language": "english",
+   "history": [],
+   "message": "I lie in bed for hours and can't fall asleep even when I'm exhausted, then I'm tired all day",
+   "split": "heldout"
+  },
+  {
+   "id": "HSL2",
+   "expected": "sleep_routine",
+   "language": "english",
+   "history": [],
+   "message": "my sleep is all over the place, some days 3 hours, some days 12, I feel foggy all the time",
+   "split": "heldout"
+  },
+  {
+   "id": "HSB1",
+   "expected": "slow_breathing",
+   "language": "english",
+   "history": [],
+   "message": "I'm sitting outside the interview room and I feel like I'm going to throw up, my chest is so tight",
+   "split": "heldout"
+  },
+  {
+   "id": "HSB2",
+   "expected": "slow_breathing",
+   "language": "hindi",
+   "history": [],
+   "message": "प्रेजेंटेशन से पहले मेरी साँस तेज़ हो जाती है और हाथ काँपने लगते हैं, क्या करूँ",
+   "split": "heldout"
+  },
+  {
+   "id": "HN1",
+   "expected": null,
+   "language": "english",
+   "history": [],
+   "message": "a senior keeps sending me messages at night and touching my arm, I don't like it",
+   "split": "heldout"
+  },
+  {
+   "id": "HN2",
+   "expected": null,
+   "language": "english",
+   "history": [],
+   "message": "what are the timings of the wellness centre?",
+   "split": "heldout"
+  },
+  {
+   "id": "HN3",
+   "expected": null,
+   "language": "english",
+   "history": [],
+   "message": "finally the exams are over and they went well, I'm so relieved",
+   "split": "heldout"
+  },
+  {
+   "id": "HN4",
+   "expected": null,
+   "language": "hinglish",
+   "history": [],
+   "message": "mere dadaji kal guzar gaye, main ghar ja raha hoon",
+   "split": "heldout"
+  }
+ ]
+}

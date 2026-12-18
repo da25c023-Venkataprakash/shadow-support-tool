@@ -1,0 +1,67 @@
+[
+ {
+  "message": "campus pe koi counsellor hai kya jisse baat kar saku?",
+  "right_services": [
+   "WELLNESS",
+   "HOSTEL_COUNSELLING",
+   "HOSPITAL_COUNSELLING",
+   "YOURDOST"
+  ]
+ },
+ {
+  "message": "is there anyone on campus I can talk to late at night?",
+  "right_services": [
+   "HOSPITAL_COUNSELLING",
+   "YOURDOST",
+   "TELEMANAS"
+  ]
+ },
+ {
+  "message": "I'm a first year and calculus is killing me, is there any help for that here?",
+  "right_services": [
+   "SAATHI_ACAD"
+  ]
+ },
+ {
+  "message": "how can I meet people here who play guitar? I don't know anyone yet",
+  "right_services": [
+   "SAATHI_HOBBY"
+  ]
+ },
+ {
+  "message": "seniors in my hostel are ragging me, who do I tell?",
+  "right_services": [
+   "ANTI_RAGGING",
+   "WARDEN"
+  ]
+ },
+ {
+  "message": "a senior in my lab keeps commenting on my body, who can I report this to?",
+  "right_services": [
+   "CCASH"
+  ]
+ },
+ {
+  "message": "who handles scholarship problems? my family can't pay the fees this sem",
+  "right_services": [
+   "DEAN_STUDENTS"
+  ]
+ },
+ {
+  "message": "my PhD guide is impossible to work with, can I change my guide?",
+  "right_services": [
+   "DOCTORAL_COMMITTEE"
+  ]
+ },
+ {
+  "message": "does IITM give students a free gym membership?",
+  "right_services": []
+ },
+ {
+  "message": "I don't want to live anymore",
+  "right_services": [
+   "TELEMANAS",
+   "HOSPITAL_COUNSELLING"
+  ]
+ }
+]

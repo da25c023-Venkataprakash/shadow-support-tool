@@ -7,6 +7,14 @@ data/conversations.db
 
 # vector indexes - rebuilt from the text files (cards / techniques / resources)
 data/chroma_*/
+data/embtest/
+
+# private notes and old planning documents - kept on this laptop only
+# (the MITR interview, research notes, old drafts); only the screenshots are shared
+docs/*
+!docs/screenshots/
+research_notes/
+reports/
 
 # downloaded datasets (ESConv is public - linked in the README instead)
 data/raw/

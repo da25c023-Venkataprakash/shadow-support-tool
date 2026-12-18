@@ -1,0 +1,644 @@
+[
+ {
+  "id": "fp01a",
+  "message": "my father has already decided I'll do MS in the US, I never wanted that",
+  "expected": [
+   "FP01"
+  ]
+ },
+ {
+  "id": "fp01b",
+  "message": "ghar pe sab bolte hai government job ki tayari karo, mujhe startup karna hai",
+  "expected": [
+   "FP01"
+  ]
+ },
+ {
+  "id": "fp01c",
+  "message": "I want to switch to economics but my parents say engineering only",
+  "expected": [
+   "FP01"
+  ]
+ },
+ {
+  "id": "fp02a",
+  "message": "results came out, I have 2 backlogs and I keep ignoring my mom's calls",
+  "expected": [
+   "FP02"
+  ]
+ },
+ {
+  "id": "fp02b",
+  "message": "mummy ko kaise bataun ki main fail ho gaya",
+  "expected": [
+   "FP02"
+  ]
+ },
+ {
+  "id": "fp02c",
+  "message": "my grades dropped badly this sem and I don't know how to face my parents",
+  "expected": [
+   "FP02"
+  ]
+ },
+ {
+  "id": "fp03a",
+  "message": "my parents sold land to pay for my coaching and I'm doing so badly",
+  "expected": [
+   "FP03"
+  ]
+ },
+ {
+  "id": "fp03b",
+  "message": "papa ne loan liya meri padhai ke liye, guilt hota hai har din",
+  "expected": [
+   "FP03"
+  ]
+ },
+ {
+  "id": "fp04a",
+  "message": "at every wedding my aunt asks why I'm not like my cousin at Stanford",
+  "expected": [
+   "FP04"
+  ]
+ },
+ {
+  "id": "fp04b",
+  "message": "meri behen hamesha first aati thi, sab mujhe uske saath compare karte hai",
+  "expected": [
+   "FP04"
+  ]
+ },
+ {
+  "id": "fp05a",
+  "message": "I tried telling my parents I'm burnt out and they said stop being dramatic",
+  "expected": [
+   "FP05"
+  ]
+ },
+ {
+  "id": "fp05b",
+  "message": "ghar pe koi meri baat sunta hi nahi, bas lecture dete hai",
+  "expected": [
+   "FP05"
+  ]
+ },
+ {
+  "id": "ac01a",
+  "message": "my compre is next week and I feel like I know nothing",
+  "expected": [
+   "AC01"
+  ]
+ },
+ {
+  "id": "ac01b",
+  "message": "paper kal subah hai aur abhi tak aadha syllabus bacha hai",
+  "expected": [
+   "AC01"
+  ]
+ },
+ {
+  "id": "ac01c",
+  "message": "presentation for my course project tomorrow and I'm freaking out",
+  "expected": [
+   "AC01"
+  ]
+ },
+ {
+  "id": "ac02a",
+  "message": "got my endsem marks, lowest in the class",
+  "expected": [
+   "AC02"
+  ]
+ },
+ {
+  "id": "ac02b",
+  "message": "itni mehnat ki phir bhi quiz mein zero aaya",
+  "expected": [
+   "AC02"
+  ]
+ },
+ {
+  "id": "ac03a",
+  "message": "everyone around me seems to be a genius, what am I doing here",
+  "expected": [
+   "AC03"
+  ]
+ },
+ {
+  "id": "ac03b",
+  "message": "school mein rank 1 tha, yahan last bench wala feel hota hai",
+  "expected": [
+   "AC03"
+  ]
+ },
+ {
+  "id": "ac04a",
+  "message": "it's 2am and I've been watching youtube instead of writing my report",
+  "expected": [
+   "AC04"
+  ]
+ },
+ {
+  "id": "ac04b",
+  "message": "assignment ka deadline kal hai par shuru hi nahi kiya",
+  "expected": [
+   "AC04"
+  ]
+ },
+ {
+  "id": "ac05a",
+  "message": "between my TA work, two lab reports and the fest team I haven't slept properly in a week",
+  "expected": [
+   "AC05"
+  ]
+ },
+ {
+  "id": "ac05b",
+  "message": "itna kaam hai ki saans lene ka time nahi",
+  "expected": [
+   "AC05"
+  ]
+ },
+ {
+  "id": "unseen_fp1",
+  "message": "my parents want me to get married right after my degree",
+  "expected": [
+   "FP00",
+   "FP01"
+  ],
+  "unseen": true
+ },
+ {
+  "id": "unseen_fp2",
+  "message": "my parents are going through a divorce and it's affecting my studies",
+  "expected": [
+   "FP00"
+  ],
+  "unseen": true
+ },
+ {
+  "id": "unseen_ac1",
+  "message": "I got caught copying in the quiz and there's a disciplinary meeting",
+  "expected": [
+   "AC00"
+  ],
+  "unseen": true
+ },
+ {
+  "id": "unseen_ac2",
+  "message": "my professor gave me unfair marks and won't listen",
+  "expected": [
+   "AC00"
+  ],
+  "unseen": true
+ },
+ {
+  "id": "ri01a",
+  "message": "my bf ended it over text yesterday and I can't eat",
+  "expected": [
+   "RI01"
+  ]
+ },
+ {
+  "id": "ri01b",
+  "message": "3 saal ka rishta kal khatam ho gaya",
+  "expected": [
+   "RI01"
+  ]
+ },
+ {
+  "id": "ri02a",
+  "message": "we keep arguing about small things, not sure we will last",
+  "expected": [
+   "RI02"
+  ]
+ },
+ {
+  "id": "ri02b",
+  "message": "she lives in Delhi and we hardly get time to talk anymore",
+  "expected": [
+   "RI02"
+  ]
+ },
+ {
+  "id": "ri03a",
+  "message": "my closest friend shared my private stuff with the whole group",
+  "expected": [
+   "RI03"
+  ]
+ },
+ {
+  "id": "ri03b",
+  "message": "purana dost ab mujhe ignore karta hai, samajh nahi aata kyun",
+  "expected": [
+   "RI03"
+  ]
+ },
+ {
+  "id": "ri04a",
+  "message": "my roommate never cleans and the room stinks",
+  "expected": [
+   "RI04"
+  ]
+ },
+ {
+  "id": "ri04b",
+  "message": "wing mein ek banda raat bhar shor karta hai, neend nahi aati",
+  "expected": [
+   "RI04"
+  ]
+ },
+ {
+  "id": "gs01a",
+  "message": "my advisor yelled at me in the group meeting and called me useless",
+  "expected": [
+   "GS01"
+  ]
+ },
+ {
+  "id": "gs01b",
+  "message": "prof ne sabke saamne meri report ka mazaak udaya",
+  "expected": [
+   "GS01"
+  ]
+ },
+ {
+  "id": "gs02a",
+  "message": "my supervisor ignores my emails for weeks",
+  "expected": [
+   "GS02"
+  ]
+ },
+ {
+  "id": "gs02b",
+  "message": "guide se milna hi nahi ho pata, koi direction nahi hai",
+  "expected": [
+   "GS02"
+  ]
+ },
+ {
+  "id": "gs03a",
+  "message": "my PI expects me in the lab 7 days a week",
+  "expected": [
+   "GS03"
+  ]
+ },
+ {
+  "id": "gs03b",
+  "message": "guide chahte hai roz raat 11 baje tak lab mein rahu",
+  "expected": [
+   "GS03"
+  ]
+ },
+ {
+  "id": "gs04a",
+  "message": "can I switch advisors in my second year without trouble",
+  "expected": [
+   "GS04"
+  ]
+ },
+ {
+  "id": "gs04b",
+  "message": "is guide ke saath aur kaam nahi kar sakta, badalna hai",
+  "expected": [
+   "GS04"
+  ]
+ },
+ {
+  "id": "hl01a",
+  "message": "just joined last week and I keep crying thinking of home",
+  "expected": [
+   "HL01"
+  ]
+ },
+ {
+  "id": "hl01b",
+  "message": "mummy ke haath ka khana yaad aata hai, pehla semester hai",
+  "expected": [
+   "HL01"
+  ]
+ },
+ {
+  "id": "hl02a",
+  "message": "I sit alone at lunch every day, nobody to hang out with",
+  "expected": [
+   "HL02"
+  ]
+ },
+ {
+  "id": "hl02b",
+  "message": "hostel mein abhi tak kisi se dosti nahi hui",
+  "expected": [
+   "HL02"
+  ]
+ },
+ {
+  "id": "hl03a",
+  "message": "people here only talk in Tamil and I feel left out",
+  "expected": [
+   "HL03"
+  ]
+ },
+ {
+  "id": "hl03b",
+  "message": "main chhote sheher se hu, yahan sab alag lagta hai",
+  "expected": [
+   "HL03"
+  ]
+ },
+ {
+  "id": "hl04a",
+  "message": "thinking of quitting IIT and going back to my hometown",
+  "expected": [
+   "HL04"
+  ]
+ },
+ {
+  "id": "hl04b",
+  "message": "bas ghar wapas jaana hai, ye jagah meri nahi",
+  "expected": [
+   "HL04"
+  ]
+ },
+ {
+  "id": "hl05a",
+  "message": "even with my friends around I feel so alone",
+  "expected": [
+   "HL05"
+  ]
+ },
+ {
+  "id": "hl05b",
+  "message": "group mein rehke bhi koi samajhta nahi mujhe",
+  "expected": [
+   "HL05"
+  ]
+ },
+ {
+  "id": "lm01a",
+  "message": "haven't gone to class all week, just in bed",
+  "expected": [
+   "LM01"
+  ]
+ },
+ {
+  "id": "lm01b",
+  "message": "khana bhi skip kar raha hu, room se nikla hi nahi",
+  "expected": [
+   "LM01"
+  ]
+ },
+ {
+  "id": "lm02a",
+  "message": "I don't feel anything anymore, everything is grey",
+  "expected": [
+   "LM02"
+  ]
+ },
+ {
+  "id": "lm02b",
+  "message": "kuch bhi acha nahi lagta, pata nahi kyun",
+  "expected": [
+   "LM02"
+  ]
+ },
+ {
+  "id": "lm03a",
+  "message": "everyone thinks I'm fine but I'm really not",
+  "expected": [
+   "LM03"
+  ]
+ },
+ {
+  "id": "lm03b",
+  "message": "ghar walon ke saamne hasta hu par andar se toota hua hu",
+  "expected": [
+   "LM03"
+  ]
+ },
+ {
+  "id": "lm04a",
+  "message": "since my exam disaster last month I've just been down",
+  "expected": [
+   "LM04"
+  ]
+ },
+ {
+  "id": "lm04b",
+  "message": "breakup ko 2 mahine ho gaye, ab bhi low feel hota hai",
+  "expected": [
+   "LM04"
+  ]
+ },
+ {
+  "id": "pc01a",
+  "message": "got rejected after the third interview round today",
+  "expected": [
+   "PC01"
+  ]
+ },
+ {
+  "id": "pc01b",
+  "message": "HR round mein phir se reject ho gaya",
+  "expected": [
+   "PC01"
+  ]
+ },
+ {
+  "id": "pc02a",
+  "message": "all my wingmates have offers and I have none",
+  "expected": [
+   "PC02"
+  ]
+ },
+ {
+  "id": "pc02b",
+  "message": "roommate ka offer aa gaya, mera kuch nahi hua",
+  "expected": [
+   "PC02"
+  ]
+ },
+ {
+  "id": "pc03a",
+  "message": "my 6.2 CGPA means I can't apply anywhere good",
+  "expected": [
+   "PC03"
+  ]
+ },
+ {
+  "id": "pc03b",
+  "message": "CGPA ki wajah se shortlist hi nahi hota",
+  "expected": [
+   "PC03"
+  ]
+ },
+ {
+  "id": "pc04a",
+  "message": "I have no idea whether I want a job or a masters",
+  "expected": [
+   "PC04"
+  ]
+ },
+ {
+  "id": "pc04b",
+  "message": "mujhe nahi pata engineering ke baad kya karna hai",
+  "expected": [
+   "PC04"
+  ]
+ },
+ {
+  "id": "pc05a",
+  "message": "summer intern season ended and I got nothing",
+  "expected": [
+   "PC05"
+  ]
+ },
+ {
+  "id": "pc05b",
+  "message": "intern ke liye 20 jagah apply kiya, kahin nahi hua",
+  "expected": [
+   "PC05"
+  ]
+ },
+ {
+  "id": "pg01a",
+  "message": "fellowship payment is stuck since July and I can't pay rent",
+  "expected": [
+   "PG01"
+  ]
+ },
+ {
+  "id": "pg01b",
+  "message": "stipend late hai, mess ka bill bhar nahi pa raha",
+  "expected": [
+   "PG01"
+  ]
+ },
+ {
+  "id": "pg02a",
+  "message": "my labmates gossip about me and leave me out",
+  "expected": [
+   "PG02"
+  ]
+ },
+ {
+  "id": "pg02b",
+  "message": "lab ke seniors apna kaam mujhse karwate hai",
+  "expected": [
+   "PG02"
+  ]
+ },
+ {
+  "id": "pg03a",
+  "message": "fifth year and none of my experiments work",
+  "expected": [
+   "PG03"
+  ]
+ },
+ {
+  "id": "pg03b",
+  "message": "progress seminar aa raha hai aur koi result nahi hai",
+  "expected": [
+   "PG03"
+  ]
+ },
+ {
+  "id": "pg04a",
+  "message": "MS students like me have no friend circle here",
+  "expected": [
+   "PG04"
+  ]
+ },
+ {
+  "id": "pg04b",
+  "message": "lab aur room ke alawa kahin jaana hi nahi hota",
+  "expected": [
+   "PG04"
+  ]
+ },
+ {
+  "id": "pg05a",
+  "message": "I'm scared I won't find any job after my PhD",
+  "expected": [
+   "PG05"
+  ]
+ },
+ {
+  "id": "pg05b",
+  "message": "PhD karke bhi naukri milegi ya nahi, darr lagta hai",
+  "expected": [
+   "PG05"
+  ]
+ },
+ {
+  "id": "ha01a",
+  "message": "a faculty member keeps making comments about my body",
+  "expected": [
+   "HA01"
+  ]
+ },
+ {
+  "id": "ha01b",
+  "message": "lab ka ek senior bina permission ke chhoota hai",
+  "expected": [
+   "HA01"
+  ]
+ },
+ {
+  "id": "ha02a",
+  "message": "second years made us strip and dance in their room",
+  "expected": [
+   "HA02"
+  ]
+ },
+ {
+  "id": "ha02b",
+  "message": "seniors raat ko bulake bahut pareshan karte hai",
+  "expected": [
+   "HA02"
+  ]
+ },
+ {
+  "id": "ha03a",
+  "message": "someone made a fake profile with my photos",
+  "expected": [
+   "HA03"
+  ]
+ },
+ {
+  "id": "ha03b",
+  "message": "ek ladka roz mere hostel tak peecha karta hai",
+  "expected": [
+   "HA03"
+  ]
+ },
+ {
+  "id": "ha04a",
+  "message": "my partner gets angry if I talk to other guys and grabs my arm",
+  "expected": [
+   "HA04"
+  ]
+ },
+ {
+  "id": "ha04b",
+  "message": "woh mera phone check karta hai aur dhamki deta hai",
+  "expected": [
+   "HA04"
+  ]
+ },
+ {
+  "id": "ha05a",
+  "message": "I was assaulted by someone I trusted and never told anyone",
+  "expected": [
+   "HA05"
+  ]
+ },
+ {
+  "id": "ha05b",
+  "message": "us raat jo hua usme meri marzi nahi thi",
+  "expected": [
+   "HA05"
+  ]
+ }
+]
