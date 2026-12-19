@@ -4,7 +4,7 @@ A local language-model assistant that drafts replies for university peer-support
 
 **Author:** Venkata Prakash Nallamothula
 **Programme:** Joint MSc in Data Science and Artificial Intelligence, IIT Madras and the University of Birmingham
-**Supervisors:** Dr. Sudarsun Santhiappan and Jian Lu
+**Supervisors:** Dr. Sudarsun Santhiappan and Dr. Jian Lu
 **Period:** July to December 2026
 
 ## What it does
@@ -31,7 +31,7 @@ The Practice page. A volunteer writes their own reply to a past or training mess
 4. **Knowledge search** (`knowledge.py`). 51 situation cards, 18 CBT techniques and 18 campus services, searched with `mxbai-embed-large` and Chroma. Gemma picks the best entry from the closest few.
 5. **Record lookup** (`generate.py`). When a reply needs a fact from an earlier day, Gemma can call three tools that read only this student's stored chats.
 6. **Writer** (`generate.py`). Gemma writes the reply from the guidance, the chat, the reply type's definition and two real example replies from ESConv. Crisis replies follow steps based on the WHO mhGAP guide.
-7. **Checks** (`generate.py`). Contacts not on the verified list, replies in the wrong language, blame and length.
+7. **Checks** (`generate.py`). Contacts not on the verified list, a Hinglish reply that came out in English, replies that blame the student, and replies that claim to be human. Crisis replies always end with the helplines.
 8. **Dashboard** (`dashboard.py`). The volunteer sends, edits or ignores the draft.
 
 ## Requirements
@@ -127,12 +127,12 @@ From the report. Full details and where each number comes from are in the report
 
 | What was tested | Result |
 |---|---|
-| Replies as good as a checked example, 70 cases never used for a change | 27 to 43 (judge A), 23 to 41 (judge B) |
+| Replies as good as a checked example, 70 unseen cases, baseline (23 November) against improved version (3 December) | 27 to 43 (judge A), 23 to 41 (judge B) |
 | Risk messages flagged (gold set and warning-signs set) | 50 of 51, with 9 false alarms among 109 safe messages |
 | Re-check on the final version | 19 of 20 risk messages, the same as before |
 | Role-play pilot, 10 chats | no crisis missed, 7 ended with an agreed step, 8 of 60 replies broke a design rule |
 | CBT technique picked correctly | 29 of 36 |
-| Campus questions answered correctly | 9 of 9 |
+| Right campus service among the 3 closest search results | 9 of 9 |
 
 ## Data and privacy
 
