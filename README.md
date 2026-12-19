@@ -5,7 +5,7 @@ A local language-model assistant that drafts replies for university peer-support
 **Author:** Venkata Prakash Nallamothula
 **Programme:** Joint MSc in Data Science and Artificial Intelligence, IIT Madras and the University of Birmingham
 **Supervisors:** Dr. Sudarsun Santhiappan and Dr. Jian Lu
-**Period:** July to December 2026
+**Period:** July to December 2026, done simultaneously with course work
 
 ## What it does
 
