@@ -11,7 +11,7 @@ A local language-model assistant that drafts replies for university peer-support
 
 A student writes to a peer-support service on Telegram. The system reads the message, checks it for suicide risk, harassment and misuse, finds guidance from a small knowledge base, and writes a draft reply. A volunteer sees the whole chat, the draft and any risk warning on a dashboard, and decides what is sent. **Nothing is ever sent to a student automatically.**
 
-The language model, Gemma 4 12B, runs on the laptop through Ollama, so no conversation is sent to an online AI service. IIT Madras and its student support group MITR are used as a case study. MITR has not reviewed or used the system, and no real students took part in testing.
+The language model, Gemma 4 12B, runs on the laptop through Ollama, so no conversation is sent to an online AI service. IIT Madras and its student support group MITR are used as a case study. MITR has not reviewed or used the system.
 
 ## Screenshots
 
